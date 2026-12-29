@@ -1,0 +1,89 @@
+/* Shared styles for all study pages (offline, fonts bundled). */
+@font-face { font-family: "AmiriQuran"; src: url("fonts/AmiriQuran-Regular.ttf"); }
+@font-face { font-family: "Amiri"; src: url("fonts/Amiri-Regular.ttf"); }
+@font-face { font-family: "Amiri"; font-weight: bold; src: url("fonts/Amiri-Bold.ttf"); }
+@font-face { font-family: "NotoNastaliq"; src: url("fonts/NotoNastaliqUrdu-VF.ttf"); font-weight: 400 700; }
+
+:root {
+  --bg: #fbf8f1; --card: #ffffff; --ink: #1d1d1b; --muted: #6b6558; --line: #e4dccb;
+  --accent: #1f6f5c; --accent-soft: #e3f1ec; --gold: #a8792b; --en: #3b5b8a;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #15171a; --card: #1e2125; --ink: #ece8df; --muted: #a39d90; --line: #33373d;
+          --accent: #5cc3a5; --accent-soft: #1d3a33; --gold: #d9ad5f; --en: #8fb3e8; }
+}
+* { box-sizing: border-box; }
+html { font-size: 17px; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+       font-family: "NotoNastaliq", "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif; line-height: 2.1; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.ar, .arabic { font-family: "AmiriQuran", "Amiri", "KFGQPC Uthmanic Script HAFS", serif; line-height: 2.2; }
+.ar-text { font-family: "Amiri", serif; }
+.en { font-family: Georgia, "Times New Roman", serif; direction: ltr; unicode-bidi: isolate; color: var(--en); }
+header.top { position: sticky; top: 0; z-index: 10; background: var(--card); border-bottom: 1px solid var(--line);
+             padding: .3rem 1rem; display: flex; flex-wrap: wrap; gap: .4rem 1rem; align-items: center; }
+header.top .title { font-weight: 700; font-size: 1.1rem; }
+header.top .nav a { margin-inline-start: .8rem; }
+.toggles { display: flex; flex-wrap: wrap; gap: .2rem .8rem; font-size: .85rem; }
+.toggles label { cursor: pointer; white-space: nowrap; }
+main { max-width: 1100px; margin: 0 auto; padding: 1rem; }
+.surah-head { text-align: center; margin: 1rem 0 2rem; }
+.surah-head .name { font-family: "Amiri", serif; font-size: 2.6rem; color: var(--accent); line-height: 1.6; }
+.surah-head .meta { color: var(--muted); font-size: .9rem; }
+.basmala { text-align: center; font-size: 2rem; margin: 1rem 0 2rem; }
+.ayah { background: var(--card); border: 1px solid var(--line); border-radius: 10px; margin: 0 0 1.1rem; padding: .7rem 1rem 1rem; }
+.ayah-head { display: flex; justify-content: space-between; color: var(--muted); font-size: .8rem; }
+.ayah-head .key { color: var(--gold); font-weight: 700; }
+.words { display: flex; flex-wrap: wrap; gap: .5rem .4rem; margin: .4rem 0 .6rem; }
+.w { border: 1px solid var(--line); border-radius: 8px; padding: .2rem .45rem .35rem; min-width: 4.2rem; text-align: center;
+     display: flex; flex-direction: column; align-items: center; cursor: default; background: var(--bg); }
+.w .a { font-family: "AmiriQuran", "Amiri", serif; font-size: 1.85rem; line-height: 2.3; }
+.w .u { font-size: .82rem; line-height: 1.9; max-width: 11rem; }
+.w .e { font-size: .72rem; line-height: 1.3; max-width: 10rem; }
+.w .r { font-family: "Amiri", serif; font-size: .85rem; color: var(--gold); line-height: 1.6; }
+.w .g { font-size: .66rem; color: var(--muted); line-height: 1.8; max-width: 12rem; border-top: 1px dashed var(--line); margin-top: .15rem; padding-top: .1rem; }
+.w .g b { font-family: "Amiri", serif; font-weight: normal; color: var(--ink); }
+.w.fixed { border-color: var(--gold); border-style: dashed; }
+.corr { font-size: .8rem; line-height: 2; border: 1px dashed var(--gold); border-radius: 6px; padding: .3rem .6rem; margin: .4rem 0; }
+.corr a { color: var(--gold); }
+.full { font-family: "AmiriQuran", "Amiri", serif; font-size: 1.7rem; line-height: 2.4; padding: .2rem 0; }
+.full .num { color: var(--gold); font-size: 1.3rem; }
+.tr { font-size: .95rem; border-inline-start: 3px solid var(--accent); padding-inline-start: .6rem; margin: .4rem 0; }
+.tr small { color: var(--muted); font-size: .72rem; }
+.tr.en { border-inline-start: none; border-left: 3px solid var(--en); padding-left: .6rem; text-align: left; font-size: .9rem; }
+.juz { text-align: center; color: var(--gold); margin: 1.5rem 0 .8rem; font-weight: 700; }
+body.hide-u .w .u, body.hide-e .w .e, body.hide-r .w .r, body.hide-g .w .g,
+body.hide-full .full, body.hide-t1 .t1, body.hide-t2 .t2, body.hide-t3 .t3, body.hide-t4 .t4 { display: none; }
+/* Self-test mode: meanings hidden until the word is clicked */
+body.quiz .w { cursor: pointer; }
+body.quiz .w:not(.shown) .u, body.quiz .w:not(.shown) .e { visibility: hidden; }
+body.quiz .ayah:not(.shown) .tr { filter: blur(6px); cursor: pointer; }
+table.list { width: 100%; border-collapse: collapse; background: var(--card); }
+table.list th, table.list td { border-bottom: 1px solid var(--line); padding: .25rem .6rem; text-align: right; vertical-align: top; }
+table.list th { background: var(--accent-soft); position: sticky; top: 3.2rem; }
+.big-ar { font-family: "Amiri", serif; font-size: 1.5rem; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.2rem; margin-bottom: 1rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: .6rem; }
+.grid a.cell { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: .4rem .8rem; }
+.grid a.cell .ar-text { font-size: 1.4rem; }
+.muted { color: var(--muted); }
+footer { text-align: center; color: var(--muted); font-size: .8rem; padding: 2rem 1rem; }
+
+/* Source references (see 02-Grammar-Book/SOURCING.md) */
+.src { display: block; font-size: .82em; line-height: 2; margin: .25rem 0 .1rem; padding: .1rem .6rem;
+       border-inline-start: 3px solid var(--gold); background: var(--card); border-radius: 4px; }
+.src-k { color: var(--gold); font-weight: 700; }
+.src-q { font-family: "Amiri", serif; quotes: "«" "»"; }
+.ed { display: inline-block; font-size: .72em; padding: 0 .45rem; border-radius: 4px; border: 1px solid var(--line);
+      background: var(--card); margin-inline-end: .3rem; opacity: .85; }
+.srcl { font-size: .8em; margin-inline-start: .6rem; white-space: nowrap; }
+.srcl a { color: var(--gold); }
+
+/* Link lists (grammar chapter index, PDF volumes, 404 page): one link per line, two or three columns on wide screens */
+nav.chapters section + section { margin-top: 1rem; }
+nav.chapters h2.part { font-size: 1.05rem; color: var(--gold); margin: 0 0 .35rem; }
+ul.ch-list, ul.pdf-list { margin: 0; padding-inline-start: 1.3rem; column-gap: 2.5rem; }
+ul.ch-list { columns: 2 24rem; }
+ul.pdf-list { columns: 3 13rem; }
+ul.ch-list li, ul.pdf-list li { break-inside: avoid; line-height: 1.9; padding: .05rem 0; }

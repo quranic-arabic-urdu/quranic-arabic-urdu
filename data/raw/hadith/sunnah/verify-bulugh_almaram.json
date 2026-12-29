@@ -1,0 +1,12376 @@
+{
+"book": "bulugh_almaram",
+"sunnah_slug": "bulugh",
+"note": "key = hadith-json id; en: E exact, T same except trailing [source] tag, M bracketed words missing, D differs, N no English; ar: Arabic letters identical to sunnah.com",
+"entries": {
+"49118": {
+"share": "/bulugh:1",
+"ref": "1",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49119": {
+"share": "/bulugh:2",
+"ref": "2",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49120": {
+"share": "/bulugh:3",
+"ref": "3",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49121": {
+"share": "/bulugh:4",
+"ref": "4",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49122": {
+"share": "/bulugh:5",
+"ref": "5",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49123": {
+"share": "/bulugh:6",
+"ref": "6",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49124": {
+"share": "/bulugh:6",
+"ref": "6",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49125": {
+"share": "/bulugh:7",
+"ref": "7",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49126": {
+"share": "/bulugh:8",
+"ref": "8",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49127": {
+"share": "/bulugh:9",
+"ref": "9",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49128": {
+"share": "/bulugh:10",
+"ref": "10",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49129": {
+"share": "/bulugh:10",
+"ref": "10",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49130": {
+"share": "/bulugh:10",
+"ref": "10",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49131": {
+"share": "/bulugh:11",
+"ref": "11",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49132": {
+"share": "/bulugh:12",
+"ref": "12",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49133": {
+"share": "/bulugh:13",
+"ref": "13",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49134": {
+"share": "/bulugh:14",
+"ref": "14",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49135": {
+"share": "/bulugh:14",
+"ref": "14",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49136": {
+"share": "/bulugh:15",
+"ref": "15",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49137": {
+"share": "/bulugh:16",
+"ref": "16",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49138": {
+"share": "/bulugh:17",
+"ref": "17",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49139": {
+"share": "/bulugh:18",
+"ref": "18",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"49140": {
+"share": "/bulugh:19",
+"ref": "19",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49141": {
+"share": "/bulugh:20",
+"ref": "20",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49142": {
+"share": "/bulugh:21",
+"ref": "21",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49143": {
+"share": "/bulugh:22",
+"ref": "22",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"49144": {
+"share": "/bulugh:23",
+"ref": "23",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49145": {
+"share": "/bulugh:24",
+"ref": "24",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49146": {
+"share": "/bulugh:25",
+"ref": "25",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49147": {
+"share": "/bulugh:26",
+"ref": "26",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49148": {
+"share": "/bulugh:27",
+"ref": "27",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49149": {
+"share": "/bulugh:28",
+"ref": "28",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49150": {
+"share": "/bulugh:28",
+"ref": "28",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49151": {
+"share": "/bulugh:29",
+"ref": "29",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49152": {
+"share": "/bulugh:30",
+"ref": "30",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49153": {
+"share": "/bulugh:31",
+"ref": "31",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49154": {
+"share": "/bulugh:32",
+"ref": "32",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49155": {
+"share": "/bulugh:33",
+"ref": "33",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49156": {
+"share": "/bulugh:34",
+"ref": "34",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49157": {
+"share": "/bulugh:35",
+"ref": "35",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49158": {
+"share": "/bulugh:35",
+"ref": "35",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49159": {
+"share": "/bulugh:36",
+"ref": "36",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49160": {
+"share": "/bulugh:37",
+"ref": "37",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49161": {
+"share": "/bulugh:38",
+"ref": "38",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49162": {
+"share": "/bulugh:39",
+"ref": "39",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49163": {
+"share": "/bulugh:39",
+"ref": "39",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49164": {
+"share": "/bulugh:40",
+"ref": "40",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49165": {
+"share": "/bulugh:41",
+"ref": "41",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49166": {
+"share": "/bulugh:42",
+"ref": "42",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49167": {
+"share": "/bulugh:42",
+"ref": "42",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49168": {
+"share": "/bulugh:43",
+"ref": "43",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49169": {
+"share": "/bulugh:44",
+"ref": "44",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49170": {
+"share": "/bulugh:45",
+"ref": "45",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49171": {
+"share": "/bulugh:46",
+"ref": "46",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49172": {
+"share": "/bulugh:47",
+"ref": "47",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49173": {
+"share": "/bulugh:48",
+"ref": "48",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49174": {
+"share": "/bulugh:49",
+"ref": "49",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49175": {
+"share": "/bulugh:50",
+"ref": "50",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49176": {
+"share": "/bulugh:51",
+"ref": "51",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49177": {
+"share": "/bulugh:51",
+"ref": "51",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49178": {
+"share": "/bulugh:52",
+"ref": "52",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49179": {
+"share": "/bulugh:53",
+"ref": "53",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49180": {
+"share": "/bulugh:54",
+"ref": "54",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49181": {
+"share": "/bulugh:55",
+"ref": "55",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49182": {
+"share": "/bulugh:56",
+"ref": "56",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49183": {
+"share": "/bulugh:57",
+"ref": "57",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49184": {
+"share": "/bulugh:57",
+"ref": "57",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49185": {
+"share": "/bulugh:58",
+"ref": "58",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49186": {
+"share": "/bulugh:59",
+"ref": "59",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49187": {
+"share": "/bulugh:60",
+"ref": "60",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49188": {
+"share": "/bulugh:61",
+"ref": "61",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49189": {
+"share": "/bulugh:62",
+"ref": "62",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49190": {
+"share": "/bulugh:63",
+"ref": "63",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49191": {
+"share": "/bulugh:64",
+"ref": "64",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49192": {
+"share": "/bulugh:65",
+"ref": "65",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49193": {
+"share": "/bulugh:66",
+"ref": "66",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49194": {
+"share": "/bulugh:67",
+"ref": "67",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49195": {
+"share": "/bulugh:67",
+"ref": "67",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49196": {
+"share": "/bulugh:68",
+"ref": "68",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49197": {
+"share": "/bulugh:68",
+"ref": "68",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49198": {
+"share": "/bulugh:68",
+"ref": "68",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49199": {
+"share": "/bulugh:69",
+"ref": "69",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49200": {
+"share": "/bulugh:70",
+"ref": "70",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49201": {
+"share": "/bulugh:71",
+"ref": "71",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49202": {
+"share": "/bulugh:72",
+"ref": "72",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49203": {
+"share": "/bulugh:72",
+"ref": "72",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49204": {
+"share": "/bulugh:73",
+"ref": "73",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49205": {
+"share": "/bulugh:73",
+"ref": "73",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49206": {
+"share": "/bulugh:74",
+"ref": "74",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49207": {
+"share": "/bulugh:74",
+"ref": "74",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49208": {
+"share": "/bulugh:75",
+"ref": "75",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49209": {
+"share": "/bulugh:76",
+"ref": "76",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49210": {
+"share": "/bulugh:76",
+"ref": "76",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49211": {
+"share": "/bulugh:77",
+"ref": "77",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49212": {
+"share": "/bulugh:78",
+"ref": "78",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49213": {
+"share": "/bulugh:79",
+"ref": "79",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49214": {
+"share": "/bulugh:80",
+"ref": "80",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"49215": {
+"share": "/bulugh:81",
+"ref": "81",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49216": {
+"share": "/bulugh:82",
+"ref": "82",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49217": {
+"share": "/bulugh:83",
+"ref": "83",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49218": {
+"share": "/bulugh:84",
+"ref": "84",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49219": {
+"share": "/bulugh:85",
+"ref": "85",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49220": {
+"share": "/bulugh:86",
+"ref": "86",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49221": {
+"share": "/bulugh:86",
+"ref": "86",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49222": {
+"share": "/bulugh:87",
+"ref": "87",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49223": {
+"share": "/bulugh:88",
+"ref": "88",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"49224": {
+"share": "/bulugh:89",
+"ref": "89",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49225": {
+"share": "/bulugh:90",
+"ref": "90",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49226": {
+"share": "/bulugh:91",
+"ref": "91",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49227": {
+"share": "/bulugh:92",
+"ref": "92",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49228": {
+"share": "/bulugh:93",
+"ref": "93",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49229": {
+"share": "/bulugh:94",
+"ref": "94",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49230": {
+"share": "/bulugh:95",
+"ref": "95",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49231": {
+"share": "/bulugh:96",
+"ref": "96",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49232": {
+"share": "/bulugh:97",
+"ref": "97",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49233": {
+"share": "/bulugh:98",
+"ref": "98",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49234": {
+"share": "/bulugh:99",
+"ref": "99",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49235": {
+"share": "/bulugh:100",
+"ref": "100",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49236": {
+"share": "/bulugh:101",
+"ref": "101",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49237": {
+"share": "/bulugh:101",
+"ref": "101",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49238": {
+"share": "/bulugh:102",
+"ref": "102",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49239": {
+"share": "/bulugh:103",
+"ref": "103",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49240": {
+"share": "/bulugh:104",
+"ref": "104",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49241": {
+"share": "/bulugh:105",
+"ref": "105",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49242": {
+"share": "/bulugh:106",
+"ref": "106",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49243": {
+"share": "/bulugh:107",
+"ref": "107",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49244": {
+"share": "/bulugh:108",
+"ref": "108",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49245": {
+"share": "/bulugh:109",
+"ref": "109",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49246": {
+"share": "/bulugh:109",
+"ref": "109",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49247": {
+"share": "/bulugh:110",
+"ref": "110",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49248": {
+"share": "/bulugh:110",
+"ref": "110",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49249": {
+"share": "/bulugh:111",
+"ref": "111",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49250": {
+"share": "/bulugh:111",
+"ref": "111",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49251": {
+"share": "/bulugh:111",
+"ref": "111",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49252": {
+"share": "/bulugh:112",
+"ref": "112",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49253": {
+"share": "/bulugh:113",
+"ref": "113",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49254": {
+"share": "/bulugh:113",
+"ref": "113",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49255": {
+"share": "/bulugh:114",
+"ref": "114",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49256": {
+"share": "/bulugh:115",
+"ref": "115",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49257": {
+"share": "/bulugh:116",
+"ref": "116",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49258": {
+"share": "/bulugh:117",
+"ref": "117",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49259": {
+"share": "/bulugh:117",
+"ref": "117",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49260": {
+"share": "/bulugh:118",
+"ref": "118",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49261": {
+"share": "/bulugh:119",
+"ref": "119",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49262": {
+"share": "/bulugh:120",
+"ref": "120",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49263": {
+"share": "/bulugh:120",
+"ref": "120",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49264": {
+"share": "/bulugh:120",
+"ref": "120",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49265": {
+"share": "/bulugh:121",
+"ref": "121",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49266": {
+"share": "/bulugh:122",
+"ref": "122",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49267": {
+"share": "/bulugh:123",
+"ref": "123",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"49268": {
+"share": "/bulugh:124",
+"ref": "124",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49269": {
+"share": "/bulugh:125",
+"ref": "125",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49270": {
+"share": "/bulugh:126",
+"ref": "126",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49271": {
+"share": "/bulugh:127",
+"ref": "127",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49272": {
+"share": "/bulugh:128",
+"ref": "128",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49273": {
+"share": "/bulugh:129",
+"ref": "129",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49274": {
+"share": "/bulugh:129",
+"ref": "129",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49275": {
+"share": "/bulugh:130",
+"ref": "130",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49276": {
+"share": "/bulugh:131",
+"ref": "131",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49277": {
+"share": "/bulugh:132",
+"ref": "132",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49278": {
+"share": "/bulugh:133",
+"ref": "133",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49279": {
+"share": "/bulugh:134",
+"ref": "134",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49280": {
+"share": "/bulugh:135",
+"ref": "135",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49281": {
+"share": "/bulugh:136",
+"ref": "136",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49282": {
+"share": "/bulugh:137",
+"ref": "137",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49283": {
+"share": "/bulugh:138",
+"ref": "138",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49284": {
+"share": "/bulugh:139",
+"ref": "139",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49285": {
+"share": "/bulugh:140",
+"ref": "140",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49286": {
+"share": "/bulugh:141",
+"ref": "141",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49287": {
+"share": "/bulugh:142",
+"ref": "142",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49288": {
+"share": "/bulugh:143",
+"ref": "143",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49289": {
+"share": "/bulugh:144",
+"ref": "144",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49290": {
+"share": "/bulugh:145",
+"ref": "145",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49291": {
+"share": "/bulugh:146",
+"ref": "146",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49292": {
+"share": "/bulugh:147",
+"ref": "147",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49293": {
+"share": "/bulugh:148",
+"ref": "148",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49294": {
+"share": "/bulugh:149",
+"ref": "149",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"49295": {
+"share": "/bulugh:150",
+"ref": "150",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49296": {
+"share": "/bulugh:150",
+"ref": "150",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49297": {
+"share": "/bulugh/2/1",
+"ref": "2/1",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49298": {
+"share": "/bulugh/2/2",
+"ref": "2/2",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49299": {
+"share": "/bulugh/2/3",
+"ref": "2/3",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49300": {
+"share": "/bulugh/2/4",
+"ref": "2/4",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49301": {
+"share": "/bulugh/2/5",
+"ref": "2/5",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49302": {
+"share": "/bulugh/2/6",
+"ref": "2/6",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49303": {
+"share": "/bulugh/2/7",
+"ref": "2/7",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49304": {
+"share": "/bulugh/2/8",
+"ref": "2/8",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49305": {
+"share": "/bulugh/2/9",
+"ref": "2/9",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49306": {
+"share": "/bulugh/2/10",
+"ref": "2/10",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49307": {
+"share": "/bulugh/2/11",
+"ref": "2/11",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49308": {
+"share": "/bulugh/2/12",
+"ref": "2/12",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49309": {
+"share": "/bulugh/2/13",
+"ref": "2/13",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49310": {
+"share": "/bulugh/2/14",
+"ref": "2/14",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49311": {
+"share": "/bulugh/2/15",
+"ref": "2/15",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49312": {
+"share": "/bulugh/2/16",
+"ref": "2/16",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49313": {
+"share": "/bulugh/2/17",
+"ref": "2/17",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49314": {
+"share": "/bulugh/2/18",
+"ref": "2/18",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49315": {
+"share": "/bulugh/2/19",
+"ref": "2/19",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49316": {
+"share": "/bulugh/2/20",
+"ref": "2/20",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49317": {
+"share": "/bulugh/2/21",
+"ref": "2/21",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49318": {
+"share": "/bulugh/2/22",
+"ref": "2/22",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49319": {
+"share": "/bulugh/2/23",
+"ref": "2/23",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49320": {
+"share": "/bulugh/2/24",
+"ref": "2/24",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49321": {
+"share": "/bulugh/2/25",
+"ref": "2/25",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49322": {
+"share": "/bulugh/2/26",
+"ref": "2/26",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49323": {
+"share": "/bulugh/2/27",
+"ref": "2/27",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49324": {
+"share": "/bulugh/2/28",
+"ref": "2/28",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49325": {
+"share": "/bulugh/2/29",
+"ref": "2/29",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49326": {
+"share": "/bulugh/2/30",
+"ref": "2/30",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49327": {
+"share": "/bulugh/2/31",
+"ref": "2/31",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49328": {
+"share": "/bulugh/2/32",
+"ref": "2/32",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49329": {
+"share": "/bulugh/2/33",
+"ref": "2/33",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49330": {
+"share": "/bulugh/2/34",
+"ref": "2/34",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49331": {
+"share": "/bulugh/2/35",
+"ref": "2/35",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49332": {
+"share": "/bulugh/2/36",
+"ref": "2/36",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49333": {
+"share": "/bulugh/2/37",
+"ref": "2/37",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49334": {
+"share": "/bulugh/2/38",
+"ref": "2/38",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49335": {
+"share": "/bulugh/2/39",
+"ref": "2/39",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49336": {
+"share": "/bulugh/2/40",
+"ref": "2/40",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49337": {
+"share": "/bulugh/2/41",
+"ref": "2/41",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49338": {
+"share": "/bulugh/2/42",
+"ref": "2/42",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49339": {
+"share": "/bulugh/2/43",
+"ref": "2/43",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49340": {
+"share": "/bulugh/2/44",
+"ref": "2/44",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49341": {
+"share": "/bulugh/2/45",
+"ref": "2/45",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49342": {
+"share": "/bulugh/2/46",
+"ref": "2/46",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49343": {
+"share": "/bulugh/2/47",
+"ref": "2/47",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49344": {
+"share": "/bulugh/2/48",
+"ref": "2/48",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49345": {
+"share": "/bulugh/2/49",
+"ref": "2/49",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49346": {
+"share": "/bulugh/2/50",
+"ref": "2/50",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49347": {
+"share": "/bulugh/2/51",
+"ref": "2/51",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49348": {
+"share": "/bulugh/2/53",
+"ref": "2/53",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49349": {
+"share": "/bulugh/2/54",
+"ref": "2/54",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49350": {
+"share": "/bulugh/2/55",
+"ref": "2/55",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49351": {
+"share": "/bulugh/2/56",
+"ref": "2/56",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49352": {
+"share": "/bulugh/2/57",
+"ref": "2/57",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49353": {
+"share": "/bulugh/2/58",
+"ref": "2/58",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49354": {
+"share": "/bulugh/2/59",
+"ref": "2/59",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49355": {
+"share": "/bulugh/2/60",
+"ref": "2/60",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49356": {
+"share": "/bulugh/2/62",
+"ref": "2/62",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49357": {
+"share": "/bulugh/2/63",
+"ref": "2/63",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49358": {
+"share": "/bulugh/2/64",
+"ref": "2/64",
+"ref_kind": "book",
+"ar": true,
+"en": "D"
+},
+"49359": {
+"share": "/bulugh/2/65",
+"ref": "2/65",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49360": {
+"share": "/bulugh/2/66",
+"ref": "2/66",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49361": {
+"share": "/bulugh/2/67",
+"ref": "2/67",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49362": {
+"share": "/bulugh/2/68",
+"ref": "2/68",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49363": {
+"share": "/bulugh/2/69",
+"ref": "2/69",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49364": {
+"share": "/bulugh/2/70",
+"ref": "2/70",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49365": {
+"share": "/bulugh/2/71",
+"ref": "2/71",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49366": {
+"share": "/bulugh/2/72",
+"ref": "2/72",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49367": {
+"share": "/bulugh/2/73",
+"ref": "2/73",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49368": {
+"share": "/bulugh/2/74",
+"ref": "2/74",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49369": {
+"share": "/bulugh/2/75",
+"ref": "2/75",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49370": {
+"share": "/bulugh/2/76",
+"ref": "2/76",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49371": {
+"share": "/bulugh/2/77",
+"ref": "2/77",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49372": {
+"share": "/bulugh/2/78",
+"ref": "2/78",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49373": {
+"share": "/bulugh/2/79",
+"ref": "2/79",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49374": {
+"share": "/bulugh/2/80",
+"ref": "2/80",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49375": {
+"share": "/bulugh/2/81",
+"ref": "2/81",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49376": {
+"share": "/bulugh/2/82",
+"ref": "2/82",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49377": {
+"share": "/bulugh/2/83",
+"ref": "2/83",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49378": {
+"share": "/bulugh/2/84",
+"ref": "2/84",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49379": {
+"share": "/bulugh/2/85",
+"ref": "2/85",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49380": {
+"share": "/bulugh/2/86",
+"ref": "2/86",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49381": {
+"share": "/bulugh/2/87",
+"ref": "2/87",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49382": {
+"share": "/bulugh/2/88",
+"ref": "2/88",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49383": {
+"share": "/bulugh/2/89",
+"ref": "2/89",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49384": {
+"share": "/bulugh/2/90",
+"ref": "2/90",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49385": {
+"share": "/bulugh/2/91",
+"ref": "2/91",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49386": {
+"share": "/bulugh/2/92",
+"ref": "2/92",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49387": {
+"share": "/bulugh/2/93",
+"ref": "2/93",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49388": {
+"share": "/bulugh/2/94",
+"ref": "2/94",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49389": {
+"share": "/bulugh/2/95",
+"ref": "2/95",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49390": {
+"share": "/bulugh/2/96",
+"ref": "2/96",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49391": {
+"share": "/bulugh/2/97",
+"ref": "2/97",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49392": {
+"share": "/bulugh/2/98",
+"ref": "2/98",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49393": {
+"share": "/bulugh/2/99",
+"ref": "2/99",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49394": {
+"share": "/bulugh/2/100",
+"ref": "2/100",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49395": {
+"share": "/bulugh/2/101",
+"ref": "2/101",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49396": {
+"share": "/bulugh/2/102",
+"ref": "2/102",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49397": {
+"share": "/bulugh/2/103",
+"ref": "2/103",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49398": {
+"share": "/bulugh/2/104",
+"ref": "2/104",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49399": {
+"share": "/bulugh/2/105",
+"ref": "2/105",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49400": {
+"share": "/bulugh/2/107",
+"ref": "2/107",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49401": {
+"share": "/bulugh/2/108",
+"ref": "2/108",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49402": {
+"share": "/bulugh/2/109",
+"ref": "2/109",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49403": {
+"share": "/bulugh/2/110",
+"ref": "2/110",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49404": {
+"share": "/bulugh/2/111",
+"ref": "2/111",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49405": {
+"share": "/bulugh/2/112",
+"ref": "2/112",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49406": {
+"share": "/bulugh/2/113",
+"ref": "2/113",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49407": {
+"share": "/bulugh/2/114",
+"ref": "2/114",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49408": {
+"share": "/bulugh/2/115",
+"ref": "2/115",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49409": {
+"share": "/bulugh/2/116",
+"ref": "2/116",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49410": {
+"share": "/bulugh/2/117",
+"ref": "2/117",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49411": {
+"share": "/bulugh/2/118",
+"ref": "2/118",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49412": {
+"share": "/bulugh/2/119",
+"ref": "2/119",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49413": {
+"share": "/bulugh/2/120",
+"ref": "2/120",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49414": {
+"share": "/bulugh/2/121",
+"ref": "2/121",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49415": {
+"share": "/bulugh/2/122",
+"ref": "2/122",
+"ref_kind": "book",
+"ar": true,
+"en": "D"
+},
+"49416": {
+"share": "/bulugh/2/123",
+"ref": "2/123",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49417": {
+"share": "/bulugh/2/124",
+"ref": "2/124",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49418": {
+"share": "/bulugh/2/125",
+"ref": "2/125",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49419": {
+"share": "/bulugh/2/126",
+"ref": "2/126",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49420": {
+"share": "/bulugh/2/127",
+"ref": "2/127",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49421": {
+"share": "/bulugh/2/128",
+"ref": "2/128",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49422": {
+"share": "/bulugh/2/129",
+"ref": "2/129",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49423": {
+"share": "/bulugh/2/130",
+"ref": "2/130",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49424": {
+"share": "/bulugh/2/131",
+"ref": "2/131",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49425": {
+"share": "/bulugh/2/132",
+"ref": "2/132",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49426": {
+"share": "/bulugh/2/133",
+"ref": "2/133",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49427": {
+"share": "/bulugh/2/134",
+"ref": "2/134",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49428": {
+"share": "/bulugh/2/135",
+"ref": "2/135",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49429": {
+"share": "/bulugh/2/136",
+"ref": "2/136",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49430": {
+"share": "/bulugh/2/137",
+"ref": "2/137",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49431": {
+"share": "/bulugh/2/138",
+"ref": "2/138",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49432": {
+"share": "/bulugh/2/139",
+"ref": "2/139",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49433": {
+"share": "/bulugh/2/140",
+"ref": "2/140",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49434": {
+"share": "/bulugh/2/141",
+"ref": "2/141",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49435": {
+"share": "/bulugh/2/142",
+"ref": "2/142",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49436": {
+"share": "/bulugh/2/143",
+"ref": "2/143",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49437": {
+"share": "/bulugh/2/144",
+"ref": "2/144",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49438": {
+"share": "/bulugh/2/145",
+"ref": "2/145",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49439": {
+"share": "/bulugh/2/146",
+"ref": "2/146",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49440": {
+"share": "/bulugh/2/147",
+"ref": "2/147",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49441": {
+"share": "/bulugh/2/148",
+"ref": "2/148",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49442": {
+"share": "/bulugh/2/149",
+"ref": "2/149",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49443": {
+"share": "/bulugh/2/150",
+"ref": "2/150",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49444": {
+"share": "/bulugh/2/151",
+"ref": "2/151",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49445": {
+"share": "/bulugh/2/152",
+"ref": "2/152",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49446": {
+"share": "/bulugh/2/153",
+"ref": "2/153",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49447": {
+"share": "/bulugh/2/154",
+"ref": "2/154",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49448": {
+"share": "/bulugh/2/155",
+"ref": "2/155",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49449": {
+"share": "/bulugh/2/156",
+"ref": "2/156",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49450": {
+"share": "/bulugh/2/157",
+"ref": "2/157",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49451": {
+"share": "/bulugh/2/158",
+"ref": "2/158",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49452": {
+"share": "/bulugh/2/159",
+"ref": "2/159",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49453": {
+"share": "/bulugh/2/160",
+"ref": "2/160",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49454": {
+"share": "/bulugh/2/161",
+"ref": "2/161",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49455": {
+"share": "/bulugh/2/162",
+"ref": "2/162",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49456": {
+"share": "/bulugh/2/163",
+"ref": "2/163",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49457": {
+"share": "/bulugh/2/164",
+"ref": "2/164",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49458": {
+"share": "/bulugh/2/165",
+"ref": "2/165",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49459": {
+"share": "/bulugh/2/166",
+"ref": "2/166",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49460": {
+"share": "/bulugh/2/167",
+"ref": "2/167",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49461": {
+"share": "/bulugh/2/168",
+"ref": "2/168",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49462": {
+"share": "/bulugh/2/169",
+"ref": "2/169",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49463": {
+"share": "/bulugh/2/170",
+"ref": "2/170",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49464": {
+"share": "/bulugh/2/171",
+"ref": "2/171",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49465": {
+"share": "/bulugh/2/172",
+"ref": "2/172",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49466": {
+"share": "/bulugh/2/173",
+"ref": "2/173",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49467": {
+"share": "/bulugh/2/174",
+"ref": "2/174",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49468": {
+"share": "/bulugh/2/175",
+"ref": "2/175",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49469": {
+"share": "/bulugh/2/176",
+"ref": "2/176",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49470": {
+"share": "/bulugh/2/177",
+"ref": "2/177",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49471": {
+"share": "/bulugh/2/178",
+"ref": "2/178",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49472": {
+"share": "/bulugh/2/179",
+"ref": "2/179",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49473": {
+"share": "/bulugh/2/180",
+"ref": "2/180",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49474": {
+"share": "/bulugh/2/181",
+"ref": "2/181",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49475": {
+"share": "/bulugh/2/182",
+"ref": "2/182",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49476": {
+"share": "/bulugh/2/183",
+"ref": "2/183",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49477": {
+"share": "/bulugh/2/184",
+"ref": "2/184",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49478": {
+"share": "/bulugh/2/185",
+"ref": "2/185",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49479": {
+"share": "/bulugh/2/186",
+"ref": "2/186",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49480": {
+"share": "/bulugh/2/187",
+"ref": "2/187",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49481": {
+"share": "/bulugh/2/188",
+"ref": "2/188",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49482": {
+"share": "/bulugh/2/189",
+"ref": "2/189",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49483": {
+"share": "/bulugh/2/190",
+"ref": "2/190",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49484": {
+"share": "/bulugh/2/191",
+"ref": "2/191",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49485": {
+"share": "/bulugh/2/192",
+"ref": "2/192",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49486": {
+"share": "/bulugh/2/193",
+"ref": "2/193",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49487": {
+"share": "/bulugh/2/194",
+"ref": "2/194",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49488": {
+"share": "/bulugh/2/195",
+"ref": "2/195",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49489": {
+"share": "/bulugh/2/196",
+"ref": "2/196",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49490": {
+"share": "/bulugh/2/198",
+"ref": "2/198",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49491": {
+"share": "/bulugh/2/199",
+"ref": "2/199",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49492": {
+"share": "/bulugh/2/200",
+"ref": "2/200",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49493": {
+"share": "/bulugh/2/201",
+"ref": "2/201",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49494": {
+"share": "/bulugh/2/202",
+"ref": "2/202",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49495": {
+"share": "/bulugh/2/203",
+"ref": "2/203",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49496": {
+"share": "/bulugh/2/204",
+"ref": "2/204",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49497": {
+"share": "/bulugh/2/205",
+"ref": "2/205",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49498": {
+"share": "/bulugh/2/206",
+"ref": "2/206",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49499": {
+"share": "/bulugh/2/207",
+"ref": "2/207",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49500": {
+"share": "/bulugh/2/208",
+"ref": "2/208",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49501": {
+"share": "/bulugh/2/209",
+"ref": "2/209",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49502": {
+"share": "/bulugh/2/210",
+"ref": "2/210",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49503": {
+"share": "/bulugh/2/211",
+"ref": "2/211",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49504": {
+"share": "/bulugh/2/212",
+"ref": "2/212",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49505": {
+"share": "/bulugh/2/213",
+"ref": "2/213",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49506": {
+"share": "/bulugh/2/214",
+"ref": "2/214",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49507": {
+"share": "/bulugh/2/215",
+"ref": "2/215",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49508": {
+"share": "/bulugh/2/216",
+"ref": "2/216",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49509": {
+"share": "/bulugh/2/217",
+"ref": "2/217",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49510": {
+"share": "/bulugh/2/218",
+"ref": "2/218",
+"ref_kind": "book",
+"ar": false,
+"en": "E"
+},
+"49511": {
+"share": "/bulugh/2/219",
+"ref": "2/219",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49512": {
+"share": "/bulugh/2/220",
+"ref": "2/220",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49513": {
+"share": "/bulugh/2/221",
+"ref": "2/221",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49514": {
+"share": "/bulugh/2/222",
+"ref": "2/222",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49515": {
+"share": "/bulugh/2/223",
+"ref": "2/223",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49516": {
+"share": "/bulugh/2/224",
+"ref": "2/224",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49517": {
+"share": "/bulugh/2/225",
+"ref": "2/225",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49518": {
+"share": "/bulugh/2/226",
+"ref": "2/226",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49519": {
+"share": "/bulugh/2/227",
+"ref": "2/227",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49520": {
+"share": "/bulugh/2/228",
+"ref": "2/228",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49521": {
+"share": "/bulugh/2/229",
+"ref": "2/229",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49522": {
+"share": "/bulugh/2/230",
+"ref": "2/230",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49523": {
+"share": "/bulugh/2/231",
+"ref": "2/231",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49524": {
+"share": "/bulugh/2/232",
+"ref": "2/232",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49525": {
+"share": "/bulugh/2/233",
+"ref": "2/233",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49526": {
+"share": "/bulugh/2/234",
+"ref": "2/234",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49527": {
+"share": "/bulugh/2/235",
+"ref": "2/235",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49528": {
+"share": "/bulugh/2/236",
+"ref": "2/236",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49529": {
+"share": "/bulugh/2/237",
+"ref": "2/237",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49530": {
+"share": "/bulugh/2/238",
+"ref": "2/238",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49531": {
+"share": "/bulugh/2/239",
+"ref": "2/239",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49532": {
+"share": "/bulugh/2/240",
+"ref": "2/240",
+"ref_kind": "book",
+"ar": false,
+"en": "T"
+},
+"49533": {
+"share": "/bulugh/2/241",
+"ref": "2/241",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49534": {
+"share": "/bulugh/2/242",
+"ref": "2/242",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49535": {
+"share": "/bulugh/2/243",
+"ref": "2/243",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49536": {
+"share": "/bulugh/2/244",
+"ref": "2/244",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49537": {
+"share": "/bulugh/2/245",
+"ref": "2/245",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49538": {
+"share": "/bulugh/2/246",
+"ref": "2/246",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49539": {
+"share": "/bulugh/2/247",
+"ref": "2/247",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49540": {
+"share": "/bulugh/2/248",
+"ref": "2/248",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49541": {
+"share": "/bulugh/2/249",
+"ref": "2/249",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49542": {
+"share": "/bulugh/2/250",
+"ref": "2/250",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49543": {
+"share": "/bulugh/2/251",
+"ref": "2/251",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49544": {
+"share": "/bulugh/2/252",
+"ref": "2/252",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49545": {
+"share": "/bulugh/2/253",
+"ref": "2/253",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49546": {
+"share": "/bulugh/2/254",
+"ref": "2/254",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49547": {
+"share": "/bulugh/2/255",
+"ref": "2/255",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49548": {
+"share": "/bulugh/2/256",
+"ref": "2/256",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49549": {
+"share": "/bulugh/2/257",
+"ref": "2/257",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49550": {
+"share": "/bulugh/2/258",
+"ref": "2/258",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49551": {
+"share": "/bulugh/2/259",
+"ref": "2/259",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49552": {
+"share": "/bulugh/2/260",
+"ref": "2/260",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49553": {
+"share": "/bulugh/2/261",
+"ref": "2/261",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49554": {
+"share": "/bulugh/2/262",
+"ref": "2/262",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49555": {
+"share": "/bulugh/2/263",
+"ref": "2/263",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49556": {
+"share": "/bulugh/2/264",
+"ref": "2/264",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49557": {
+"share": "/bulugh/2/265",
+"ref": "2/265",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49558": {
+"share": "/bulugh/2/266",
+"ref": "2/266",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49559": {
+"share": "/bulugh/2/267",
+"ref": "2/267",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49560": {
+"share": "/bulugh/2/268",
+"ref": "2/268",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49561": {
+"share": "/bulugh/2/269",
+"ref": "2/269",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49562": {
+"share": "/bulugh/2/270",
+"ref": "2/270",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49563": {
+"share": "/bulugh/2/271",
+"ref": "2/271",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49564": {
+"share": "/bulugh/2/272",
+"ref": "2/272",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49565": {
+"share": "/bulugh/2/273",
+"ref": "2/273",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49566": {
+"share": "/bulugh/2/274",
+"ref": "2/274",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49567": {
+"share": "/bulugh/2/275",
+"ref": "2/275",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49568": {
+"share": "/bulugh/2/276",
+"ref": "2/276",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49569": {
+"share": "/bulugh/2/277",
+"ref": "2/277",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49570": {
+"share": "/bulugh/2/278",
+"ref": "2/278",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49571": {
+"share": "/bulugh/2/279",
+"ref": "2/279",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49572": {
+"share": "/bulugh/2/280",
+"ref": "2/280",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49573": {
+"share": "/bulugh/2/281",
+"ref": "2/281",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49574": {
+"share": "/bulugh/2/282",
+"ref": "2/282",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49575": {
+"share": "/bulugh/2/283",
+"ref": "2/283",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49576": {
+"share": "/bulugh/2/284",
+"ref": "2/284",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49577": {
+"share": "/bulugh/2/285",
+"ref": "2/285",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49578": {
+"share": "/bulugh/2/286",
+"ref": "2/286",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49579": {
+"share": "/bulugh/2/287",
+"ref": "2/287",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49580": {
+"share": "/bulugh/2/288",
+"ref": "2/288",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49581": {
+"share": "/bulugh/2/289",
+"ref": "2/289",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49582": {
+"share": "/bulugh/2/290",
+"ref": "2/290",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49583": {
+"share": "/bulugh/2/291",
+"ref": "2/291",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49584": {
+"share": "/bulugh/2/292",
+"ref": "2/292",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49585": {
+"share": "/bulugh/2/293",
+"ref": "2/293",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49586": {
+"share": "/bulugh/2/294",
+"ref": "2/294",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49587": {
+"share": "/bulugh/2/295",
+"ref": "2/295",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49588": {
+"share": "/bulugh/2/296",
+"ref": "2/296",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49589": {
+"share": "/bulugh/2/297",
+"ref": "2/297",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49590": {
+"share": "/bulugh/2/298",
+"ref": "2/298",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49591": {
+"share": "/bulugh/2/299",
+"ref": "2/299",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49592": {
+"share": "/bulugh/2/300",
+"ref": "2/300",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49593": {
+"share": "/bulugh/2/301",
+"ref": "2/301",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49594": {
+"share": "/bulugh/2/302",
+"ref": "2/302",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49595": {
+"share": "/bulugh/2/303",
+"ref": "2/303",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49596": {
+"share": "/bulugh/2/304",
+"ref": "2/304",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49597": {
+"share": "/bulugh/2/305",
+"ref": "2/305",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49598": {
+"share": "/bulugh/2/306",
+"ref": "2/306",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49599": {
+"share": "/bulugh/2/307",
+"ref": "2/307",
+"ref_kind": "book",
+"ar": true,
+"en": "D"
+},
+"49600": {
+"share": "/bulugh/2/308",
+"ref": "2/308",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49601": {
+"share": "/bulugh/2/309",
+"ref": "2/309",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49602": {
+"share": "/bulugh/2/310",
+"ref": "2/310",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49603": {
+"share": "/bulugh/2/311",
+"ref": "2/311",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49604": {
+"share": "/bulugh/2/312",
+"ref": "2/312",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49605": {
+"share": "/bulugh/2/313",
+"ref": "2/313",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49606": {
+"share": "/bulugh/2/314",
+"ref": "2/314",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49607": {
+"share": "/bulugh/2/315",
+"ref": "2/315",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49608": {
+"share": "/bulugh/2/316",
+"ref": "2/316",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49609": {
+"share": "/bulugh/2/317",
+"ref": "2/317",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49610": {
+"share": "/bulugh/2/318",
+"ref": "2/318",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49611": {
+"share": "/bulugh/2/319",
+"ref": "2/319",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49612": {
+"share": "/bulugh/2/320",
+"ref": "2/320",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49613": {
+"share": "/bulugh/2/321",
+"ref": "2/321",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49614": {
+"share": "/bulugh/2/322",
+"ref": "2/322",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49615": {
+"share": "/bulugh/2/323",
+"ref": "2/323",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49616": {
+"share": "/bulugh/2/324",
+"ref": "2/324",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49617": {
+"share": "/bulugh/2/325",
+"ref": "2/325",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49618": {
+"share": "/bulugh/2/326",
+"ref": "2/326",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49619": {
+"share": "/bulugh/2/327",
+"ref": "2/327",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49620": {
+"share": "/bulugh/2/328",
+"ref": "2/328",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49621": {
+"share": "/bulugh/2/329",
+"ref": "2/329",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49622": {
+"share": "/bulugh/2/330",
+"ref": "2/330",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49623": {
+"share": "/bulugh/2/331",
+"ref": "2/331",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49624": {
+"share": "/bulugh/2/332",
+"ref": "2/332",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49625": {
+"share": "/bulugh/2/333",
+"ref": "2/333",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49626": {
+"share": "/bulugh/2/334",
+"ref": "2/334",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49627": {
+"share": "/bulugh/2/335",
+"ref": "2/335",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49628": {
+"share": "/bulugh/2/336",
+"ref": "2/336",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49629": {
+"share": "/bulugh/2/337",
+"ref": "2/337",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49630": {
+"share": "/bulugh/2/338",
+"ref": "2/338",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49631": {
+"share": "/bulugh/2/339",
+"ref": "2/339",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49632": {
+"share": "/bulugh/2/340",
+"ref": "2/340",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49633": {
+"share": "/bulugh/2/341",
+"ref": "2/341",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49634": {
+"share": "/bulugh/2/342",
+"ref": "2/342",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49635": {
+"share": "/bulugh/2/343",
+"ref": "2/343",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49636": {
+"share": "/bulugh/2/344",
+"ref": "2/344",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49637": {
+"share": "/bulugh/2/345",
+"ref": "2/345",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49638": {
+"share": "/bulugh/2/346",
+"ref": "2/346",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49639": {
+"share": "/bulugh/2/347",
+"ref": "2/347",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49640": {
+"share": "/bulugh/2/348",
+"ref": "2/348",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49641": {
+"share": "/bulugh/2/349",
+"ref": "2/349",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49642": {
+"share": "/bulugh/2/350",
+"ref": "2/350",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49643": {
+"share": "/bulugh/2/351",
+"ref": "2/351",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49644": {
+"share": "/bulugh/2/352",
+"ref": "2/352",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49645": {
+"share": "/bulugh/2/353",
+"ref": "2/353",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49646": {
+"share": "/bulugh/2/354",
+"ref": "2/354",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49647": {
+"share": "/bulugh/2/355",
+"ref": "2/355",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49648": {
+"share": "/bulugh/2/356",
+"ref": "2/356",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49649": {
+"share": "/bulugh/2/357",
+"ref": "2/357",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49650": {
+"share": "/bulugh/2/358",
+"ref": "2/358",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49651": {
+"share": "/bulugh/2/359",
+"ref": "2/359",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49652": {
+"share": "/bulugh/2/360",
+"ref": "2/360",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49653": {
+"share": "/bulugh/2/361",
+"ref": "2/361",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49654": {
+"share": "/bulugh/2/362",
+"ref": "2/362",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49655": {
+"share": "/bulugh/2/363",
+"ref": "2/363",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49656": {
+"share": "/bulugh/2/364",
+"ref": "2/364",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49657": {
+"share": "/bulugh/2/365",
+"ref": "2/365",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49658": {
+"share": "/bulugh/2/366",
+"ref": "2/366",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49659": {
+"share": "/bulugh/2/367",
+"ref": "2/367",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49660": {
+"share": "/bulugh/2/368",
+"ref": "2/368",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49661": {
+"share": "/bulugh/2/369",
+"ref": "2/369",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49662": {
+"share": "/bulugh/2/370",
+"ref": "2/370",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49663": {
+"share": "/bulugh/2/371",
+"ref": "2/371",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49664": {
+"share": "/bulugh/2/372",
+"ref": "2/372",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49665": {
+"share": "/bulugh/2/373",
+"ref": "2/373",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49666": {
+"share": "/bulugh/2/374",
+"ref": "2/374",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49667": {
+"share": "/bulugh/2/375",
+"ref": "2/375",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49668": {
+"share": "/bulugh/2/376",
+"ref": "2/376",
+"ref_kind": "book",
+"ar": true,
+"en": "D"
+},
+"49669": {
+"share": "/bulugh/2/377",
+"ref": "2/377",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49670": {
+"share": "/bulugh/2/378",
+"ref": "2/378",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49671": {
+"share": "/bulugh/2/379",
+"ref": "2/379",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49672": {
+"share": "/bulugh/2/380",
+"ref": "2/380",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49673": {
+"share": "/bulugh/2/381",
+"ref": "2/381",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49674": {
+"share": "/bulugh/2/382",
+"ref": "2/382",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49675": {
+"share": "/bulugh/2/383",
+"ref": "2/383",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49676": {
+"share": "/bulugh/2/384",
+"ref": "2/384",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49677": {
+"share": "/bulugh/2/385",
+"ref": "2/385",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49678": {
+"share": "/bulugh/2/386",
+"ref": "2/386",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49679": {
+"share": "/bulugh/2/387",
+"ref": "2/387",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49680": {
+"share": "/bulugh/2/388",
+"ref": "2/388",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49681": {
+"share": "/bulugh/2/389",
+"ref": "2/389",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49682": {
+"share": "/bulugh/2/390",
+"ref": "2/390",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49683": {
+"share": "/bulugh/2/391",
+"ref": "2/391",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49684": {
+"share": "/bulugh/2/392",
+"ref": "2/392",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49685": {
+"share": "/bulugh/2/393",
+"ref": "2/393",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49686": {
+"share": "/bulugh/2/394",
+"ref": "2/394",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49687": {
+"share": "/bulugh/2/395",
+"ref": "2/395",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49688": {
+"share": "/bulugh/2/396",
+"ref": "2/396",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49689": {
+"share": "/bulugh/2/397",
+"ref": "2/397",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49690": {
+"share": "/bulugh/2/398",
+"ref": "2/398",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49691": {
+"share": "/bulugh/2/399",
+"ref": "2/399",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49692": {
+"share": "/bulugh/2/400",
+"ref": "2/400",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49693": {
+"share": "/bulugh/2/401",
+"ref": "2/401",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49694": {
+"share": "/bulugh/2/402",
+"ref": "2/402",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49695": {
+"share": "/bulugh/2/403",
+"ref": "2/403",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49696": {
+"share": "/bulugh/2/404",
+"ref": "2/404",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49697": {
+"share": "/bulugh/2/405",
+"ref": "2/405",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49698": {
+"share": "/bulugh/2/406",
+"ref": "2/406",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49699": {
+"share": "/bulugh/2/407",
+"ref": "2/407",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49700": {
+"share": "/bulugh/2/408",
+"ref": "2/408",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49701": {
+"share": "/bulugh/2/409",
+"ref": "2/409",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49702": {
+"share": "/bulugh/2/410",
+"ref": "2/410",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49703": {
+"share": "/bulugh/2/411",
+"ref": "2/411",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49704": {
+"share": "/bulugh/2/412",
+"ref": "2/412",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49705": {
+"share": "/bulugh/2/413",
+"ref": "2/413",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49706": {
+"share": "/bulugh/2/414",
+"ref": "2/414",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49707": {
+"share": "/bulugh/2/415",
+"ref": "2/415",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49708": {
+"share": "/bulugh/2/416",
+"ref": "2/416",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49709": {
+"share": "/bulugh/2/417",
+"ref": "2/417",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49710": {
+"share": "/bulugh/2/418",
+"ref": "2/418",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49711": {
+"share": "/bulugh/2/419",
+"ref": "2/419",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49712": {
+"share": "/bulugh/2/420",
+"ref": "2/420",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49713": {
+"share": "/bulugh/2/421",
+"ref": "2/421",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49714": {
+"share": "/bulugh/2/422",
+"ref": "2/422",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49715": {
+"share": "/bulugh/2/423",
+"ref": "2/423",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49716": {
+"share": "/bulugh/2/424",
+"ref": "2/424",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49717": {
+"share": "/bulugh/2/425",
+"ref": "2/425",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49718": {
+"share": "/bulugh/2/426",
+"ref": "2/426",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49719": {
+"share": "/bulugh/2/427",
+"ref": "2/427",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49720": {
+"share": "/bulugh/2/428",
+"ref": "2/428",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49721": {
+"share": "/bulugh/2/429",
+"ref": "2/429",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49722": {
+"share": "/bulugh/2/430",
+"ref": "2/430",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49723": {
+"share": "/bulugh/2/431",
+"ref": "2/431",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49724": {
+"share": "/bulugh/2/432",
+"ref": "2/432",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49725": {
+"share": "/bulugh/2/433",
+"ref": "2/433",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49726": {
+"share": "/bulugh/2/434",
+"ref": "2/434",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49727": {
+"share": "/bulugh/2/435",
+"ref": "2/435",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49728": {
+"share": "/bulugh/2/436",
+"ref": "2/436",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49729": {
+"share": "/bulugh/2/437",
+"ref": "2/437",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49730": {
+"share": "/bulugh/2/438",
+"ref": "2/438",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49731": {
+"share": "/bulugh/2/439",
+"ref": "2/439",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49732": {
+"share": "/bulugh/2/440",
+"ref": "2/440",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49733": {
+"share": "/bulugh/2/441",
+"ref": "2/441",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49734": {
+"share": "/bulugh/2/442",
+"ref": "2/442",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49735": {
+"share": "/bulugh/2/443",
+"ref": "2/443",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49736": {
+"share": "/bulugh/2/444",
+"ref": "2/444",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49737": {
+"share": "/bulugh/2/445",
+"ref": "2/445",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49738": {
+"share": "/bulugh/2/447",
+"ref": "2/447",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49739": {
+"share": "/bulugh/2/448",
+"ref": "2/448",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49740": {
+"share": "/bulugh/2/449",
+"ref": "2/449",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49741": {
+"share": "/bulugh/2/450",
+"ref": "2/450",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49742": {
+"share": "/bulugh/2/451",
+"ref": "2/451",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49743": {
+"share": "/bulugh/2/452",
+"ref": "2/452",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49744": {
+"share": "/bulugh/2/453",
+"ref": "2/453",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49745": {
+"share": "/bulugh/2/454",
+"ref": "2/454",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49746": {
+"share": "/bulugh/2/455",
+"ref": "2/455",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49747": {
+"share": "/bulugh/2/456",
+"ref": "2/456",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49748": {
+"share": "/bulugh/2/457",
+"ref": "2/457",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49749": {
+"share": "/bulugh/2/458",
+"ref": "2/458",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49750": {
+"share": "/bulugh/2/459",
+"ref": "2/459",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49751": {
+"share": "/bulugh/2/460",
+"ref": "2/460",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49752": {
+"share": "/bulugh/2/461",
+"ref": "2/461",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49753": {
+"share": "/bulugh/2/462",
+"ref": "2/462",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49754": {
+"share": "/bulugh/2/463",
+"ref": "2/463",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49755": {
+"share": "/bulugh/2/464",
+"ref": "2/464",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"49756": {
+"share": "/bulugh/2/465",
+"ref": "2/465",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49757": {
+"share": "/bulugh/2/466",
+"ref": "2/466",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49758": {
+"share": "/bulugh:532",
+"ref": "532",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49759": {
+"share": "/bulugh:533",
+"ref": "533",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49760": {
+"share": "/bulugh:534",
+"ref": "534",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49761": {
+"share": "/bulugh:535",
+"ref": "535",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49762": {
+"share": "/bulugh:537",
+"ref": "537",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49763": {
+"share": "/bulugh:538",
+"ref": "538",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49764": {
+"share": "/bulugh:539",
+"ref": "539",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49765": {
+"share": "/bulugh:540",
+"ref": "540",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49766": {
+"share": "/bulugh:541",
+"ref": "541",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49767": {
+"share": "/bulugh:542",
+"ref": "542",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49768": {
+"share": "/bulugh:543",
+"ref": "543",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49769": {
+"share": "/bulugh:544",
+"ref": "544",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49770": {
+"share": "/bulugh:545",
+"ref": "545",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49771": {
+"share": "/bulugh:546",
+"ref": "546",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49772": {
+"share": "/bulugh:547",
+"ref": "547",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49773": {
+"share": "/bulugh:548",
+"ref": "548",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49774": {
+"share": "/bulugh:549",
+"ref": "549",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49775": {
+"share": "/bulugh:550",
+"ref": "550",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49776": {
+"share": "/bulugh:551",
+"ref": "551",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49777": {
+"share": "/bulugh:552",
+"ref": "552",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49778": {
+"share": "/bulugh:553",
+"ref": "553",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49779": {
+"share": "/bulugh:554",
+"ref": "554",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49780": {
+"share": "/bulugh:555",
+"ref": "555",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49781": {
+"share": "/bulugh:556",
+"ref": "556",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49782": {
+"share": "/bulugh:557",
+"ref": "557",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49783": {
+"share": "/bulugh:558",
+"ref": "558",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49784": {
+"share": "/bulugh:559",
+"ref": "559",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49785": {
+"share": "/bulugh:560",
+"ref": "560",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49786": {
+"share": "/bulugh:561",
+"ref": "561",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49787": {
+"share": "/bulugh:562",
+"ref": "562",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49788": {
+"share": "/bulugh:563",
+"ref": "563",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49789": {
+"share": "/bulugh:564",
+"ref": "564",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49790": {
+"share": "/bulugh:565",
+"ref": "565",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49791": {
+"share": "/bulugh:566",
+"ref": "566",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49792": {
+"share": "/bulugh:567",
+"ref": "567",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49793": {
+"share": "/bulugh:568",
+"ref": "568",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49794": {
+"share": "/bulugh:569",
+"ref": "569",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49795": {
+"share": "/bulugh:569",
+"ref": "569",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49796": {
+"share": "/bulugh:570",
+"ref": "570",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49797": {
+"share": "/bulugh:571",
+"ref": "571",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49798": {
+"share": "/bulugh:572",
+"ref": "572",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49799": {
+"share": "/bulugh:573",
+"ref": "573",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49800": {
+"share": "/bulugh:574",
+"ref": "574",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49801": {
+"share": "/bulugh:575",
+"ref": "575",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49802": {
+"share": "/bulugh:576",
+"ref": "576",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49803": {
+"share": "/bulugh:577",
+"ref": "577",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49804": {
+"share": "/bulugh:578",
+"ref": "578",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49805": {
+"share": "/bulugh:579",
+"ref": "579",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49806": {
+"share": "/bulugh:580",
+"ref": "580",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49807": {
+"share": "/bulugh:581",
+"ref": "581",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49808": {
+"share": "/bulugh:582",
+"ref": "582",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49809": {
+"share": "/bulugh:583",
+"ref": "583",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49810": {
+"share": "/bulugh:584",
+"ref": "584",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49811": {
+"share": "/bulugh:585",
+"ref": "585",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49812": {
+"share": "/bulugh:586",
+"ref": "586",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49813": {
+"share": "/bulugh:587",
+"ref": "587",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49814": {
+"share": "/bulugh:588",
+"ref": "588",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49815": {
+"share": "/bulugh:589",
+"ref": "589",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49816": {
+"share": "/bulugh:590",
+"ref": "590",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49817": {
+"share": "/bulugh:591",
+"ref": "591",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49818": {
+"share": "/bulugh:592",
+"ref": "592",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49819": {
+"share": "/bulugh:593",
+"ref": "593",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49820": {
+"share": "/bulugh:594",
+"ref": "594",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49821": {
+"share": "/bulugh:595",
+"ref": "595",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49822": {
+"share": "/bulugh:596",
+"ref": "596",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49823": {
+"share": "/bulugh:597",
+"ref": "597",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49824": {
+"share": "/bulugh/4/1",
+"ref": "4/1",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49825": {
+"share": "/bulugh/4/2",
+"ref": "4/2",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49826": {
+"share": "/bulugh/4/3",
+"ref": "4/3",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49827": {
+"share": "/bulugh/4/4",
+"ref": "4/4",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49828": {
+"share": "/bulugh/4/5",
+"ref": "4/5",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49829": {
+"share": "/bulugh/4/6",
+"ref": "4/6",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49830": {
+"share": "/bulugh/4/7",
+"ref": "4/7",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49831": {
+"share": "/bulugh/4/8",
+"ref": "4/8",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49832": {
+"share": "/bulugh/4/9",
+"ref": "4/9",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49833": {
+"share": "/bulugh/4/10",
+"ref": "4/10",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49834": {
+"share": "/bulugh/4/11",
+"ref": "4/11",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49835": {
+"share": "/bulugh/4/12",
+"ref": "4/12",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49836": {
+"share": "/bulugh/4/13",
+"ref": "4/13",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49837": {
+"share": "/bulugh/4/14",
+"ref": "4/14",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49838": {
+"share": "/bulugh/4/15",
+"ref": "4/15",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49839": {
+"share": "/bulugh/4/16",
+"ref": "4/16",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49840": {
+"share": "/bulugh/4/17",
+"ref": "4/17",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49841": {
+"share": "/bulugh/4/18",
+"ref": "4/18",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49842": {
+"share": "/bulugh/4/19",
+"ref": "4/19",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49843": {
+"share": "/bulugh/4/20",
+"ref": "4/20",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"49844": {
+"share": "/bulugh/4/21",
+"ref": "4/21",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49845": {
+"share": "/bulugh/4/22",
+"ref": "4/22",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49846": {
+"share": "/bulugh/4/23",
+"ref": "4/23",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49847": {
+"share": "/bulugh/4/24",
+"ref": "4/24",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49848": {
+"share": "/bulugh/4/25",
+"ref": "4/25",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49849": {
+"share": "/bulugh/4/26",
+"ref": "4/26",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49850": {
+"share": "/bulugh/4/27",
+"ref": "4/27",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49851": {
+"share": "/bulugh/4/28",
+"ref": "4/28",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49852": {
+"share": "/bulugh/4/29",
+"ref": "4/29",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49853": {
+"share": "/bulugh/4/30",
+"ref": "4/30",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49854": {
+"share": "/bulugh/4/31",
+"ref": "4/31",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49855": {
+"share": "/bulugh/4/32",
+"ref": "4/32",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49856": {
+"share": "/bulugh/4/33",
+"ref": "4/33",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49857": {
+"share": "/bulugh/4/34",
+"ref": "4/34",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49858": {
+"share": "/bulugh/4/35",
+"ref": "4/35",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49859": {
+"share": "/bulugh/4/36",
+"ref": "4/36",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49860": {
+"share": "/bulugh/4/37",
+"ref": "4/37",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49861": {
+"share": "/bulugh/4/38",
+"ref": "4/38",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49862": {
+"share": "/bulugh/4/39",
+"ref": "4/39",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49863": {
+"share": "/bulugh/4/40",
+"ref": "4/40",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49864": {
+"share": "/bulugh/4/41",
+"ref": "4/41",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49865": {
+"share": "/bulugh/4/42",
+"ref": "4/42",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49866": {
+"share": "/bulugh/4/43",
+"ref": "4/43",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49867": {
+"share": "/bulugh/4/44",
+"ref": "4/44",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49868": {
+"share": "/bulugh/4/45",
+"ref": "4/45",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49869": {
+"share": "/bulugh/4/46",
+"ref": "4/46",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49870": {
+"share": "/bulugh/4/47",
+"ref": "4/47",
+"ref_kind": "book",
+"ar": false,
+"en": "D"
+},
+"49871": {
+"share": "/bulugh/4/48",
+"ref": "4/48",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49872": {
+"share": "/bulugh/4/49",
+"ref": "4/49",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49873": {
+"share": "/bulugh/4/50",
+"ref": "4/50",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49874": {
+"share": "/bulugh/4/51",
+"ref": "4/51",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49875": {
+"share": "/bulugh/5/1",
+"ref": "5/1",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49876": {
+"share": "/bulugh/5/2",
+"ref": "5/2",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49877": {
+"share": "/bulugh/5/3",
+"ref": "5/3",
+"ref_kind": "book",
+"ar": false,
+"en": "E"
+},
+"49878": {
+"share": "/bulugh/5/4",
+"ref": "5/4",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49879": {
+"share": "/bulugh/5/5",
+"ref": "5/5",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49880": {
+"share": "/bulugh/5/6",
+"ref": "5/6",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49881": {
+"share": "/bulugh/5/7",
+"ref": "5/7",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49882": {
+"share": "/bulugh/5/8",
+"ref": "5/8",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49883": {
+"share": "/bulugh/5/9",
+"ref": "5/9",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49884": {
+"share": "/bulugh/5/10",
+"ref": "5/10",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49885": {
+"share": "/bulugh/5/11",
+"ref": "5/11",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49886": {
+"share": "/bulugh/5/12",
+"ref": "5/12",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49887": {
+"share": "/bulugh/5/13",
+"ref": "5/13",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49888": {
+"share": "/bulugh/5/14",
+"ref": "5/14",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49889": {
+"share": "/bulugh/5/15",
+"ref": "5/15",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49890": {
+"share": "/bulugh/5/16",
+"ref": "5/16",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49891": {
+"share": "/bulugh/5/17",
+"ref": "5/17",
+"ref_kind": "book",
+"ar": false,
+"en": "E"
+},
+"49892": {
+"share": "/bulugh/5/18",
+"ref": "5/18",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49893": {
+"share": "/bulugh/5/19",
+"ref": "5/19",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49894": {
+"share": "/bulugh/5/20",
+"ref": "5/20",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49895": {
+"share": "/bulugh/5/21",
+"ref": "5/21",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49896": {
+"share": "/bulugh/5/22",
+"ref": "5/22",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49897": {
+"share": "/bulugh/5/23",
+"ref": "5/23",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49898": {
+"share": "/bulugh/5/24",
+"ref": "5/24",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49899": {
+"share": "/bulugh/5/25",
+"ref": "5/25",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49900": {
+"share": "/bulugh/5/26",
+"ref": "5/26",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49901": {
+"share": "/bulugh/5/27",
+"ref": "5/27",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49902": {
+"share": "/bulugh/5/28",
+"ref": "5/28",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49903": {
+"share": "/bulugh/5/29",
+"ref": "5/29",
+"ref_kind": "book",
+"ar": false,
+"en": "E"
+},
+"49904": {
+"share": "/bulugh/5/30",
+"ref": "5/30",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49905": {
+"share": "/bulugh/5/31",
+"ref": "5/31",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49906": {
+"share": "/bulugh/5/32",
+"ref": "5/32",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49907": {
+"share": "/bulugh/5/33",
+"ref": "5/33",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49908": {
+"share": "/bulugh/5/34",
+"ref": "5/34",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49909": {
+"share": "/bulugh/5/35",
+"ref": "5/35",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49910": {
+"share": "/bulugh/5/36",
+"ref": "5/36",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49911": {
+"share": "/bulugh/5/37",
+"ref": "5/37",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49912": {
+"share": "/bulugh/5/38",
+"ref": "5/38",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49913": {
+"share": "/bulugh/5/39",
+"ref": "5/39",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49914": {
+"share": "/bulugh/5/40",
+"ref": "5/40",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49915": {
+"share": "/bulugh/5/41",
+"ref": "5/41",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49916": {
+"share": "/bulugh/5/42",
+"ref": "5/42",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49917": {
+"share": "/bulugh/5/43",
+"ref": "5/43",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49918": {
+"share": "/bulugh/5/44",
+"ref": "5/44",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49919": {
+"share": "/bulugh/5/45",
+"ref": "5/45",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49920": {
+"share": "/bulugh/5/46",
+"ref": "5/46",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49921": {
+"share": "/bulugh/5/47",
+"ref": "5/47",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49922": {
+"share": "/bulugh/5/48",
+"ref": "5/48",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49923": {
+"share": "/bulugh/5/49",
+"ref": "5/49",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49924": {
+"share": "/bulugh/5/50",
+"ref": "5/50",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49925": {
+"share": "/bulugh/5/51",
+"ref": "5/51",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49926": {
+"share": "/bulugh/5/52",
+"ref": "5/52",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49927": {
+"share": "/bulugh/5/53",
+"ref": "5/53",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49928": {
+"share": "/bulugh/5/54",
+"ref": "5/54",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49929": {
+"share": "/bulugh/5/55",
+"ref": "5/55",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49930": {
+"share": "/bulugh/5/56",
+"ref": "5/56",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49931": {
+"share": "/bulugh/5/57",
+"ref": "5/57",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49932": {
+"share": "/bulugh/5/58",
+"ref": "5/58",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"49933": {
+"share": "/bulugh:708",
+"ref": "708",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49934": {
+"share": "/bulugh:709",
+"ref": "709",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49935": {
+"share": "/bulugh:710",
+"ref": "710",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49936": {
+"share": "/bulugh:710",
+"ref": "710",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49937": {
+"share": "/bulugh:712",
+"ref": "712",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49938": {
+"share": "/bulugh:713",
+"ref": "713",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49939": {
+"share": "/bulugh:714",
+"ref": "714",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49940": {
+"share": "/bulugh:715",
+"ref": "715",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49941": {
+"share": "/bulugh:716",
+"ref": "716",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49942": {
+"share": "/bulugh:717",
+"ref": "717",
+"ref_kind": "num",
+"ar": false,
+"en": "E"
+},
+"49943": {
+"share": "/bulugh:718",
+"ref": "718",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49944": {
+"share": "/bulugh:719",
+"ref": "719",
+"ref_kind": "num",
+"ar": false,
+"en": "E"
+},
+"49945": {
+"share": "/bulugh:720",
+"ref": "720",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49946": {
+"share": "/bulugh:721",
+"ref": "721",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49947": {
+"share": "/bulugh:722",
+"ref": "722",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49948": {
+"share": "/bulugh:723",
+"ref": "723",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49949": {
+"share": "/bulugh:724",
+"ref": "724",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49950": {
+"share": "/bulugh:725",
+"ref": "725",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49951": {
+"share": "/bulugh:726",
+"ref": "726",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49952": {
+"share": "/bulugh:727",
+"ref": "727",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49953": {
+"share": "/bulugh:728",
+"ref": "728",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49954": {
+"share": "/bulugh:729",
+"ref": "729",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49955": {
+"share": "/bulugh:730",
+"ref": "730",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49956": {
+"share": "/bulugh:731",
+"ref": "731",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49957": {
+"share": "/bulugh:732",
+"ref": "732",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49958": {
+"share": "/bulugh:733",
+"ref": "733",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49959": {
+"share": "/bulugh:734",
+"ref": "734",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49960": {
+"share": "/bulugh:735",
+"ref": "735",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49961": {
+"share": "/bulugh:736",
+"ref": "736",
+"ref_kind": "num",
+"ar": false,
+"en": "E"
+},
+"49962": {
+"share": "/bulugh:737",
+"ref": "737",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49963": {
+"share": "/bulugh:738",
+"ref": "738",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49964": {
+"share": "/bulugh:739",
+"ref": "739",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49965": {
+"share": "/bulugh:740",
+"ref": "740",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49966": {
+"share": "/bulugh:741",
+"ref": "741",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49967": {
+"share": "/bulugh:742",
+"ref": "742",
+"ref_kind": "num",
+"ar": false,
+"en": "E"
+},
+"49968": {
+"share": "/bulugh:743",
+"ref": "743",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49969": {
+"share": "/bulugh:744",
+"ref": "744",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49970": {
+"share": "/bulugh:745",
+"ref": "745",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49971": {
+"share": "/bulugh:746",
+"ref": "746",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49972": {
+"share": "/bulugh:747",
+"ref": "747",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49973": {
+"share": "/bulugh:748",
+"ref": "748",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49974": {
+"share": "/bulugh:749",
+"ref": "749",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49975": {
+"share": "/bulugh:750",
+"ref": "750",
+"ref_kind": "num",
+"ar": false,
+"en": "E"
+},
+"49976": {
+"share": "/bulugh:751",
+"ref": "751",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49977": {
+"share": "/bulugh:752",
+"ref": "752",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49978": {
+"share": "/bulugh:753",
+"ref": "753",
+"ref_kind": "num",
+"ar": false,
+"en": "E"
+},
+"49979": {
+"share": "/bulugh:754",
+"ref": "754",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49980": {
+"share": "/bulugh:755",
+"ref": "755",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49981": {
+"share": "/bulugh:756",
+"ref": "756",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49982": {
+"share": "/bulugh:757",
+"ref": "757",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49983": {
+"share": "/bulugh:758",
+"ref": "758",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49984": {
+"share": "/bulugh:759",
+"ref": "759",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49985": {
+"share": "/bulugh:760",
+"ref": "760",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49986": {
+"share": "/bulugh:762",
+"ref": "762",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49987": {
+"share": "/bulugh:763",
+"ref": "763",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49988": {
+"share": "/bulugh:764",
+"ref": "764",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49989": {
+"share": "/bulugh:765",
+"ref": "765",
+"ref_kind": "num",
+"ar": false,
+"en": "E"
+},
+"49990": {
+"share": "/bulugh:766",
+"ref": "766",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49991": {
+"share": "/bulugh:767",
+"ref": "767",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49992": {
+"share": "/bulugh:768",
+"ref": "768",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49993": {
+"share": "/bulugh:769",
+"ref": "769",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49994": {
+"share": "/bulugh:770",
+"ref": "770",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49995": {
+"share": "/bulugh:771",
+"ref": "771",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49996": {
+"share": "/bulugh:772",
+"ref": "772",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49997": {
+"share": "/bulugh:773",
+"ref": "773",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49998": {
+"share": "/bulugh:774",
+"ref": "774",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49999": {
+"share": "/bulugh:775",
+"ref": "775",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"50000": {
+"share": "/bulugh:776",
+"ref": "776",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"50001": {
+"share": "/bulugh:777",
+"ref": "777",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"50002": {
+"share": "/bulugh:778",
+"ref": "778",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"50003": {
+"share": "/bulugh:779",
+"ref": "779",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"50004": {
+"share": "/bulugh:780",
+"ref": "780",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"50005": {
+"share": "/bulugh:781",
+"ref": "781",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"50006": {
+"share": "/bulugh:782",
+"ref": "782",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"50007": {
+"share": "/bulugh/7/1",
+"ref": "7/1",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50008": {
+"share": "/bulugh/7/2",
+"ref": "7/2",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50009": {
+"share": "/bulugh/7/3",
+"ref": "7/3",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50010": {
+"share": "/bulugh/7/4",
+"ref": "7/4",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50011": {
+"share": "/bulugh/7/5",
+"ref": "7/5",
+"ref_kind": "book",
+"ar": false,
+"en": "T"
+},
+"50012": {
+"share": "/bulugh/7/6",
+"ref": "7/6",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50013": {
+"share": "/bulugh/7/7",
+"ref": "7/7",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50014": {
+"share": "/bulugh/7/8",
+"ref": "7/8",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50015": {
+"share": "/bulugh/7/9",
+"ref": "7/9",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50016": {
+"share": "/bulugh/7/10",
+"ref": "7/10",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50017": {
+"share": "/bulugh/7/11",
+"ref": "7/11",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50018": {
+"share": "/bulugh/7/12",
+"ref": "7/12",
+"ref_kind": "book",
+"ar": false,
+"en": "M"
+},
+"50019": {
+"share": "/bulugh/7/13",
+"ref": "7/13",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50020": {
+"share": "/bulugh/7/14",
+"ref": "7/14",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50021": {
+"share": "/bulugh/7/15",
+"ref": "7/15",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50022": {
+"share": "/bulugh/7/16",
+"ref": "7/16",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50023": {
+"share": "/bulugh/7/17",
+"ref": "7/17",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50024": {
+"share": "/bulugh/7/18",
+"ref": "7/18",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50025": {
+"share": "/bulugh/7/19",
+"ref": "7/19",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50026": {
+"share": "/bulugh/7/20",
+"ref": "7/20",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50027": {
+"share": "/bulugh/7/21",
+"ref": "7/21",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50028": {
+"share": "/bulugh/7/22",
+"ref": "7/22",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50029": {
+"share": "/bulugh/7/23",
+"ref": "7/23",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50030": {
+"share": "/bulugh/7/24",
+"ref": "7/24",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50031": {
+"share": "/bulugh/7/25",
+"ref": "7/25",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50032": {
+"share": "/bulugh/7/26",
+"ref": "7/26",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50033": {
+"share": "/bulugh/7/27",
+"ref": "7/27",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50034": {
+"share": "/bulugh/7/28",
+"ref": "7/28",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50035": {
+"share": "/bulugh/7/29",
+"ref": "7/29",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50036": {
+"share": "/bulugh/7/30",
+"ref": "7/30",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50037": {
+"share": "/bulugh/7/31",
+"ref": "7/31",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50038": {
+"share": "/bulugh/7/32",
+"ref": "7/32",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50039": {
+"share": "/bulugh/7/33",
+"ref": "7/33",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50040": {
+"share": "/bulugh/7/34",
+"ref": "7/34",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50041": {
+"share": "/bulugh/7/35",
+"ref": "7/35",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50042": {
+"share": "/bulugh/7/36",
+"ref": "7/36",
+"ref_kind": "book",
+"ar": false,
+"en": "T"
+},
+"50043": {
+"share": "/bulugh/7/37",
+"ref": "7/37",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50044": {
+"share": "/bulugh/7/38",
+"ref": "7/38",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50045": {
+"share": "/bulugh/7/39",
+"ref": "7/39",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50046": {
+"share": "/bulugh/7/40",
+"ref": "7/40",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50047": {
+"share": "/bulugh/7/41",
+"ref": "7/41",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50048": {
+"share": "/bulugh/7/42",
+"ref": "7/42",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50049": {
+"share": "/bulugh/7/43",
+"ref": "7/43",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50050": {
+"share": "/bulugh/7/44",
+"ref": "7/44",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50051": {
+"share": "/bulugh/7/45",
+"ref": "7/45",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50052": {
+"share": "/bulugh/7/46",
+"ref": "7/46",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50053": {
+"share": "/bulugh/7/47",
+"ref": "7/47",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50054": {
+"share": "/bulugh/7/48",
+"ref": "7/48",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50055": {
+"share": "/bulugh/7/49",
+"ref": "7/49",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50056": {
+"share": "/bulugh/7/50",
+"ref": "7/50",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50057": {
+"share": "/bulugh/7/51",
+"ref": "7/51",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50058": {
+"share": "/bulugh/7/52",
+"ref": "7/52",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50059": {
+"share": "/bulugh/7/53",
+"ref": "7/53",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50060": {
+"share": "/bulugh/7/54",
+"ref": "7/54",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50061": {
+"share": "/bulugh/7/55",
+"ref": "7/55",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50062": {
+"share": "/bulugh/7/56",
+"ref": "7/56",
+"ref_kind": "book",
+"ar": false,
+"en": "T"
+},
+"50063": {
+"share": "/bulugh/7/57",
+"ref": "7/57",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50064": {
+"share": "/bulugh/7/58",
+"ref": "7/58",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50065": {
+"share": "/bulugh/7/59",
+"ref": "7/59",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50066": {
+"share": "/bulugh/7/60",
+"ref": "7/60",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50067": {
+"share": "/bulugh/7/61",
+"ref": "7/61",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50068": {
+"share": "/bulugh/7/62",
+"ref": "7/62",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50069": {
+"share": "/bulugh/7/63",
+"ref": "7/63",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50070": {
+"share": "/bulugh/7/64",
+"ref": "7/64",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50071": {
+"share": "/bulugh/7/65",
+"ref": "7/65",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50072": {
+"share": "/bulugh/7/66",
+"ref": "7/66",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50073": {
+"share": "/bulugh/7/67",
+"ref": "7/67",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50074": {
+"share": "/bulugh/7/68",
+"ref": "7/68",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50075": {
+"share": "/bulugh/7/69",
+"ref": "7/69",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50076": {
+"share": "/bulugh/7/70",
+"ref": "7/70",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50077": {
+"share": "/bulugh/7/71",
+"ref": "7/71",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50078": {
+"share": "/bulugh/7/72",
+"ref": "7/72",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50079": {
+"share": "/bulugh/7/73",
+"ref": "7/73",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50080": {
+"share": "/bulugh/7/74",
+"ref": "7/74",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50081": {
+"share": "/bulugh/7/75",
+"ref": "7/75",
+"ref_kind": "book",
+"ar": false,
+"en": "T"
+},
+"50082": {
+"share": "/bulugh/7/76",
+"ref": "7/76",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50083": {
+"share": "/bulugh/7/77",
+"ref": "7/77",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50084": {
+"share": "/bulugh/7/78",
+"ref": "7/78",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50085": {
+"share": "/bulugh/7/79",
+"ref": "7/79",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50086": {
+"share": "/bulugh/7/80",
+"ref": "7/80",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50087": {
+"share": "/bulugh/7/81",
+"ref": "7/81",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50088": {
+"share": "/bulugh/7/82",
+"ref": "7/82",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50089": {
+"share": "/bulugh/7/83",
+"ref": "7/83",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50090": {
+"share": "/bulugh/7/84",
+"ref": "7/84",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50091": {
+"share": "/bulugh/7/85",
+"ref": "7/85",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50092": {
+"share": "/bulugh/7/86",
+"ref": "7/86",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50093": {
+"share": "/bulugh/7/87",
+"ref": "7/87",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50094": {
+"share": "/bulugh/7/88",
+"ref": "7/88",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50095": {
+"share": "/bulugh/7/89",
+"ref": "7/89",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50096": {
+"share": "/bulugh/7/90",
+"ref": "7/90",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50097": {
+"share": "/bulugh/7/91",
+"ref": "7/91",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50098": {
+"share": "/bulugh/7/92",
+"ref": "7/92",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50099": {
+"share": "/bulugh/7/93",
+"ref": "7/93",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50100": {
+"share": "/bulugh/7/94",
+"ref": "7/94",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50101": {
+"share": "/bulugh/7/95",
+"ref": "7/95",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50102": {
+"share": "/bulugh/7/96",
+"ref": "7/96",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50103": {
+"share": "/bulugh/7/97",
+"ref": "7/97",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50104": {
+"share": "/bulugh/7/98",
+"ref": "7/98",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50105": {
+"share": "/bulugh/7/99",
+"ref": "7/99",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50106": {
+"share": "/bulugh/7/100",
+"ref": "7/100",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50107": {
+"share": "/bulugh/7/101",
+"ref": "7/101",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50108": {
+"share": "/bulugh/7/102",
+"ref": "7/102",
+"ref_kind": "book",
+"ar": false,
+"en": "T"
+},
+"50109": {
+"share": "/bulugh/7/103",
+"ref": "7/103",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50110": {
+"share": "/bulugh/7/104",
+"ref": "7/104",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50111": {
+"share": "/bulugh/7/105",
+"ref": "7/105",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50112": {
+"share": "/bulugh/7/106",
+"ref": "7/106",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50113": {
+"share": "/bulugh/7/107",
+"ref": "7/107",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50114": {
+"share": "/bulugh/7/108",
+"ref": "7/108",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50115": {
+"share": "/bulugh/7/109",
+"ref": "7/109",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50116": {
+"share": "/bulugh/7/110",
+"ref": "7/110",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50117": {
+"share": "/bulugh/7/111",
+"ref": "7/111",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50118": {
+"share": "/bulugh/7/112",
+"ref": "7/112",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50119": {
+"share": "/bulugh/7/113",
+"ref": "7/113",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50120": {
+"share": "/bulugh/7/114",
+"ref": "7/114",
+"ref_kind": "book",
+"ar": false,
+"en": "T"
+},
+"50121": {
+"share": "/bulugh/7/115",
+"ref": "7/115",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50122": {
+"share": "/bulugh/7/116",
+"ref": "7/116",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50123": {
+"share": "/bulugh/7/117",
+"ref": "7/117",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50124": {
+"share": "/bulugh/7/118",
+"ref": "7/118",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50125": {
+"share": "/bulugh/7/119",
+"ref": "7/119",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50126": {
+"share": "/bulugh/7/120",
+"ref": "7/120",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50127": {
+"share": "/bulugh/7/121",
+"ref": "7/121",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50128": {
+"share": "/bulugh/7/122",
+"ref": "7/122",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50129": {
+"share": "/bulugh/7/123",
+"ref": "7/123",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50130": {
+"share": "/bulugh/7/124",
+"ref": "7/124",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50131": {
+"share": "/bulugh/7/125",
+"ref": "7/125",
+"ref_kind": "book",
+"ar": false,
+"en": "T"
+},
+"50132": {
+"share": "/bulugh/7/126",
+"ref": "7/126",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50133": {
+"share": "/bulugh/7/127",
+"ref": "7/127",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50134": {
+"share": "/bulugh/7/128",
+"ref": "7/128",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50135": {
+"share": "/bulugh/7/129",
+"ref": "7/129",
+"ref_kind": "book",
+"ar": false,
+"en": "T"
+},
+"50136": {
+"share": "/bulugh/7/130",
+"ref": "7/130",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50137": {
+"share": "/bulugh/7/131",
+"ref": "7/131",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50138": {
+"share": "/bulugh/7/132",
+"ref": "7/132",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50139": {
+"share": "/bulugh/7/133",
+"ref": "7/133",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50140": {
+"share": "/bulugh/7/134",
+"ref": "7/134",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50141": {
+"share": "/bulugh/7/135",
+"ref": "7/135",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50142": {
+"share": "/bulugh/7/136",
+"ref": "7/136",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50143": {
+"share": "/bulugh/7/137",
+"ref": "7/137",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50144": {
+"share": "/bulugh/7/138",
+"ref": "7/138",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50145": {
+"share": "/bulugh/7/139",
+"ref": "7/139",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50146": {
+"share": "/bulugh/7/140",
+"ref": "7/140",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50147": {
+"share": "/bulugh/7/141",
+"ref": "7/141",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50148": {
+"share": "/bulugh/7/142",
+"ref": "7/142",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50149": {
+"share": "/bulugh/7/143",
+"ref": "7/143",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50150": {
+"share": "/bulugh/7/144",
+"ref": "7/144",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50151": {
+"share": "/bulugh/7/145",
+"ref": "7/145",
+"ref_kind": "book",
+"ar": false,
+"en": "T"
+},
+"50152": {
+"share": "/bulugh/7/146",
+"ref": "7/146",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50153": {
+"share": "/bulugh/7/147",
+"ref": "7/147",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50154": {
+"share": "/bulugh/7/148",
+"ref": "7/148",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50155": {
+"share": "/bulugh/7/149",
+"ref": "7/149",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50156": {
+"share": "/bulugh/7/150",
+"ref": "7/150",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50157": {
+"share": "/bulugh/7/151",
+"ref": "7/151",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50158": {
+"share": "/bulugh/7/152",
+"ref": "7/152",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50159": {
+"share": "/bulugh/7/153",
+"ref": "7/153",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50160": {
+"share": "/bulugh/7/154",
+"ref": "7/154",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50161": {
+"share": "/bulugh/7/155",
+"ref": "7/155",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50162": {
+"share": "/bulugh/7/156",
+"ref": "7/156",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50163": {
+"share": "/bulugh/7/157",
+"ref": "7/157",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50164": {
+"share": "/bulugh/7/158",
+"ref": "7/158",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50165": {
+"share": "/bulugh/7/159",
+"ref": "7/159",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50166": {
+"share": "/bulugh/7/160",
+"ref": "7/160",
+"ref_kind": "book",
+"ar": false,
+"en": "T"
+},
+"50167": {
+"share": "/bulugh/7/161",
+"ref": "7/161",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50168": {
+"share": "/bulugh/7/162",
+"ref": "7/162",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50169": {
+"share": "/bulugh/7/163",
+"ref": "7/163",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50170": {
+"share": "/bulugh/7/164",
+"ref": "7/164",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50171": {
+"share": "/bulugh/7/165",
+"ref": "7/165",
+"ref_kind": "book",
+"ar": false,
+"en": "T"
+},
+"50172": {
+"share": "/bulugh/7/166",
+"ref": "7/166",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50173": {
+"share": "/bulugh/7/167",
+"ref": "7/167",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50174": {
+"share": "/bulugh/7/168",
+"ref": "7/168",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50175": {
+"share": "/bulugh/7/169",
+"ref": "7/169",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50176": {
+"share": "/bulugh/7/170",
+"ref": "7/170",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50177": {
+"share": "/bulugh/7/171",
+"ref": "7/171",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50178": {
+"share": "/bulugh/7/172",
+"ref": "7/172",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50179": {
+"share": "/bulugh/7/173",
+"ref": "7/173",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50180": {
+"share": "/bulugh/7/174",
+"ref": "7/174",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50181": {
+"share": "/bulugh/7/175",
+"ref": "7/175",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50182": {
+"share": "/bulugh/7/176",
+"ref": "7/176",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50183": {
+"share": "/bulugh/7/177",
+"ref": "7/177",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50184": {
+"share": "/bulugh/7/178",
+"ref": "7/178",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50185": {
+"share": "/bulugh/7/179",
+"ref": "7/179",
+"ref_kind": "book",
+"ar": false,
+"en": "T"
+},
+"50186": {
+"share": "/bulugh/7/180",
+"ref": "7/180",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50187": {
+"share": "/bulugh/7/181",
+"ref": "7/181",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50188": {
+"share": "/bulugh/7/182",
+"ref": "7/182",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50189": {
+"share": "/bulugh/7/183",
+"ref": "7/183",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50190": {
+"share": "/bulugh/7/184",
+"ref": "7/184",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50191": {
+"share": "/bulugh/7/185",
+"ref": "7/185",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50192": {
+"share": "/bulugh/7/186",
+"ref": "7/186",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50193": {
+"share": "/bulugh/7/187",
+"ref": "7/187",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50194": {
+"share": "/bulugh/7/188",
+"ref": "7/188",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50195": {
+"share": "/bulugh/7/189",
+"ref": "7/189",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50196": {
+"share": "/bulugh/7/190",
+"ref": "7/190",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50197": {
+"share": "/bulugh/7/191",
+"ref": "7/191",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50198": {
+"share": "/bulugh/7/192",
+"ref": "7/192",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50199": {
+"share": "/bulugh/7/193",
+"ref": "7/193",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50200": {
+"share": "/bulugh/7/194",
+"ref": "7/194",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50201": {
+"share": "/bulugh/7/195",
+"ref": "7/195",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50202": {
+"share": "/bulugh/7/196",
+"ref": "7/196",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50203": {
+"share": "/bulugh/7/197",
+"ref": "7/197",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50204": {
+"share": "/bulugh/7/198",
+"ref": "7/198",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50205": {
+"share": "/bulugh/7/199",
+"ref": "7/199",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50206": {
+"share": "/bulugh/7/200",
+"ref": "7/200",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50207": {
+"share": "/bulugh/7/201",
+"ref": "7/201",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50208": {
+"share": "/bulugh/7/202",
+"ref": "7/202",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50209": {
+"share": "/bulugh/7/203",
+"ref": "7/203",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50210": {
+"share": "/bulugh/7/204",
+"ref": "7/204",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50211": {
+"share": "/bulugh/7/205",
+"ref": "7/205",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50212": {
+"share": "/bulugh/7/206",
+"ref": "7/206",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50213": {
+"share": "/bulugh/7/207",
+"ref": "7/207",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50214": {
+"share": "/bulugh/7/208",
+"ref": "7/208",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50215": {
+"share": "/bulugh/7/209",
+"ref": "7/209",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50216": {
+"share": "/bulugh/7/210",
+"ref": "7/210",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50217": {
+"share": "/bulugh/7/211",
+"ref": "7/211",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50218": {
+"share": "/bulugh/7/212",
+"ref": "7/212",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50219": {
+"share": "/bulugh/7/213",
+"ref": "7/213",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50220": {
+"share": "/bulugh/7/214",
+"ref": "7/214",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50221": {
+"share": "/bulugh/7/215",
+"ref": "7/215",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50222": {
+"share": "/bulugh/7/216",
+"ref": "7/216",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50223": {
+"share": "/bulugh/7/217",
+"ref": "7/217",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50224": {
+"share": "/bulugh/7/218",
+"ref": "7/218",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50225": {
+"share": "/bulugh/7/219",
+"ref": "7/219",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50226": {
+"share": "/bulugh/7/220",
+"ref": "7/220",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50227": {
+"share": "/bulugh/7/221",
+"ref": "7/221",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50228": {
+"share": "/bulugh/7/222",
+"ref": "7/222",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50229": {
+"share": "/bulugh/7/223",
+"ref": "7/223",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50230": {
+"share": "/bulugh/7/224",
+"ref": "7/224",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50231": {
+"share": "/bulugh/7/225",
+"ref": "7/225",
+"ref_kind": "book",
+"ar": false,
+"en": "T"
+},
+"50232": {
+"share": "/bulugh/7/226",
+"ref": "7/226",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50233": {
+"share": "/bulugh/7/227",
+"ref": "7/227",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50234": {
+"share": "/bulugh/7/228",
+"ref": "7/228",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50235": {
+"share": "/bulugh/7/229",
+"ref": "7/229",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50236": {
+"share": "/bulugh/7/230",
+"ref": "7/230",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50237": {
+"share": "/bulugh/7/231",
+"ref": "7/231",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50238": {
+"share": "/bulugh/7/232",
+"ref": "7/232",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50239": {
+"share": "/bulugh/7/233",
+"ref": "7/233",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50240": {
+"share": "/bulugh/8/1",
+"ref": "8/1",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50241": {
+"share": "/bulugh/8/2",
+"ref": "8/2",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50242": {
+"share": "/bulugh/8/3",
+"ref": "8/3",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50243": {
+"share": "/bulugh/8/4",
+"ref": "8/4",
+"ref_kind": "book",
+"ar": false,
+"en": "E"
+},
+"50244": {
+"share": "/bulugh/8/5",
+"ref": "8/5",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50245": {
+"share": "/bulugh/8/6",
+"ref": "8/6",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50246": {
+"share": "/bulugh/8/7",
+"ref": "8/7",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50247": {
+"share": "/bulugh/8/8",
+"ref": "8/8",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50248": {
+"share": "/bulugh/8/9",
+"ref": "8/9",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50249": {
+"share": "/bulugh/8/10",
+"ref": "8/10",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50250": {
+"share": "/bulugh/8/11",
+"ref": "8/11",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50251": {
+"share": "/bulugh/8/12",
+"ref": "8/12",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50252": {
+"share": "/bulugh/8/13",
+"ref": "8/13",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50253": {
+"share": "/bulugh/8/14",
+"ref": "8/14",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50254": {
+"share": "/bulugh/8/15",
+"ref": "8/15",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50255": {
+"share": "/bulugh/8/16",
+"ref": "8/16",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50256": {
+"share": "/bulugh/8/17",
+"ref": "8/17",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50257": {
+"share": "/bulugh/8/18",
+"ref": "8/18",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50258": {
+"share": "/bulugh/8/19",
+"ref": "8/19",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50259": {
+"share": "/bulugh/8/20",
+"ref": "8/20",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50260": {
+"share": "/bulugh/8/21",
+"ref": "8/21",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50261": {
+"share": "/bulugh/8/22",
+"ref": "8/22",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50262": {
+"share": "/bulugh/8/23",
+"ref": "8/23",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50263": {
+"share": "/bulugh/8/24",
+"ref": "8/24",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50264": {
+"share": "/bulugh/8/25",
+"ref": "8/25",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50265": {
+"share": "/bulugh/8/26",
+"ref": "8/26",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50266": {
+"share": "/bulugh/8/27",
+"ref": "8/27",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50267": {
+"share": "/bulugh/8/28",
+"ref": "8/28",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50268": {
+"share": "/bulugh/8/29",
+"ref": "8/29",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50269": {
+"share": "/bulugh/8/30",
+"ref": "8/30",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50270": {
+"share": "/bulugh/8/31",
+"ref": "8/31",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50271": {
+"share": "/bulugh/8/32",
+"ref": "8/32",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50272": {
+"share": "/bulugh/8/33",
+"ref": "8/33",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50273": {
+"share": "/bulugh/8/34",
+"ref": "8/34",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50274": {
+"share": "/bulugh/8/35",
+"ref": "8/35",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50275": {
+"share": "/bulugh/8/36",
+"ref": "8/36",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50276": {
+"share": "/bulugh/8/37",
+"ref": "8/37",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50277": {
+"share": "/bulugh/8/38",
+"ref": "8/38",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50278": {
+"share": "/bulugh/8/39",
+"ref": "8/39",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50279": {
+"share": "/bulugh/8/40",
+"ref": "8/40",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50280": {
+"share": "/bulugh/8/41",
+"ref": "8/41",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50281": {
+"share": "/bulugh/8/42",
+"ref": "8/42",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50282": {
+"share": "/bulugh/8/43",
+"ref": "8/43",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50283": {
+"share": "/bulugh/8/44",
+"ref": "8/44",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50284": {
+"share": "/bulugh/8/45",
+"ref": "8/45",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50285": {
+"share": "/bulugh/8/46",
+"ref": "8/46",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50286": {
+"share": "/bulugh/8/47",
+"ref": "8/47",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50287": {
+"share": "/bulugh/8/48",
+"ref": "8/48",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50288": {
+"share": "/bulugh/8/49",
+"ref": "8/49",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50289": {
+"share": "/bulugh/8/50",
+"ref": "8/50",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50290": {
+"share": "/bulugh/8/51",
+"ref": "8/51",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50291": {
+"share": "/bulugh/8/52",
+"ref": "8/52",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50292": {
+"share": "/bulugh/8/53",
+"ref": "8/53",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50293": {
+"share": "/bulugh/8/54",
+"ref": "8/54",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50294": {
+"share": "/bulugh/8/55",
+"ref": "8/55",
+"ref_kind": "book",
+"ar": false,
+"en": "T"
+},
+"50295": {
+"share": "/bulugh/8/56",
+"ref": "8/56",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50296": {
+"share": "/bulugh/8/57",
+"ref": "8/57",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50297": {
+"share": "/bulugh/8/58",
+"ref": "8/58",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50298": {
+"share": "/bulugh/8/59",
+"ref": "8/59",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50299": {
+"share": "/bulugh/8/60",
+"ref": "8/60",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50300": {
+"share": "/bulugh/8/61",
+"ref": "8/61",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50301": {
+"share": "/bulugh/8/62",
+"ref": "8/62",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50302": {
+"share": "/bulugh/8/63",
+"ref": "8/63",
+"ref_kind": "book",
+"ar": true,
+"en": "D"
+},
+"50303": {
+"share": "/bulugh/8/64",
+"ref": "8/64",
+"ref_kind": "book",
+"ar": false,
+"en": "T"
+},
+"50304": {
+"share": "/bulugh/8/65",
+"ref": "8/65",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50305": {
+"share": "/bulugh/8/66",
+"ref": "8/66",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50306": {
+"share": "/bulugh/8/67",
+"ref": "8/67",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50307": {
+"share": "/bulugh/8/68",
+"ref": "8/68",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50308": {
+"share": "/bulugh/8/69",
+"ref": "8/69",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50309": {
+"share": "/bulugh/8/70",
+"ref": "8/70",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50310": {
+"share": "/bulugh/8/71",
+"ref": "8/71",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50311": {
+"share": "/bulugh/8/72",
+"ref": "8/72",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50312": {
+"share": "/bulugh/8/73",
+"ref": "8/73",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50313": {
+"share": "/bulugh/8/74",
+"ref": "8/74",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50314": {
+"share": "/bulugh/8/75",
+"ref": "8/75",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50315": {
+"share": "/bulugh/8/76",
+"ref": "8/76",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50316": {
+"share": "/bulugh/8/77",
+"ref": "8/77",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50317": {
+"share": "/bulugh/8/78",
+"ref": "8/78",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50318": {
+"share": "/bulugh/8/79",
+"ref": "8/79",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50319": {
+"share": "/bulugh/8/80",
+"ref": "8/80",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50320": {
+"share": "/bulugh/8/81",
+"ref": "8/81",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50321": {
+"share": "/bulugh/8/82",
+"ref": "8/82",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50322": {
+"share": "/bulugh/8/83",
+"ref": "8/83",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50323": {
+"share": "/bulugh/8/84",
+"ref": "8/84",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50324": {
+"share": "/bulugh/8/85",
+"ref": "8/85",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50325": {
+"share": "/bulugh/8/86",
+"ref": "8/86",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50326": {
+"share": "/bulugh/8/87",
+"ref": "8/87",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50327": {
+"share": "/bulugh/8/88",
+"ref": "8/88",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50328": {
+"share": "/bulugh/8/89",
+"ref": "8/89",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50329": {
+"share": "/bulugh/8/90",
+"ref": "8/90",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50330": {
+"share": "/bulugh/8/91",
+"ref": "8/91",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50331": {
+"share": "/bulugh/8/92",
+"ref": "8/92",
+"ref_kind": "book",
+"ar": true,
+"en": "D"
+},
+"50332": {
+"share": "/bulugh/8/93",
+"ref": "8/93",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50333": {
+"share": "/bulugh/8/94",
+"ref": "8/94",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50334": {
+"share": "/bulugh/8/95",
+"ref": "8/95",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50335": {
+"share": "/bulugh/8/96",
+"ref": "8/96",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50336": {
+"share": "/bulugh/8/97",
+"ref": "8/97",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50337": {
+"share": "/bulugh/8/98",
+"ref": "8/98",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50338": {
+"share": "/bulugh/8/99",
+"ref": "8/99",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50339": {
+"share": "/bulugh/8/100",
+"ref": "8/100",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50340": {
+"share": "/bulugh/8/101",
+"ref": "8/101",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50341": {
+"share": "/bulugh/8/102",
+"ref": "8/102",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50342": {
+"share": "/bulugh/8/103",
+"ref": "8/103",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50343": {
+"share": "/bulugh/8/104",
+"ref": "8/104",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50344": {
+"share": "/bulugh/8/105",
+"ref": "8/105",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50345": {
+"share": "/bulugh/8/106",
+"ref": "8/106",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50346": {
+"share": "/bulugh/8/107",
+"ref": "8/107",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50347": {
+"share": "/bulugh/8/108",
+"ref": "8/108",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50348": {
+"share": "/bulugh/8/109",
+"ref": "8/109",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50349": {
+"share": "/bulugh/8/110",
+"ref": "8/110",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50350": {
+"share": "/bulugh/8/111",
+"ref": "8/111",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50351": {
+"share": "/bulugh/8/112",
+"ref": "8/112",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50352": {
+"share": "/bulugh/8/113",
+"ref": "8/113",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50353": {
+"share": "/bulugh/8/114",
+"ref": "8/114",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50354": {
+"share": "/bulugh/8/115",
+"ref": "8/115",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50355": {
+"share": "/bulugh/8/116",
+"ref": "8/116",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50356": {
+"share": "/bulugh/8/117",
+"ref": "8/117",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50357": {
+"share": "/bulugh/8/118",
+"ref": "8/118",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50358": {
+"share": "/bulugh/8/119",
+"ref": "8/119",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50359": {
+"share": "/bulugh/8/120",
+"ref": "8/120",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50360": {
+"share": "/bulugh/8/121",
+"ref": "8/121",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50361": {
+"share": "/bulugh/8/122",
+"ref": "8/122",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50362": {
+"share": "/bulugh/8/123",
+"ref": "8/123",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50363": {
+"share": "/bulugh/8/124",
+"ref": "8/124",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50364": {
+"share": "/bulugh/8/125",
+"ref": "8/125",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50365": {
+"share": "/bulugh/8/126",
+"ref": "8/126",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50366": {
+"share": "/bulugh/8/127",
+"ref": "8/127",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50367": {
+"share": "/bulugh/8/128",
+"ref": "8/128",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50368": {
+"share": "/bulugh/8/129",
+"ref": "8/129",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50369": {
+"share": "/bulugh/8/130",
+"ref": "8/130",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50370": {
+"share": "/bulugh/8/131",
+"ref": "8/131",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50371": {
+"share": "/bulugh/8/132",
+"ref": "8/132",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50372": {
+"share": "/bulugh/8/133",
+"ref": "8/133",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50373": {
+"share": "/bulugh/8/134",
+"ref": "8/134",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50374": {
+"share": "/bulugh/8/135",
+"ref": "8/135",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50375": {
+"share": "/bulugh/8/136",
+"ref": "8/136",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50376": {
+"share": "/bulugh/8/137",
+"ref": "8/137",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50377": {
+"share": "/bulugh/8/138",
+"ref": "8/138",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50378": {
+"share": "/bulugh/8/139",
+"ref": "8/139",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50379": {
+"share": "/bulugh/8/140",
+"ref": "8/140",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50380": {
+"share": "/bulugh/8/141",
+"ref": "8/141",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50381": {
+"share": "/bulugh/8/142",
+"ref": "8/142",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50382": {
+"share": "/bulugh/8/143",
+"ref": "8/143",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50383": {
+"share": "/bulugh/8/144",
+"ref": "8/144",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50384": {
+"share": "/bulugh/8/145",
+"ref": "8/145",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50385": {
+"share": "/bulugh/8/146",
+"ref": "8/146",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50386": {
+"share": "/bulugh/8/147",
+"ref": "8/147",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50387": {
+"share": "/bulugh/8/148",
+"ref": "8/148",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50388": {
+"share": "/bulugh/8/149",
+"ref": "8/149",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50389": {
+"share": "/bulugh/8/150",
+"ref": "8/150",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50390": {
+"share": "/bulugh/8/151",
+"ref": "8/151",
+"ref_kind": "book",
+"ar": false,
+"en": "T"
+},
+"50391": {
+"share": "/bulugh/8/152",
+"ref": "8/152",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50392": {
+"share": "/bulugh/8/153",
+"ref": "8/153",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50393": {
+"share": "/bulugh/8/154",
+"ref": "8/154",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50394": {
+"share": "/bulugh/8/155",
+"ref": "8/155",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50395": {
+"share": "/bulugh/8/156",
+"ref": "8/156",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50396": {
+"share": "/bulugh/8/157",
+"ref": "8/157",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50397": {
+"share": "/bulugh/8/158",
+"ref": "8/158",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50398": {
+"share": "/bulugh/8/159",
+"ref": "8/159",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50399": {
+"share": "/bulugh/8/160",
+"ref": "8/160",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50400": {
+"share": "/bulugh/8/161",
+"ref": "8/161",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50401": {
+"share": "/bulugh/8/162",
+"ref": "8/162",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50402": {
+"share": "/bulugh/8/163",
+"ref": "8/163",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50403": {
+"share": "/bulugh/8/164",
+"ref": "8/164",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50404": {
+"share": "/bulugh/8/165",
+"ref": "8/165",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50405": {
+"share": "/bulugh/8/166",
+"ref": "8/166",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50406": {
+"share": "/bulugh/8/167",
+"ref": "8/167",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50407": {
+"share": "/bulugh/8/168",
+"ref": "8/168",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50408": {
+"share": "/bulugh/8/169",
+"ref": "8/169",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50409": {
+"share": "/bulugh/8/170",
+"ref": "8/170",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50410": {
+"share": "/bulugh/8/171",
+"ref": "8/171",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50411": {
+"share": "/bulugh/8/172",
+"ref": "8/172",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50412": {
+"share": "/bulugh/8/173",
+"ref": "8/173",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50413": {
+"share": "/bulugh/8/174",
+"ref": "8/174",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50414": {
+"share": "/bulugh/8/175",
+"ref": "8/175",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50415": {
+"share": "/bulugh/8/176",
+"ref": "8/176",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50416": {
+"share": "/bulugh/8/177",
+"ref": "8/177",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50417": {
+"share": "/bulugh/8/178",
+"ref": "8/178",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50418": {
+"share": "/bulugh/8/179",
+"ref": "8/179",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50419": {
+"share": "/bulugh/8/180",
+"ref": "8/180",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50420": {
+"share": "/bulugh/8/181",
+"ref": "8/181",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50421": {
+"share": "/bulugh/8/182",
+"ref": "8/182",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50422": {
+"share": "/bulugh/8/183",
+"ref": "8/183",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50423": {
+"share": "/bulugh/8/184",
+"ref": "8/184",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50424": {
+"share": "/bulugh/8/185",
+"ref": "8/185",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50425": {
+"share": "/bulugh/8/186",
+"ref": "8/186",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50426": {
+"share": "/bulugh/8/187",
+"ref": "8/187",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50427": {
+"share": "/bulugh/8/188",
+"ref": "8/188",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50428": {
+"share": "/bulugh/8/189",
+"ref": "8/189",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50429": {
+"share": "/bulugh/8/190",
+"ref": "8/190",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50430": {
+"share": "/bulugh/8/191",
+"ref": "8/191",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50431": {
+"share": "/bulugh/8/192",
+"ref": "8/192",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50432": {
+"share": "/bulugh/8/193",
+"ref": "8/193",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50433": {
+"share": "/bulugh/8/194",
+"ref": "8/194",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50434": {
+"share": "/bulugh/8/195",
+"ref": "8/195",
+"ref_kind": "book",
+"ar": true,
+"en": "M"
+},
+"50435": {
+"share": "/bulugh/8/196",
+"ref": "8/196",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50436": {
+"share": "/bulugh/8/197",
+"ref": "8/197",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50437": {
+"share": "/bulugh/8/198",
+"ref": "8/198",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50438": {
+"share": "/bulugh/8/199",
+"ref": "8/199",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50439": {
+"share": "/bulugh/8/200",
+"ref": "8/200",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50440": {
+"share": "/bulugh/8/201",
+"ref": "8/201",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50441": {
+"share": "/bulugh/8/202",
+"ref": "8/202",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50442": {
+"share": "/bulugh/8/203",
+"ref": "8/203",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50443": {
+"share": "/bulugh/8/204",
+"ref": "8/204",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50444": {
+"share": "/bulugh/8/205",
+"ref": "8/205",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50445": {
+"share": "/bulugh/8/206",
+"ref": "8/206",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50446": {
+"share": "/bulugh/8/207",
+"ref": "8/207",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50447": {
+"share": "/bulugh/8/208",
+"ref": "8/208",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50448": {
+"share": "/bulugh/8/209",
+"ref": "8/209",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50449": {
+"share": "/bulugh/8/210",
+"ref": "8/210",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50450": {
+"share": "/bulugh/8/211",
+"ref": "8/211",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50451": {
+"share": "/bulugh/8/212",
+"ref": "8/212",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50452": {
+"share": "/bulugh/8/213",
+"ref": "8/213",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50453": {
+"share": "/bulugh/8/214",
+"ref": "8/214",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50454": {
+"share": "/bulugh/8/215",
+"ref": "8/215",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50455": {
+"share": "/bulugh/8/216",
+"ref": "8/216",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50456": {
+"share": "/bulugh/8/217",
+"ref": "8/217",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50457": {
+"share": "/bulugh/8/218",
+"ref": "8/218",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50458": {
+"share": "/bulugh/8/219",
+"ref": "8/219",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50459": {
+"share": "/bulugh/8/220",
+"ref": "8/220",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50460": {
+"share": "/bulugh/8/221",
+"ref": "8/221",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50461": {
+"share": "/bulugh/8/222",
+"ref": "8/222",
+"ref_kind": "book",
+"ar": true,
+"en": "T"
+},
+"50462": {
+"share": "/bulugh/9/1",
+"ref": "9/1",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50463": {
+"share": "/bulugh/9/2",
+"ref": "9/2",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50464": {
+"share": "/bulugh/9/3",
+"ref": "9/3",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50465": {
+"share": "/bulugh/9/4",
+"ref": "9/4",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50466": {
+"share": "/bulugh/9/5",
+"ref": "9/5",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50467": {
+"share": "/bulugh/9/6",
+"ref": "9/6",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50468": {
+"share": "/bulugh/9/7",
+"ref": "9/7",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50469": {
+"share": "/bulugh/9/8",
+"ref": "9/8",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50470": {
+"share": "/bulugh/9/9",
+"ref": "9/9",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50471": {
+"share": "/bulugh/9/10",
+"ref": "9/10",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50472": {
+"share": "/bulugh/9/11",
+"ref": "9/11",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50473": {
+"share": "/bulugh/9/12",
+"ref": "9/12",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50474": {
+"share": "/bulugh/9/13",
+"ref": "9/13",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50475": {
+"share": "/bulugh/9/14",
+"ref": "9/14",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50476": {
+"share": "/bulugh/9/15",
+"ref": "9/15",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50477": {
+"share": "/bulugh/9/16",
+"ref": "9/16",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50478": {
+"share": "/bulugh/9/17",
+"ref": "9/17",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50479": {
+"share": "/bulugh/9/18",
+"ref": "9/18",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50480": {
+"share": "/bulugh/9/19",
+"ref": "9/19",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50481": {
+"share": "/bulugh/9/20",
+"ref": "9/20",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50482": {
+"share": "/bulugh/9/21",
+"ref": "9/21",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50483": {
+"share": "/bulugh/9/22",
+"ref": "9/22",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50484": {
+"share": "/bulugh/9/23",
+"ref": "9/23",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50485": {
+"share": "/bulugh/9/24",
+"ref": "9/24",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50486": {
+"share": "/bulugh/9/25",
+"ref": "9/25",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50487": {
+"share": "/bulugh/9/26",
+"ref": "9/26",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50488": {
+"share": "/bulugh/9/27",
+"ref": "9/27",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50489": {
+"share": "/bulugh/9/28",
+"ref": "9/28",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50490": {
+"share": "/bulugh/9/29",
+"ref": "9/29",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50491": {
+"share": "/bulugh/9/30",
+"ref": "9/30",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50492": {
+"share": "/bulugh/9/31",
+"ref": "9/31",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50493": {
+"share": "/bulugh/9/32",
+"ref": "9/32",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50494": {
+"share": "/bulugh/9/33",
+"ref": "9/33",
+"ref_kind": "book",
+"ar": false,
+"en": "E"
+},
+"50495": {
+"share": "/bulugh/9/34",
+"ref": "9/34",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50496": {
+"share": "/bulugh/9/35",
+"ref": "9/35",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50497": {
+"share": "/bulugh/9/36",
+"ref": "9/36",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50498": {
+"share": "/bulugh/9/37",
+"ref": "9/37",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50499": {
+"share": "/bulugh/9/38",
+"ref": "9/38",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50500": {
+"share": "/bulugh/9/39",
+"ref": "9/39",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50501": {
+"share": "/bulugh/9/40",
+"ref": "9/40",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50502": {
+"share": "/bulugh/9/41",
+"ref": "9/41",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50503": {
+"share": "/bulugh/9/42",
+"ref": "9/42",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50504": {
+"share": "/bulugh/9/43",
+"ref": "9/43",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50505": {
+"share": "/bulugh/9/44",
+"ref": "9/44",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50506": {
+"share": "/bulugh/9/45",
+"ref": "9/45",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50507": {
+"share": "/bulugh/9/46",
+"ref": "9/46",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50508": {
+"share": "/bulugh/9/47",
+"ref": "9/47",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50509": {
+"share": "/bulugh/10/1",
+"ref": "10/1",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50510": {
+"share": "/bulugh/10/2",
+"ref": "10/2",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50511": {
+"share": "/bulugh/10/3",
+"ref": "10/3",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50512": {
+"share": "/bulugh/10/4",
+"ref": "10/4",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50513": {
+"share": "/bulugh/10/5",
+"ref": "10/5",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50514": {
+"share": "/bulugh/10/6",
+"ref": "10/6",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50515": {
+"share": "/bulugh/10/7",
+"ref": "10/7",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50516": {
+"share": "/bulugh/10/8",
+"ref": "10/8",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50517": {
+"share": "/bulugh/10/9",
+"ref": "10/9",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50518": {
+"share": "/bulugh/10/10",
+"ref": "10/10",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50519": {
+"share": "/bulugh/10/11",
+"ref": "10/11",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50520": {
+"share": "/bulugh/10/12",
+"ref": "10/12",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50521": {
+"share": "/bulugh/10/13",
+"ref": "10/13",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50522": {
+"share": "/bulugh/10/14",
+"ref": "10/14",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50523": {
+"share": "/bulugh/10/15",
+"ref": "10/15",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50524": {
+"share": "/bulugh/10/16",
+"ref": "10/16",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50525": {
+"share": "/bulugh/10/17",
+"ref": "10/17",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50526": {
+"share": "/bulugh/10/18",
+"ref": "10/18",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50527": {
+"share": "/bulugh/10/19",
+"ref": "10/19",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50528": {
+"share": "/bulugh/10/20",
+"ref": "10/20",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50529": {
+"share": "/bulugh/10/21",
+"ref": "10/21",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50530": {
+"share": "/bulugh/10/22",
+"ref": "10/22",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50531": {
+"share": "/bulugh/10/23",
+"ref": "10/23",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50532": {
+"share": "/bulugh/10/24",
+"ref": "10/24",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50533": {
+"share": "/bulugh/10/25",
+"ref": "10/25",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50534": {
+"share": "/bulugh/10/26",
+"ref": "10/26",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50535": {
+"share": "/bulugh/10/27",
+"ref": "10/27",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50536": {
+"share": "/bulugh/10/28",
+"ref": "10/28",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50537": {
+"share": "/bulugh/10/29",
+"ref": "10/29",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50538": {
+"share": "/bulugh/10/30",
+"ref": "10/30",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50539": {
+"share": "/bulugh/10/31",
+"ref": "10/31",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50540": {
+"share": "/bulugh/10/32",
+"ref": "10/32",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50541": {
+"share": "/bulugh/10/33",
+"ref": "10/33",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50542": {
+"share": "/bulugh/10/34",
+"ref": "10/34",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50543": {
+"share": "/bulugh/10/35",
+"ref": "10/35",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50544": {
+"share": "/bulugh/10/36",
+"ref": "10/36",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50545": {
+"share": "/bulugh/10/37",
+"ref": "10/37",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50546": {
+"share": "/bulugh/10/38",
+"ref": "10/38",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50547": {
+"share": "/bulugh/10/39",
+"ref": "10/39",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50548": {
+"share": "/bulugh/10/40",
+"ref": "10/40",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50549": {
+"share": "/bulugh/10/41",
+"ref": "10/41",
+"ref_kind": "book",
+"ar": false,
+"en": "E"
+},
+"50550": {
+"share": "/bulugh/10/42",
+"ref": "10/42",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50551": {
+"share": "/bulugh/10/43",
+"ref": "10/43",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50552": {
+"share": "/bulugh/10/44",
+"ref": "10/44",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50553": {
+"share": "/bulugh/10/45",
+"ref": "10/45",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50554": {
+"share": "/bulugh/10/46",
+"ref": "10/46",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50555": {
+"share": "/bulugh/10/47",
+"ref": "10/47",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50556": {
+"share": "/bulugh/10/48",
+"ref": "10/48",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50557": {
+"share": "/bulugh/10/49",
+"ref": "10/49",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50558": {
+"share": "/bulugh/10/50",
+"ref": "10/50",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50559": {
+"share": "/bulugh/10/51",
+"ref": "10/51",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50560": {
+"share": "/bulugh/10/52",
+"ref": "10/52",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50561": {
+"share": "/bulugh/10/53",
+"ref": "10/53",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50562": {
+"share": "/bulugh/10/54",
+"ref": "10/54",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50563": {
+"share": "/bulugh/10/55",
+"ref": "10/55",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50564": {
+"share": "/bulugh/10/56",
+"ref": "10/56",
+"ref_kind": "book",
+"ar": false,
+"en": "E"
+},
+"50565": {
+"share": "/bulugh/10/57",
+"ref": "10/57",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50566": {
+"share": "/bulugh/11/1",
+"ref": "11/1",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50567": {
+"share": "/bulugh/11/2",
+"ref": "11/2",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50568": {
+"share": "/bulugh/11/3",
+"ref": "11/3",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50569": {
+"share": "/bulugh/11/4",
+"ref": "11/4",
+"ref_kind": "book",
+"ar": false,
+"en": "E"
+},
+"50570": {
+"share": "/bulugh/11/5",
+"ref": "11/5",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50571": {
+"share": "/bulugh/11/6",
+"ref": "11/6",
+"ref_kind": "book",
+"ar": false,
+"en": "E"
+},
+"50572": {
+"share": "/bulugh/11/7",
+"ref": "11/7",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50573": {
+"share": "/bulugh/11/8",
+"ref": "11/8",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50574": {
+"share": "/bulugh/11/9",
+"ref": "11/9",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50575": {
+"share": "/bulugh/11/10",
+"ref": "11/10",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50576": {
+"share": "/bulugh/11/11",
+"ref": "11/11",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50577": {
+"share": "/bulugh/11/12",
+"ref": "11/12",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50578": {
+"share": "/bulugh/11/13",
+"ref": "11/13",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50579": {
+"share": "/bulugh/11/14",
+"ref": "11/14",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50580": {
+"share": "/bulugh/11/15",
+"ref": "11/15",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50581": {
+"share": "/bulugh/11/16",
+"ref": "11/16",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50582": {
+"share": "/bulugh/11/17",
+"ref": "11/17",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50583": {
+"share": "/bulugh/11/18",
+"ref": "11/18",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50584": {
+"share": "/bulugh/11/19",
+"ref": "11/19",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50585": {
+"share": "/bulugh/11/20",
+"ref": "11/20",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50586": {
+"share": "/bulugh/11/21",
+"ref": "11/21",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50587": {
+"share": "/bulugh/11/22",
+"ref": "11/22",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50588": {
+"share": "/bulugh/11/23",
+"ref": "11/23",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50589": {
+"share": "/bulugh/11/24",
+"ref": "11/24",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50590": {
+"share": "/bulugh/11/25",
+"ref": "11/25",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50591": {
+"share": "/bulugh/11/26",
+"ref": "11/26",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50592": {
+"share": "/bulugh/11/27",
+"ref": "11/27",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50593": {
+"share": "/bulugh/11/28",
+"ref": "11/28",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50594": {
+"share": "/bulugh/11/29",
+"ref": "11/29",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50595": {
+"share": "/bulugh/11/30",
+"ref": "11/30",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50596": {
+"share": "/bulugh/11/31",
+"ref": "11/31",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50597": {
+"share": "/bulugh/11/32",
+"ref": "11/32",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50598": {
+"share": "/bulugh/11/33",
+"ref": "11/33",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50599": {
+"share": "/bulugh/11/34",
+"ref": "11/34",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50600": {
+"share": "/bulugh/11/35",
+"ref": "11/35",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50601": {
+"share": "/bulugh/11/36",
+"ref": "11/36",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50602": {
+"share": "/bulugh/11/37",
+"ref": "11/37",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50603": {
+"share": "/bulugh/11/38",
+"ref": "11/38",
+"ref_kind": "book",
+"ar": false,
+"en": "E"
+},
+"50604": {
+"share": "/bulugh/11/39",
+"ref": "11/39",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50605": {
+"share": "/bulugh/11/40",
+"ref": "11/40",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50606": {
+"share": "/bulugh/11/41",
+"ref": "11/41",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50607": {
+"share": "/bulugh/11/42",
+"ref": "11/42",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50608": {
+"share": "/bulugh/11/43",
+"ref": "11/43",
+"ref_kind": "book",
+"ar": false,
+"en": "E"
+},
+"50609": {
+"share": "/bulugh/11/44",
+"ref": "11/44",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50610": {
+"share": "/bulugh/11/45",
+"ref": "11/45",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50611": {
+"share": "/bulugh/11/46",
+"ref": "11/46",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50612": {
+"share": "/bulugh/11/47",
+"ref": "11/47",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50613": {
+"share": "/bulugh/11/48",
+"ref": "11/48",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50614": {
+"share": "/bulugh/11/49",
+"ref": "11/49",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50615": {
+"share": "/bulugh/11/50",
+"ref": "11/50",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50616": {
+"share": "/bulugh/11/51",
+"ref": "11/51",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50617": {
+"share": "/bulugh/11/52",
+"ref": "11/52",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50618": {
+"share": "/bulugh/11/53",
+"ref": "11/53",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50619": {
+"share": "/bulugh/11/54",
+"ref": "11/54",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50620": {
+"share": "/bulugh/11/55",
+"ref": "11/55",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50621": {
+"share": "/bulugh/11/56",
+"ref": "11/56",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50622": {
+"share": "/bulugh/11/57",
+"ref": "11/57",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50623": {
+"share": "/bulugh/11/58",
+"ref": "11/58",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50624": {
+"share": "/bulugh/11/59",
+"ref": "11/59",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50625": {
+"share": "/bulugh/11/60",
+"ref": "11/60",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50626": {
+"share": "/bulugh/11/61",
+"ref": "11/61",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50627": {
+"share": "/bulugh/11/62",
+"ref": "11/62",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50628": {
+"share": "/bulugh/11/63",
+"ref": "11/63",
+"ref_kind": "book",
+"ar": false,
+"en": "E"
+},
+"50629": {
+"share": "/bulugh/12/1",
+"ref": "12/1",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50630": {
+"share": "/bulugh/12/2",
+"ref": "12/2",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50631": {
+"share": "/bulugh/12/3",
+"ref": "12/3",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50632": {
+"share": "/bulugh/12/4",
+"ref": "12/4",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50633": {
+"share": "/bulugh/12/5",
+"ref": "12/5",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50634": {
+"share": "/bulugh/12/6",
+"ref": "12/6",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50635": {
+"share": "/bulugh/12/7",
+"ref": "12/7",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50636": {
+"share": "/bulugh/12/8",
+"ref": "12/8",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50637": {
+"share": "/bulugh/12/9",
+"ref": "12/9",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50638": {
+"share": "/bulugh/12/10",
+"ref": "12/10",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50639": {
+"share": "/bulugh/12/11",
+"ref": "12/11",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50640": {
+"share": "/bulugh/12/12",
+"ref": "12/12",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50641": {
+"share": "/bulugh/12/13",
+"ref": "12/13",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50642": {
+"share": "/bulugh/12/14",
+"ref": "12/14",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50643": {
+"share": "/bulugh/12/15",
+"ref": "12/15",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50644": {
+"share": "/bulugh/12/16",
+"ref": "12/16",
+"ref_kind": "book",
+"ar": true,
+"en": "D"
+},
+"50645": {
+"share": "/bulugh/12/17",
+"ref": "12/17",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50646": {
+"share": "/bulugh/12/18",
+"ref": "12/18",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50647": {
+"share": "/bulugh/12/19",
+"ref": "12/19",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50648": {
+"share": "/bulugh/12/20",
+"ref": "12/20",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50649": {
+"share": "/bulugh/12/21",
+"ref": "12/21",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50650": {
+"share": "/bulugh/12/22",
+"ref": "12/22",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50651": {
+"share": "/bulugh/12/23",
+"ref": "12/23",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50652": {
+"share": "/bulugh/12/24",
+"ref": "12/24",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50653": {
+"share": "/bulugh/12/25",
+"ref": "12/25",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50654": {
+"share": "/bulugh/12/26",
+"ref": "12/26",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50655": {
+"share": "/bulugh/12/27",
+"ref": "12/27",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50656": {
+"share": "/bulugh/12/28",
+"ref": "12/28",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50657": {
+"share": "/bulugh/12/29",
+"ref": "12/29",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50658": {
+"share": "/bulugh/12/30",
+"ref": "12/30",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50659": {
+"share": "/bulugh/12/31",
+"ref": "12/31",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50660": {
+"share": "/bulugh/12/32",
+"ref": "12/32",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50661": {
+"share": "/bulugh/12/33",
+"ref": "12/33",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50662": {
+"share": "/bulugh/12/34",
+"ref": "12/34",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50663": {
+"share": "/bulugh/12/35",
+"ref": "12/35",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50664": {
+"share": "/bulugh/12/36",
+"ref": "12/36",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50665": {
+"share": "/bulugh/12/37",
+"ref": "12/37",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50666": {
+"share": "/bulugh/12/38",
+"ref": "12/38",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50667": {
+"share": "/bulugh/12/39",
+"ref": "12/39",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50668": {
+"share": "/bulugh/12/40",
+"ref": "12/40",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50669": {
+"share": "/bulugh/12/41",
+"ref": "12/41",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50670": {
+"share": "/bulugh/12/42",
+"ref": "12/42",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50671": {
+"share": "/bulugh/12/43",
+"ref": "12/43",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50672": {
+"share": "/bulugh/12/44",
+"ref": "12/44",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50673": {
+"share": "/bulugh:1374",
+"ref": "1374",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50674": {
+"share": "/bulugh:1375",
+"ref": "1375",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"50675": {
+"share": "/bulugh:1376",
+"ref": "1376",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50676": {
+"share": "/bulugh:1377",
+"ref": "1377",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"50677": {
+"share": "/bulugh:1378",
+"ref": "1378",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50678": {
+"share": "/bulugh:1379",
+"ref": "1379",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50679": {
+"share": "/bulugh:1380",
+"ref": "1380",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50680": {
+"share": "/bulugh:1381",
+"ref": "1381",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50681": {
+"share": "/bulugh:1382",
+"ref": "1382",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"50682": {
+"share": "/bulugh:1383",
+"ref": "1383",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"50683": {
+"share": "/bulugh:1384",
+"ref": "1384",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50684": {
+"share": "/bulugh:1385",
+"ref": "1385",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"50685": {
+"share": "/bulugh:1386",
+"ref": "1386",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50686": {
+"share": "/bulugh:1387",
+"ref": "1387",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"50687": {
+"share": "/bulugh:1388",
+"ref": "1388",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50688": {
+"share": "/bulugh:1389",
+"ref": "1389",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50689": {
+"share": "/bulugh:1390",
+"ref": "1390",
+"ref_kind": "num",
+"ar": false,
+"en": "E"
+},
+"50690": {
+"share": "/bulugh:1391",
+"ref": "1391",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50691": {
+"share": "/bulugh:1392",
+"ref": "1392",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50692": {
+"share": "/bulugh:1393",
+"ref": "1393",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"50693": {
+"share": "/bulugh:1394",
+"ref": "1394",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50694": {
+"share": "/bulugh:1395",
+"ref": "1395",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50695": {
+"share": "/bulugh:1396",
+"ref": "1396",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"50696": {
+"share": "/bulugh:1397",
+"ref": "1397",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50697": {
+"share": "/bulugh:1398",
+"ref": "1398",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50698": {
+"share": "/bulugh:1399",
+"ref": "1399",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"50699": {
+"share": "/bulugh:1400",
+"ref": "1400",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50700": {
+"share": "/bulugh:1401",
+"ref": "1401",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50701": {
+"share": "/bulugh:1402",
+"ref": "1402",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50702": {
+"share": "/bulugh:1403",
+"ref": "1403",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"50703": {
+"share": "/bulugh:1404",
+"ref": "1404",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50704": {
+"share": "/bulugh:1405",
+"ref": "1405",
+"ref_kind": "num",
+"ar": false,
+"en": "T"
+},
+"50705": {
+"share": "/bulugh:1406",
+"ref": "1406",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"50706": {
+"share": "/bulugh:1407",
+"ref": "1407",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"50707": {
+"share": "/bulugh:1408",
+"ref": "1408",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"50708": {
+"share": "/bulugh:1409",
+"ref": "1409",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50709": {
+"share": "/bulugh:1410",
+"ref": "1410",
+"ref_kind": "num",
+"ar": false,
+"en": "T"
+},
+"50710": {
+"share": "/bulugh:1411",
+"ref": "1411",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"50711": {
+"share": "/bulugh:1412",
+"ref": "1412",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"50712": {
+"share": "/bulugh:1413",
+"ref": "1413",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50713": {
+"share": "/bulugh:1414",
+"ref": "1414",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50714": {
+"share": "/bulugh:1415",
+"ref": "1415",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50715": {
+"share": "/bulugh:1416",
+"ref": "1416",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50716": {
+"share": "/bulugh:1417",
+"ref": "1417",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50717": {
+"share": "/bulugh:1418",
+"ref": "1418",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"50718": {
+"share": "/bulugh:1419",
+"ref": "1419",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50719": {
+"share": "/bulugh:1420",
+"ref": "1420",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"50720": {
+"share": "/bulugh:1421",
+"ref": "1421",
+"ref_kind": "num",
+"ar": false,
+"en": "T"
+},
+"50721": {
+"share": "/bulugh:1422",
+"ref": "1422",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50722": {
+"share": "/bulugh:1423",
+"ref": "1423",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"50723": {
+"share": "/bulugh:1424",
+"ref": "1424",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50724": {
+"share": "/bulugh:1425",
+"ref": "1425",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50725": {
+"share": "/bulugh:1426",
+"ref": "1426",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50726": {
+"share": "/bulugh:1427",
+"ref": "1427",
+"ref_kind": "num",
+"ar": false,
+"en": "T"
+},
+"50727": {
+"share": "/bulugh:1428",
+"ref": "1428",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50728": {
+"share": "/bulugh:1429",
+"ref": "1429",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50729": {
+"share": "/bulugh:1430",
+"ref": "1430",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"50730": {
+"share": "/bulugh:1431",
+"ref": "1431",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50731": {
+"share": "/bulugh:1432",
+"ref": "1432",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"50732": {
+"share": "/bulugh/15/1",
+"ref": "15/1",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50733": {
+"share": "/bulugh/15/2",
+"ref": "15/2",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50734": {
+"share": "/bulugh/15/3",
+"ref": "15/3",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50735": {
+"share": "/bulugh/15/4",
+"ref": "15/4",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50736": {
+"share": "/bulugh/15/5",
+"ref": "15/5",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50737": {
+"share": "/bulugh/15/6",
+"ref": "15/6",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50738": {
+"share": "/bulugh/15/7",
+"ref": "15/7",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50739": {
+"share": "/bulugh/15/8",
+"ref": "15/8",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50740": {
+"share": "/bulugh/15/9",
+"ref": "15/9",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50741": {
+"share": "/bulugh/15/10",
+"ref": "15/10",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50742": {
+"share": "/bulugh/15/11",
+"ref": "15/11",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50743": {
+"share": "/bulugh/15/12",
+"ref": "15/12",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50744": {
+"share": "/bulugh/15/13",
+"ref": "15/13",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50745": {
+"share": "/bulugh/15/14",
+"ref": "15/14",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50746": {
+"share": "/bulugh/15/15",
+"ref": "15/15",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50747": {
+"share": "/bulugh/15/16",
+"ref": "15/16",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50748": {
+"share": "/bulugh/15/17",
+"ref": "15/17",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50749": {
+"share": "/bulugh/15/18",
+"ref": "15/18",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50750": {
+"share": "/bulugh/15/19",
+"ref": "15/19",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50751": {
+"share": "/bulugh/15/20",
+"ref": "15/20",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50752": {
+"share": "/bulugh/16/1",
+"ref": "16/1",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50753": {
+"share": "/bulugh/16/2",
+"ref": "16/2",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50754": {
+"share": "/bulugh/16/3",
+"ref": "16/3",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50755": {
+"share": "/bulugh/16/4",
+"ref": "16/4",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50756": {
+"share": "/bulugh/16/5",
+"ref": "16/5",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50757": {
+"share": "/bulugh/16/6",
+"ref": "16/6",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50758": {
+"share": "/bulugh/16/7",
+"ref": "16/7",
+"ref_kind": "book",
+"ar": false,
+"en": "E"
+},
+"50759": {
+"share": "/bulugh/16/8",
+"ref": "16/8",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50760": {
+"share": "/bulugh/16/9",
+"ref": "16/9",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50761": {
+"share": "/bulugh/16/10",
+"ref": "16/10",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50762": {
+"share": "/bulugh/16/11",
+"ref": "16/11",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50763": {
+"share": "/bulugh/16/12",
+"ref": "16/12",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50764": {
+"share": "/bulugh/16/13",
+"ref": "16/13",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50765": {
+"share": "/bulugh/16/14",
+"ref": "16/14",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50766": {
+"share": "/bulugh/16/15",
+"ref": "16/15",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50767": {
+"share": "/bulugh/16/16",
+"ref": "16/16",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50768": {
+"share": "/bulugh/16/17",
+"ref": "16/17",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50769": {
+"share": "/bulugh/16/18",
+"ref": "16/18",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50770": {
+"share": "/bulugh/16/19",
+"ref": "16/19",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50771": {
+"share": "/bulugh/16/20",
+"ref": "16/20",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50772": {
+"share": "/bulugh/16/21",
+"ref": "16/21",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50773": {
+"share": "/bulugh/16/22",
+"ref": "16/22",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50774": {
+"share": "/bulugh/16/23",
+"ref": "16/23",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50775": {
+"share": "/bulugh/16/24",
+"ref": "16/24",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50776": {
+"share": "/bulugh/16/25",
+"ref": "16/25",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50777": {
+"share": "/bulugh/16/26",
+"ref": "16/26",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50778": {
+"share": "/bulugh/16/27",
+"ref": "16/27",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50779": {
+"share": "/bulugh/16/28",
+"ref": "16/28",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50780": {
+"share": "/bulugh/16/29",
+"ref": "16/29",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50781": {
+"share": "/bulugh/16/30",
+"ref": "16/30",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50782": {
+"share": "/bulugh/16/31",
+"ref": "16/31",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50783": {
+"share": "/bulugh/16/32",
+"ref": "16/32",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50784": {
+"share": "/bulugh/16/33",
+"ref": "16/33",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50785": {
+"share": "/bulugh/16/34",
+"ref": "16/34",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50786": {
+"share": "/bulugh/16/35",
+"ref": "16/35",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50787": {
+"share": "/bulugh/16/36",
+"ref": "16/36",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50788": {
+"share": "/bulugh/16/37",
+"ref": "16/37",
+"ref_kind": "book",
+"ar": false,
+"en": "E"
+},
+"50789": {
+"share": "/bulugh/16/38",
+"ref": "16/38",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50790": {
+"share": "/bulugh/16/39",
+"ref": "16/39",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50791": {
+"share": "/bulugh/16/40",
+"ref": "16/40",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50792": {
+"share": "/bulugh/16/41",
+"ref": "16/41",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50793": {
+"share": "/bulugh/16/42",
+"ref": "16/42",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50794": {
+"share": "/bulugh/16/43",
+"ref": "16/43",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50795": {
+"share": "/bulugh/16/44",
+"ref": "16/44",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50796": {
+"share": "/bulugh/16/45",
+"ref": "16/45",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50797": {
+"share": "/bulugh/16/46",
+"ref": "16/46",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50798": {
+"share": "/bulugh/16/47",
+"ref": "16/47",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50799": {
+"share": "/bulugh/16/48",
+"ref": "16/48",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50800": {
+"share": "/bulugh/16/49",
+"ref": "16/49",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50801": {
+"share": "/bulugh/16/50",
+"ref": "16/50",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50802": {
+"share": "/bulugh/16/51",
+"ref": "16/51",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50803": {
+"share": "/bulugh/16/52",
+"ref": "16/52",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50804": {
+"share": "/bulugh/16/53",
+"ref": "16/53",
+"ref_kind": "book",
+"ar": false,
+"en": "E"
+},
+"50805": {
+"share": "/bulugh/16/54",
+"ref": "16/54",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50806": {
+"share": "/bulugh/16/55",
+"ref": "16/55",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50807": {
+"share": "/bulugh/16/56",
+"ref": "16/56",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50808": {
+"share": "/bulugh/16/57",
+"ref": "16/57",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50809": {
+"share": "/bulugh/16/58",
+"ref": "16/58",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50810": {
+"share": "/bulugh/16/59",
+"ref": "16/59",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50811": {
+"share": "/bulugh/16/60",
+"ref": "16/60",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50812": {
+"share": "/bulugh/16/61",
+"ref": "16/61",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50813": {
+"share": "/bulugh/16/62",
+"ref": "16/62",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50814": {
+"share": "/bulugh/16/63",
+"ref": "16/63",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50815": {
+"share": "/bulugh/16/64",
+"ref": "16/64",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50816": {
+"share": "/bulugh/16/65",
+"ref": "16/65",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50817": {
+"share": "/bulugh/16/66",
+"ref": "16/66",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50818": {
+"share": "/bulugh/16/67",
+"ref": "16/67",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50819": {
+"share": "/bulugh/16/68",
+"ref": "16/68",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50820": {
+"share": "/bulugh/16/69",
+"ref": "16/69",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50821": {
+"share": "/bulugh/16/70",
+"ref": "16/70",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50822": {
+"share": "/bulugh/16/71",
+"ref": "16/71",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50823": {
+"share": "/bulugh/16/72",
+"ref": "16/72",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50824": {
+"share": "/bulugh/16/73",
+"ref": "16/73",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50825": {
+"share": "/bulugh/16/74",
+"ref": "16/74",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50826": {
+"share": "/bulugh/16/75",
+"ref": "16/75",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50827": {
+"share": "/bulugh/16/76",
+"ref": "16/76",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50828": {
+"share": "/bulugh/16/77",
+"ref": "16/77",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50829": {
+"share": "/bulugh/16/78",
+"ref": "16/78",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50830": {
+"share": "/bulugh/16/79",
+"ref": "16/79",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50831": {
+"share": "/bulugh/16/80",
+"ref": "16/80",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50832": {
+"share": "/bulugh/16/81",
+"ref": "16/81",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50833": {
+"share": "/bulugh/16/82",
+"ref": "16/82",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50834": {
+"share": "/bulugh/16/83",
+"ref": "16/83",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50835": {
+"share": "/bulugh/16/84",
+"ref": "16/84",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50836": {
+"share": "/bulugh/16/85",
+"ref": "16/85",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50837": {
+"share": "/bulugh/16/86",
+"ref": "16/86",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50838": {
+"share": "/bulugh/16/87",
+"ref": "16/87",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50839": {
+"share": "/bulugh/16/88",
+"ref": "16/88",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50840": {
+"share": "/bulugh/16/89",
+"ref": "16/89",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50841": {
+"share": "/bulugh/16/90",
+"ref": "16/90",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50842": {
+"share": "/bulugh/16/91",
+"ref": "16/91",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50843": {
+"share": "/bulugh/16/92",
+"ref": "16/92",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50844": {
+"share": "/bulugh/16/93",
+"ref": "16/93",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50845": {
+"share": "/bulugh/16/94",
+"ref": "16/94",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50846": {
+"share": "/bulugh/16/95",
+"ref": "16/95",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50847": {
+"share": "/bulugh/16/96",
+"ref": "16/96",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50848": {
+"share": "/bulugh/16/97",
+"ref": "16/97",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50849": {
+"share": "/bulugh/16/98",
+"ref": "16/98",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50850": {
+"share": "/bulugh/16/99",
+"ref": "16/99",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50851": {
+"share": "/bulugh/16/100",
+"ref": "16/100",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50852": {
+"share": "/bulugh/16/101",
+"ref": "16/101",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50853": {
+"share": "/bulugh/16/102",
+"ref": "16/102",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50854": {
+"share": "/bulugh/16/103",
+"ref": "16/103",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50855": {
+"share": "/bulugh/16/104",
+"ref": "16/104",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50856": {
+"share": "/bulugh/16/105",
+"ref": "16/105",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50857": {
+"share": "/bulugh/16/106",
+"ref": "16/106",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50858": {
+"share": "/bulugh/16/107",
+"ref": "16/107",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50859": {
+"share": "/bulugh/16/108",
+"ref": "16/108",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50860": {
+"share": "/bulugh/16/109",
+"ref": "16/109",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50861": {
+"share": "/bulugh/16/110",
+"ref": "16/110",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50862": {
+"share": "/bulugh/16/111",
+"ref": "16/111",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50863": {
+"share": "/bulugh/16/112",
+"ref": "16/112",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50864": {
+"share": "/bulugh/16/113",
+"ref": "16/113",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50865": {
+"share": "/bulugh/16/114",
+"ref": "16/114",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50866": {
+"share": "/bulugh/16/115",
+"ref": "16/115",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50867": {
+"share": "/bulugh/16/116",
+"ref": "16/116",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50868": {
+"share": "/bulugh/16/117",
+"ref": "16/117",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50869": {
+"share": "/bulugh/16/118",
+"ref": "16/118",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50870": {
+"share": "/bulugh/16/119",
+"ref": "16/119",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50871": {
+"share": "/bulugh/16/120",
+"ref": "16/120",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50872": {
+"share": "/bulugh/16/121",
+"ref": "16/121",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50873": {
+"share": "/bulugh/16/122",
+"ref": "16/122",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50874": {
+"share": "/bulugh/16/123",
+"ref": "16/123",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50875": {
+"share": "/bulugh/16/124",
+"ref": "16/124",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50876": {
+"share": "/bulugh/16/125",
+"ref": "16/125",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50877": {
+"share": "/bulugh/16/126",
+"ref": "16/126",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50878": {
+"share": "/bulugh/16/127",
+"ref": "16/127",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50879": {
+"share": "/bulugh/16/128",
+"ref": "16/128",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50880": {
+"share": "/bulugh/16/129",
+"ref": "16/129",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50881": {
+"share": "/bulugh/16/130",
+"ref": "16/130",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50882": {
+"share": "/bulugh/16/131",
+"ref": "16/131",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50883": {
+"share": "/bulugh/16/132",
+"ref": "16/132",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+},
+"50884": {
+"share": "/bulugh/16/133",
+"ref": "16/133",
+"ref_kind": "book",
+"ar": true,
+"en": "E"
+}
+}
+}

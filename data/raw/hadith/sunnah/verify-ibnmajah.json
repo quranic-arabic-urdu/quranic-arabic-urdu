@@ -1,0 +1,105 @@
+{
+"book": "ibnmajah",
+"diff": {
+"224": {
+"en": true,
+"share": "/ibnmajah:224"
+},
+"261": {
+"ar": true,
+"share": "/ibnmajah:261"
+},
+"407": {
+"ar": true,
+"share": "/ibnmajah:407"
+},
+"940": {
+"ar": true,
+"share": "/ibnmajah:940"
+},
+"1652": {
+"ar": true,
+"share": "/ibnmajah:1652"
+},
+"1736": {
+"ar": true,
+"share": "/ibnmajah:1736"
+},
+"1928": {
+"ar": true,
+"share": "/ibnmajah:1928"
+},
+"1929": {
+"num": "1928",
+"ar": true,
+"share": "/ibnmajah:1928"
+},
+"1965": {
+"num": "1955",
+"share": "/ibnmajah:1955"
+},
+"1980": {
+"ar": true,
+"share": "/ibnmajah:1980"
+},
+"2435": {
+"num": "2061",
+"en": true,
+"ar": true,
+"share": "/ibnmajah:2061"
+},
+"2064": {
+"num": "2464",
+"share": "/ibnmajah:2464"
+},
+"2464": {
+"en": true,
+"ar": true,
+"share": "/ibnmajah:2464"
+},
+"2076": {
+"num": "2476",
+"share": "/ibnmajah:2476"
+},
+"2476": {
+"en": true,
+"ar": true,
+"share": "/ibnmajah:2476"
+},
+"2077": {
+"num": "2477",
+"share": "/ibnmajah:2477"
+},
+"2477": {
+"en": true,
+"ar": true,
+"share": "/ibnmajah:2477"
+},
+"2193": {
+"ar": true,
+"share": "/ibnmajah:2193"
+},
+"2528": {
+"en": true,
+"ar": true,
+"share": "/ibnmajah:2528"
+},
+"2533": {
+"en": true,
+"share": "/ibnmajah:2533"
+},
+"3013": {
+"ar": true,
+"share": "/ibnmajah:3013"
+},
+"3731": {
+"ar": true,
+"share": "/ibnmajah:3731"
+}
+},
+"empty": [
+"1955",
+"2490",
+"2497"
+]
+}

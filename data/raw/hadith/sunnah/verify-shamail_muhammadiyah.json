@@ -1,0 +1,2821 @@
+{
+"book": "shamail_muhammadiyah",
+"sunnah_slug": "shamail",
+"note": "key = hadith-json id; en: E exact, T same except trailing [source] tag, M bracketed words missing, D differs, N no English; ar: Arabic letters identical to sunnah.com",
+"entries": {
+"48716": {
+"share": "/shamail:1",
+"ref": "1",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48717": {
+"share": "/shamail:2",
+"ref": "2",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48718": {
+"share": "/shamail:3",
+"ref": "3",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48719": {
+"share": "/shamail:4",
+"ref": "4",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48720": {
+"share": "/shamail:5",
+"ref": "5",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48721": {
+"share": "/shamail:7",
+"ref": "7",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48722": {
+"share": "/shamail:8",
+"ref": "8",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48723": {
+"share": "/shamail:9",
+"ref": "9",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"48724": {
+"share": "/shamail:10",
+"ref": "10",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48725": {
+"share": "/shamail:11",
+"ref": "11",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48726": {
+"share": "/shamail:12",
+"ref": "12",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48727": {
+"share": "/shamail:13",
+"ref": "13",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48728": {
+"share": "/shamail:14",
+"ref": "14",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48729": {
+"share": "/shamail:15",
+"ref": "15",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48730": {
+"share": "/shamail:16",
+"ref": "16",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48731": {
+"share": "/shamail:17",
+"ref": "17",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48732": {
+"share": "/shamail:18",
+"ref": "18",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48733": {
+"share": "/shamail:19",
+"ref": "19",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48734": {
+"share": "/shamail:20",
+"ref": "20",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48735": {
+"share": "/shamail:21",
+"ref": "21",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48736": {
+"share": "/shamail:22",
+"ref": "22",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48737": {
+"share": "/shamail:23",
+"ref": "23",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48738": {
+"share": "/shamail:24",
+"ref": "24",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48739": {
+"share": "/shamail:25",
+"ref": "25",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48740": {
+"share": "/shamail:26",
+"ref": "26",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48741": {
+"share": "/shamail:27",
+"ref": "27",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48742": {
+"share": "/shamail:28",
+"ref": "28",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48743": {
+"share": "/shamail:29",
+"ref": "29",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48744": {
+"share": "/shamail:30",
+"ref": "30",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48745": {
+"share": "/shamail:31",
+"ref": "31",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48746": {
+"share": "/shamail:32",
+"ref": "32",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48747": {
+"share": "/shamail:33",
+"ref": "33",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48748": {
+"share": "/shamail:34",
+"ref": "34",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48749": {
+"share": "/shamail:35",
+"ref": "35",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48750": {
+"share": "/shamail:36",
+"ref": "36",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48751": {
+"share": "/shamail:37",
+"ref": "37",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48752": {
+"share": "/shamail:38",
+"ref": "38",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48753": {
+"share": "/shamail:39",
+"ref": "39",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48754": {
+"share": "/shamail:40",
+"ref": "40",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48755": {
+"share": "/shamail:41",
+"ref": "41",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48756": {
+"share": "/shamail:42",
+"ref": "42",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48757": {
+"share": "/shamail:43",
+"ref": "43",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48758": {
+"share": "/shamail:44",
+"ref": "44",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48759": {
+"share": "/shamail:45",
+"ref": "45",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48760": {
+"share": "/shamail:46",
+"ref": "46",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48761": {
+"share": "/shamail:47",
+"ref": "47",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48762": {
+"share": "/shamail:48",
+"ref": "48",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48763": {
+"share": "/shamail:49",
+"ref": "49",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48764": {
+"share": "/shamail:50",
+"ref": "50",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"48765": {
+"share": "/shamail:51",
+"ref": "51",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48766": {
+"share": "/shamail:52",
+"ref": "52",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48767": {
+"share": "/shamail:53",
+"ref": "53",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48768": {
+"share": "/shamail:54",
+"ref": "54",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48769": {
+"share": "/shamail:55",
+"ref": "55",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48770": {
+"share": "/shamail:56",
+"ref": "56",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48771": {
+"share": "/shamail:57",
+"ref": "57",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48772": {
+"share": "/shamail:58",
+"ref": "58",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48773": {
+"share": "/shamail:59",
+"ref": "59",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48774": {
+"share": "/shamail:60",
+"ref": "60",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48775": {
+"share": "/shamail:61",
+"ref": "61",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48776": {
+"share": "/shamail:63",
+"ref": "63",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48777": {
+"share": "/shamail:64",
+"ref": "64",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48778": {
+"share": "/shamail:65",
+"ref": "65",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48779": {
+"share": "/shamail:66",
+"ref": "66",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48780": {
+"share": "/shamail:67",
+"ref": "67",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48781": {
+"share": "/shamail:68",
+"ref": "68",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48782": {
+"share": "/shamail:69",
+"ref": "69",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48783": {
+"share": "/shamail:70",
+"ref": "70",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48784": {
+"share": "/shamail:71",
+"ref": "71",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48785": {
+"share": "/shamail:368",
+"ref": "368",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48786": {
+"share": "/shamail:369",
+"ref": "369",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48787": {
+"share": "/shamail:72",
+"ref": "72",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48788": {
+"share": "/shamail:73",
+"ref": "73",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"48789": {
+"share": "/shamail:74",
+"ref": "74",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48790": {
+"share": "/shamail:75",
+"ref": "75",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48791": {
+"share": "/shamail:76",
+"ref": "76",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48792": {
+"share": "/shamail:77",
+"ref": "77",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48793": {
+"share": "/shamail:78",
+"ref": "78",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48794": {
+"share": "/shamail:79",
+"ref": "79",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48795": {
+"share": "/shamail:80",
+"ref": "80",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48796": {
+"share": "/shamail:82",
+"ref": "82",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48797": {
+"share": "/shamail:83",
+"ref": "83",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48798": {
+"share": "/shamail:84",
+"ref": "84",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48799": {
+"share": "/shamail:85",
+"ref": "85",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48800": {
+"share": "/shamail:86",
+"ref": "86",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48801": {
+"share": "/shamail:87",
+"ref": "87",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48802": {
+"share": "/shamail:88",
+"ref": "88",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48803": {
+"share": "/shamail:89",
+"ref": "89",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48804": {
+"share": "/shamail:90",
+"ref": "90",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48805": {
+"share": "/shamail:91",
+"ref": "91",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48806": {
+"share": "/shamail:92",
+"ref": "92",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48807": {
+"share": "/shamail:93",
+"ref": "93",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48808": {
+"share": "/shamail:94",
+"ref": "94",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48809": {
+"share": "/shamail:96",
+"ref": "96",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48810": {
+"share": "/shamail:97",
+"ref": "97",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48811": {
+"share": "/shamail:98",
+"ref": "98",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48812": {
+"share": "/shamail:99",
+"ref": "99",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48813": {
+"share": "/shamail:100",
+"ref": "100",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48814": {
+"share": "/shamail:101",
+"ref": "101",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48815": {
+"share": "/shamail:102",
+"ref": "102",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48816": {
+"share": "/shamail:103",
+"ref": "103",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48817": {
+"share": "/shamail:104",
+"ref": "104",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48818": {
+"share": "/shamail:105",
+"ref": "105",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48819": {
+"share": "/shamail:106",
+"ref": "106",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48820": {
+"share": "/shamail:107",
+"ref": "107",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48821": {
+"share": "/shamail:109",
+"ref": "109",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48822": {
+"share": "/shamail:110",
+"ref": "110",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48823": {
+"share": "/shamail:111",
+"ref": "111",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48824": {
+"share": "/shamail:112",
+"ref": "112",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48825": {
+"share": "/shamail:113",
+"ref": "113",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48826": {
+"share": "/shamail:114",
+"ref": "114",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48827": {
+"share": "/shamail:115",
+"ref": "115",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48828": {
+"share": "/shamail:116",
+"ref": "116",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48829": {
+"share": "/shamail:117",
+"ref": "117",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"48830": {
+"share": "/shamail:118",
+"ref": "118",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48831": {
+"share": "/shamail:119",
+"ref": "119",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48832": {
+"share": "/shamail:120",
+"ref": "120",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48833": {
+"share": "/shamail:121",
+"ref": "121",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48834": {
+"share": "/shamail:122",
+"ref": "122",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48835": {
+"share": "/shamail:123",
+"ref": "123",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48836": {
+"share": "/shamail:124",
+"ref": "124",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48837": {
+"share": "/shamail:125",
+"ref": "125",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48838": {
+"share": "/shamail:126",
+"ref": "126",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48839": {
+"share": "/shamail:127",
+"ref": "127",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48840": {
+"share": "/shamail:128",
+"ref": "128",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48841": {
+"share": "/shamail:129",
+"ref": "129",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48842": {
+"share": "/shamail:130",
+"ref": "130",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48843": {
+"share": "/shamail:131",
+"ref": "131",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48844": {
+"share": "/shamail:132",
+"ref": "132",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48845": {
+"share": "/shamail:133",
+"ref": "133",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48846": {
+"share": "/shamail:134",
+"ref": "134",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48847": {
+"share": "/shamail:135",
+"ref": "135",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48848": {
+"share": "/shamail:136",
+"ref": "136",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48849": {
+"share": "/shamail:137",
+"ref": "137",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48850": {
+"share": "/shamail:138",
+"ref": "138",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48851": {
+"share": "/shamail:140",
+"ref": "140",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48852": {
+"share": "/shamail:141",
+"ref": "141",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48853": {
+"share": "/shamail:142",
+"ref": "142",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48854": {
+"share": "/shamail:143",
+"ref": "143",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48855": {
+"share": "/shamail:144",
+"ref": "144",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48856": {
+"share": "/shamail:145",
+"ref": "145",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48857": {
+"share": "/shamail:146",
+"ref": "146",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48858": {
+"share": "/shamail:147",
+"ref": "147",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48859": {
+"share": "/shamail:148",
+"ref": "148",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48860": {
+"share": "/shamail:149",
+"ref": "149",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48861": {
+"share": "/shamail:150",
+"ref": "150",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48862": {
+"share": "/shamail:151",
+"ref": "151",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48863": {
+"share": "/shamail:152",
+"ref": "152",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48864": {
+"share": "/shamail:153",
+"ref": "153",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48865": {
+"share": "/shamail:154",
+"ref": "154",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48866": {
+"share": "/shamail:155",
+"ref": "155",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48867": {
+"share": "/shamail:156",
+"ref": "156",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48868": {
+"share": "/shamail:157",
+"ref": "157",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48869": {
+"share": "/shamail:158",
+"ref": "158",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48870": {
+"share": "/shamail:159",
+"ref": "159",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48871": {
+"share": "/shamail:160",
+"ref": "160",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48872": {
+"share": "/shamail:161",
+"ref": "161",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48873": {
+"share": "/shamail:162",
+"ref": "162",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48874": {
+"share": "/shamail:163",
+"ref": "163",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48875": {
+"share": "/shamail:164",
+"ref": "164",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48876": {
+"share": "/shamail:165",
+"ref": "165",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48877": {
+"share": "/shamail:166",
+"ref": "166",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48878": {
+"share": "/shamail:167",
+"ref": "167",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"48879": {
+"share": "/shamail:168",
+"ref": "168",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48880": {
+"share": "/shamail:169",
+"ref": "169",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48881": {
+"share": "/shamail:170",
+"ref": "170",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48882": {
+"share": "/shamail:171",
+"ref": "171",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48883": {
+"share": "/shamail:172",
+"ref": "172",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48884": {
+"share": "/shamail:173",
+"ref": "173",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48885": {
+"share": "/shamail:174",
+"ref": "174",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48886": {
+"share": "/shamail:175",
+"ref": "175",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48887": {
+"share": "/shamail:176",
+"ref": "176",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48888": {
+"share": "/shamail:177",
+"ref": "177",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48889": {
+"share": "/shamail:178",
+"ref": "178",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48890": {
+"share": "/shamail:179",
+"ref": "179",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48891": {
+"share": "/shamail:180",
+"ref": "180",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48892": {
+"share": "/shamail:181",
+"ref": "181",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48893": {
+"share": "/shamail:182",
+"ref": "182",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48894": {
+"share": "/shamail:183",
+"ref": "183",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48895": {
+"share": "/shamail:184",
+"ref": "184",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48896": {
+"share": "/shamail:185",
+"ref": "185",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48897": {
+"share": "/shamail:186",
+"ref": "186",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48898": {
+"share": "/shamail:187",
+"ref": "187",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48899": {
+"share": "/shamail:188",
+"ref": "188",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48900": {
+"share": "/shamail:189",
+"ref": "189",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48901": {
+"share": "/shamail:190",
+"ref": "190",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48902": {
+"share": "/shamail:191",
+"ref": "191",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48903": {
+"share": "/shamail:192",
+"ref": "192",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48904": {
+"share": "/shamail:193",
+"ref": "193",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48905": {
+"share": "/shamail:194",
+"ref": "194",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48906": {
+"share": "/shamail:195",
+"ref": "195",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48907": {
+"share": "/shamail:196",
+"ref": "196",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48908": {
+"share": "/shamail:197",
+"ref": "197",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48909": {
+"share": "/shamail:198",
+"ref": "198",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48910": {
+"share": "/shamail:199",
+"ref": "199",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48911": {
+"share": "/shamail:200",
+"ref": "200",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"48912": {
+"share": "/shamail:201",
+"ref": "201",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48913": {
+"share": "/shamail:202",
+"ref": "202",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48914": {
+"share": "/shamail:203",
+"ref": "203",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48915": {
+"share": "/shamail:204",
+"ref": "204",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48916": {
+"share": "/shamail:205",
+"ref": "205",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48917": {
+"share": "/shamail:206",
+"ref": "206",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48918": {
+"share": "/shamail:207",
+"ref": "207",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48919": {
+"share": "/shamail:208",
+"ref": "208",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48920": {
+"share": "/shamail:209",
+"ref": "209",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48921": {
+"share": "/shamail:210",
+"ref": "210",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48922": {
+"share": "/shamail:211",
+"ref": "211",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48923": {
+"share": "/shamail:212",
+"ref": "212",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48924": {
+"share": "/shamail:213",
+"ref": "213",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48925": {
+"share": "/shamail:214",
+"ref": "214",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48926": {
+"share": "/shamail:215",
+"ref": "215",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48927": {
+"share": "/shamail:216",
+"ref": "216",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48928": {
+"share": "/shamail:217",
+"ref": "217",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48929": {
+"share": "/shamail:218",
+"ref": "218",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48930": {
+"share": "/shamail:220",
+"ref": "220",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48931": {
+"share": "/shamail:221",
+"ref": "221",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48932": {
+"share": "/shamail:222",
+"ref": "222",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48933": {
+"share": "/shamail:223",
+"ref": "223",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48934": {
+"share": "/shamail:224",
+"ref": "224",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"48935": {
+"share": "/shamail:225",
+"ref": "225",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48936": {
+"share": "/shamail:226",
+"ref": "226",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48937": {
+"share": "/shamail:227",
+"ref": "227",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48938": {
+"share": "/shamail:228",
+"ref": "228",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48939": {
+"share": "/shamail:229",
+"ref": "229",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48940": {
+"share": "/shamail:230",
+"ref": "230",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48941": {
+"share": "/shamail:231",
+"ref": "231",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48942": {
+"share": "/shamail:232",
+"ref": "232",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"48943": {
+"share": "/shamail:233",
+"ref": "233",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48944": {
+"share": "/shamail:234",
+"ref": "234",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48945": {
+"share": "/shamail:235",
+"ref": "235",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48946": {
+"share": "/shamail:236",
+"ref": "236",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48947": {
+"share": "/shamail:237",
+"ref": "237",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48948": {
+"share": "/shamail:238",
+"ref": "238",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48949": {
+"share": "/shamail:239",
+"ref": "239",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48950": {
+"share": "/shamail:240",
+"ref": "240",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48951": {
+"share": "/shamail:241",
+"ref": "241",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48952": {
+"share": "/shamail:242",
+"ref": "242",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48953": {
+"share": "/shamail:244",
+"ref": "244",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48954": {
+"share": "/shamail:245",
+"ref": "245",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"48955": {
+"share": "/shamail:246",
+"ref": "246",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48956": {
+"share": "/shamail:247",
+"ref": "247",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48957": {
+"share": "/shamail:248",
+"ref": "248",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48958": {
+"share": "/shamail:249",
+"ref": "249",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48959": {
+"share": "/shamail:251",
+"ref": "251",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"48960": {
+"share": "/shamail:252",
+"ref": "252",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"48961": {
+"share": "/shamail:253",
+"ref": "253",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48962": {
+"share": "/shamail:255",
+"ref": "255",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48963": {
+"share": "/shamail:256",
+"ref": "256",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"48964": {
+"share": "/shamail:257",
+"ref": "257",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48965": {
+"share": "/shamail:258",
+"ref": "258",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48966": {
+"share": "/shamail:259",
+"ref": "259",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48967": {
+"share": "/shamail:260",
+"ref": "260",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48968": {
+"share": "/shamail:261",
+"ref": "261",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48969": {
+"share": "/shamail:262",
+"ref": "262",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48970": {
+"share": "/shamail:263",
+"ref": "263",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48971": {
+"share": "/shamail:264",
+"ref": "264",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48972": {
+"share": "/shamail:265",
+"ref": "265",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48973": {
+"share": "/shamail:266",
+"ref": "266",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48974": {
+"share": "/shamail:267",
+"ref": "267",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48975": {
+"share": "/shamail:268",
+"ref": "268",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48976": {
+"share": "/shamail:269",
+"ref": "269",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48977": {
+"share": "/shamail:270",
+"ref": "270",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48978": {
+"share": "/shamail:271",
+"ref": "271",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48979": {
+"share": "/shamail:272",
+"ref": "272",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48980": {
+"share": "/shamail:274",
+"ref": "274",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"48981": {
+"share": "/shamail:275",
+"ref": "275",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48982": {
+"share": "/shamail:276",
+"ref": "276",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48983": {
+"share": "/shamail:278",
+"ref": "278",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48984": {
+"share": "/shamail:279",
+"ref": "279",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48985": {
+"share": "/shamail:280",
+"ref": "280",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48986": {
+"share": "/shamail:281",
+"ref": "281",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48987": {
+"share": "/shamail:282",
+"ref": "282",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48988": {
+"share": "/shamail:283",
+"ref": "283",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48989": {
+"share": "/shamail:284",
+"ref": "284",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"48990": {
+"share": "/shamail:285",
+"ref": "285",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48991": {
+"share": "/shamail:286",
+"ref": "286",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"48992": {
+"share": "/shamail:287",
+"ref": "287",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48993": {
+"share": "/shamail:288",
+"ref": "288",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48994": {
+"share": "/shamail:289",
+"ref": "289",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"48995": {
+"share": "/shamail:290",
+"ref": "290",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48996": {
+"share": "/shamail:291",
+"ref": "291",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48997": {
+"share": "/shamail:292",
+"ref": "292",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"48998": {
+"share": "/shamail:294",
+"ref": "294",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"48999": {
+"share": "/shamail:295",
+"ref": "295",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49000": {
+"share": "/shamail:296",
+"ref": "296",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49001": {
+"share": "/shamail:297",
+"ref": "297",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49002": {
+"share": "/shamail:298",
+"ref": "298",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49003": {
+"share": "/shamail:299",
+"ref": "299",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"49004": {
+"share": "/shamail:300",
+"ref": "300",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49005": {
+"share": "/shamail:301",
+"ref": "301",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49006": {
+"share": "/shamail:302",
+"ref": "302",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"49007": {
+"share": "/shamail:304",
+"ref": "304",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49008": {
+"share": "/shamail:306",
+"ref": "306",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49009": {
+"share": "/shamail:307",
+"ref": "307",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49010": {
+"share": "/shamail:305",
+"ref": "305",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49011": {
+"share": "/shamail:303",
+"ref": "303",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49012": {
+"share": "/shamail:308",
+"ref": "308",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49013": {
+"share": "/shamail:309",
+"ref": "309",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49014": {
+"share": "/shamail:310",
+"ref": "310",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49015": {
+"share": "/shamail:311",
+"ref": "311",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49016": {
+"share": "/shamail:312",
+"ref": "312",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49017": {
+"share": "/shamail:313",
+"ref": "313",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49018": {
+"share": "/shamail:314",
+"ref": "314",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49019": {
+"share": "/shamail:315",
+"ref": "315",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49020": {
+"share": "/shamail:316",
+"ref": "316",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49021": {
+"share": "/shamail:317",
+"ref": "317",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49022": {
+"share": "/shamail:318",
+"ref": "318",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"49023": {
+"share": "/shamail:319",
+"ref": "319",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49024": {
+"share": "/shamail:320",
+"ref": "320",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49025": {
+"share": "/shamail:321",
+"ref": "321",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"49026": {
+"share": "/shamail:322",
+"ref": "322",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49027": {
+"share": "/shamail:323",
+"ref": "323",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49028": {
+"share": "/shamail:324",
+"ref": "324",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49029": {
+"share": "/shamail:325",
+"ref": "325",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49030": {
+"share": "/shamail:326",
+"ref": "326",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49031": {
+"share": "/shamail:327",
+"ref": "327",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49032": {
+"share": "/shamail:328",
+"ref": "328",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49033": {
+"share": "/shamail:329",
+"ref": "329",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49034": {
+"share": "/shamail:330",
+"ref": "330",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49035": {
+"share": "/shamail:331",
+"ref": "331",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49036": {
+"share": "/shamail:332",
+"ref": "332",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49037": {
+"share": "/shamail:333",
+"ref": "333",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49038": {
+"share": "/shamail:334",
+"ref": "334",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49039": {
+"share": "/shamail:335",
+"ref": "335",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49040": {
+"share": "/shamail:336",
+"ref": "336",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49041": {
+"share": "/shamail:337",
+"ref": "337",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49042": {
+"share": "/shamail:338",
+"ref": "338",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49043": {
+"share": "/shamail:339",
+"ref": "339",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49044": {
+"share": "/shamail:340",
+"ref": "340",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49045": {
+"share": "/shamail:341",
+"ref": "341",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49046": {
+"share": "/shamail:342",
+"ref": "342",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49047": {
+"share": "/shamail:343",
+"ref": "343",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49048": {
+"share": "/shamail:344",
+"ref": "344",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49049": {
+"share": "/shamail:345",
+"ref": "345",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49050": {
+"share": "/shamail:346",
+"ref": "346",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49051": {
+"share": "/shamail:347",
+"ref": "347",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"49052": {
+"share": "/shamail:348",
+"ref": "348",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49053": {
+"share": "/shamail:349",
+"ref": "349",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49054": {
+"share": "/shamail:350",
+"ref": "350",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49055": {
+"share": "/shamail:351",
+"ref": "351",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49056": {
+"share": "/shamail:352",
+"ref": "352",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49057": {
+"share": "/shamail:353",
+"ref": "353",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49058": {
+"share": "/shamail:354",
+"ref": "354",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49059": {
+"share": "/shamail:355",
+"ref": "355",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49060": {
+"share": "/shamail:356",
+"ref": "356",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49061": {
+"share": "/shamail:357",
+"ref": "357",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49062": {
+"share": "/shamail:358",
+"ref": "358",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49063": {
+"share": "/shamail:359",
+"ref": "359",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49064": {
+"share": "/shamail:360",
+"ref": "360",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49065": {
+"share": "/shamail:361",
+"ref": "361",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49066": {
+"share": "/shamail:362",
+"ref": "362",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49067": {
+"share": "/shamail:363",
+"ref": "363",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49068": {
+"share": "/shamail:364",
+"ref": "364",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"49069": {
+"share": "/shamail:365",
+"ref": "365",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49070": {
+"share": "/shamail:366",
+"ref": "366",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"49071": {
+"share": "/shamail:370",
+"ref": "370",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"49072": {
+"share": "/shamail:371",
+"ref": "371",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49073": {
+"share": "/shamail:372",
+"ref": "372",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49074": {
+"share": "/shamail:373",
+"ref": "373",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49075": {
+"share": "/shamail:374",
+"ref": "374",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49076": {
+"share": "/shamail:375",
+"ref": "375",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49077": {
+"share": "/shamail:376",
+"ref": "376",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49078": {
+"share": "/shamail:377",
+"ref": "377",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49079": {
+"share": "/shamail:378",
+"ref": "378",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"49080": {
+"share": "/shamail:379",
+"ref": "379",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49081": {
+"share": "/shamail:380",
+"ref": "380",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49082": {
+"share": "/shamail:381",
+"ref": "381",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49083": {
+"share": "/shamail:382",
+"ref": "382",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49084": {
+"share": "/shamail:383",
+"ref": "383",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49085": {
+"share": "/shamail:384",
+"ref": "384",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"49086": {
+"share": "/shamail:386",
+"ref": "386",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49087": {
+"share": "/shamail:387",
+"ref": "387",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49088": {
+"share": "/shamail:388",
+"ref": "388",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49089": {
+"share": "/shamail:389",
+"ref": "389",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49090": {
+"share": "/shamail:390",
+"ref": "390",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"49091": {
+"share": "/shamail:391",
+"ref": "391",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49092": {
+"share": "/shamail:392",
+"ref": "392",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49093": {
+"share": "/shamail:393",
+"ref": "393",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49094": {
+"share": "/shamail:394",
+"ref": "394",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49095": {
+"share": "/shamail:395",
+"ref": "395",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"49096": {
+"share": "/shamail:396",
+"ref": "396",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49097": {
+"share": "/shamail:397",
+"ref": "397",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49098": {
+"share": "/shamail:398",
+"ref": "398",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49099": {
+"share": "/shamail:399",
+"ref": "399",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49100": {
+"share": "/shamail:400",
+"ref": "400",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49101": {
+"share": "/shamail:401",
+"ref": "401",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49102": {
+"share": "/shamail:402",
+"ref": "402",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49103": {
+"share": "/shamail:403",
+"ref": "403",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49104": {
+"share": "/shamail:404",
+"ref": "404",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49105": {
+"share": "/shamail:405",
+"ref": "405",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49106": {
+"share": "/shamail:406",
+"ref": "406",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49107": {
+"share": "/shamail:407",
+"ref": "407",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49108": {
+"share": "/shamail:408",
+"ref": "408",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49109": {
+"share": "/shamail:409",
+"ref": "409",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49110": {
+"share": "/shamail:410",
+"ref": "410",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49111": {
+"share": "/shamail:411",
+"ref": "411",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49112": {
+"share": "/shamail:412",
+"ref": "412",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49113": {
+"share": "/shamail:413",
+"ref": "413",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49114": {
+"share": "/shamail:414",
+"ref": "414",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49115": {
+"share": "/shamail:415",
+"ref": "415",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"49116": {
+"share": "/shamail:416",
+"ref": "416",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"49117": {
+"share": "/shamail:417",
+"ref": "417",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+}
+}
+}

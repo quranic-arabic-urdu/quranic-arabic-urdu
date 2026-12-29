@@ -1,0 +1,274 @@
+{
+"book": "tirmidhi",
+"diff": {
+"17": {
+"ar": true,
+"share": "/tirmidhi:17"
+},
+"80": {
+"ar": true,
+"share": "/tirmidhi:80"
+},
+"81": {
+"ar": true,
+"share": "/tirmidhi:81"
+},
+"92": {
+"ar": true,
+"share": "/tirmidhi:92"
+},
+"147": {
+"ar": true,
+"share": "/tirmidhi:147"
+},
+"203": {
+"ar": true,
+"share": "/tirmidhi:203"
+},
+"207": {
+"ar": true,
+"share": "/tirmidhi:207"
+},
+"302": {
+"ar": true,
+"share": "/tirmidhi:302"
+},
+"314": {
+"en": true,
+"share": "/tirmidhi:314"
+},
+"493": {
+"ar": true,
+"share": "/tirmidhi:493"
+},
+"511": {
+"en": true,
+"share": "/tirmidhi:511"
+},
+"662": {
+"en": true,
+"share": "/tirmidhi:662"
+},
+"767": {
+"ar": true,
+"share": "/tirmidhi:767"
+},
+"888": {
+"ar": true,
+"share": "/tirmidhi:888"
+},
+"1246": {
+"ar": true,
+"share": "/tirmidhi:1246"
+},
+"1286": {
+"ar": true,
+"share": "/tirmidhi:1286"
+},
+"1350": {
+"ar": true,
+"share": "/tirmidhi:1350"
+},
+"1372": {
+"ar": true,
+"share": "/tirmidhi:1372"
+},
+"1373": {
+"ar": true,
+"share": "/tirmidhi:1373"
+},
+"1424.2": {
+"num": "1424",
+"share": "/tirmidhi:1424"
+},
+"1425.2": {
+"num": "1425",
+"share": "/tirmidhi:1425"
+},
+"1462": {
+"ar": true,
+"share": "/tirmidhi:1462"
+},
+"2520": {
+"ar": true,
+"share": "/tirmidhi:2520"
+},
+"2521": {
+"ar": true,
+"share": "/tirmidhi:2521"
+},
+"2535": {
+"num": "2735",
+"share": "/tirmidhi:2735"
+},
+"2735": {
+"en": true,
+"ar": true,
+"share": "/tirmidhi:2735"
+},
+"2557": {
+"en": true,
+"share": "/tirmidhi:2557"
+},
+"2787.2": {
+"num": "2887b",
+"ar": true,
+"share": "/tirmidhi:2887b"
+},
+"2815.2": {
+"num": "2815",
+"share": "/tirmidhi:2815"
+},
+"2824.2": {
+"num": "2824",
+"share": "/tirmidhi:2824"
+},
+"2824.3": {
+"num": "2824",
+"share": "/tirmidhi:2824"
+},
+"2824.4": {
+"num": "2824",
+"share": "/tirmidhi:2824"
+},
+"2855.2": {
+"num": "3093",
+"ar": true,
+"share": "/tirmidhi:3093"
+},
+"3050": {
+"ar": true,
+"share": "/tirmidhi:3050"
+},
+"3166": {
+"ar": true,
+"share": "/tirmidhi:3166"
+},
+"3233": {
+"ar": true,
+"share": "/tirmidhi:3233"
+},
+"3234": {
+"ar": true,
+"share": "/tirmidhi:3234"
+},
+"3310": {
+"ar": true,
+"share": "/tirmidhi:3310"
+},
+"3373": {
+"ar": true,
+"share": "/tirmidhi:3373"
+},
+"3450": {
+"ar": true,
+"share": "/tirmidhi:3450"
+},
+"3481": {
+"en": true,
+"share": "/tirmidhi:3481"
+},
+"3558": {
+"en": true,
+"share": "/tirmidhi:3558"
+},
+"3604.1": {
+"num": "3604j",
+"share": "/tirmidhi:3604j"
+},
+"3662": {
+"ar": true,
+"share": "/tirmidhi:3662"
+},
+"3789": {
+"ar": true,
+"share": "/tirmidhi:3789"
+},
+"3893": {
+"ar": true,
+"share": "/tirmidhi:3893"
+},
+"3902": {
+"ar": true,
+"share": "/tirmidhi:3902"
+},
+"3939": {
+"ar": true,
+"share": "/tirmidhi:3939"
+}
+},
+"empty": [
+"1205",
+"1208",
+"1209",
+"1225",
+"1255",
+"1258",
+"1301",
+"1317",
+"1322",
+"1365",
+"1395",
+"1420",
+"1438",
+"1465",
+"1471",
+"1477",
+"1480",
+"1484",
+"1491",
+"1492",
+"1497",
+"1498",
+"1500",
+"1515",
+"1522",
+"1526",
+"1537",
+"1553",
+"1554",
+"1558",
+"1560",
+"1561",
+"1561.2",
+"1562",
+"1565",
+"1579",
+"1599",
+"1617",
+"1618",
+"1637",
+"1705",
+"1709",
+"1711",
+"1756",
+"1757",
+"1767",
+"1770",
+"1781",
+"1794",
+"1820",
+"1825",
+"1851",
+"1858",
+"1884",
+"1884.2",
+"2089",
+"2129",
+"2392",
+"3011.2",
+"3015.2",
+"3367",
+"3368",
+"3717",
+"3758",
+"3759",
+"3799",
+"391",
+"391.2",
+"455",
+"457",
+"458",
+"945"
+]
+}

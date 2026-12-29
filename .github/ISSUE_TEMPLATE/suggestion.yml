@@ -1,0 +1,14 @@
+name: تجویز یا تعاون / Suggestion or contribution
+description: بہتر وضاحت، نئی سہولت، یا کسی باب کی نظرِ ثانی کی پیشکش
+labels: ["suggestion"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: آپ کی تجویز / Your suggestion
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: متعلقہ صفحہ (اگر ہو) / Related page (if any)

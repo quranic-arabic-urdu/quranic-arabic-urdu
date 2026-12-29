@@ -1,0 +1,89 @@
+# Builds and checks the public website on every pull request, and deploys it to
+# Cloudflare Pages on every push to main (a merged pull request is a push to main).
+# The grammar book PDF volumes are printed fresh in every run, so the live PDF always
+# matches the merged text.
+#
+# Pull requests from forks run the same build and checks, but without the secrets, so they can
+# never deploy; only a push to main (a merge) deploys.
+#
+# Needs, in the GitHub repository settings (Settings > Secrets and variables > Actions):
+#   secrets:   CLOUDFLARE_API_TOKEN   (Cloudflare token with "Cloudflare Pages: Edit")
+#              CLOUDFLARE_ACCOUNT_ID
+#   variables: CF_PAGES_PROJECT       (the Cloudflare Pages project name)
+#              SITE_URL               (optional, overrides site_url in site_config.json)
+name: Build and deploy
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # full history: sitemap dates come from the last commit of each source
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install Python packages
+        run: python -m pip install -r requirements.txt
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Show Chrome version
+        run: google-chrome --version
+
+      - name: Build and check the site
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: bash scripts/build_site_ci.sh
+
+      # Pull requests only: the merged PDFs are on the live site anyway. A private repository on the
+      # free plan has 500 MB of artifact storage and the six volumes are about 110 MB, so keeping them
+      # for every run would fill it; continue-on-error stops a full store from failing the check.
+      - name: Keep the PDFs for review
+        if: github.event_name == 'pull_request'
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: grammar-pdf
+          path: public/02-Grammar-Book/*.pdf
+          retention-days: 3
+
+      - name: Deploy to Cloudflare Pages
+        if: github.event_name != 'pull_request'
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy public --project-name=${{ vars.CF_PAGES_PROJECT }} --branch=main --commit-dirty=true
+
+      - name: Tell IndexNow search engines about changed pages
+        if: github.event_name != 'pull_request'
+        continue-on-error: true
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: |
+          sleep 60
+          python3 scripts/indexnow_ping.py

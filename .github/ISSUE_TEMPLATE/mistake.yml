@@ -1,0 +1,50 @@
+name: غلطی کی اطلاع / Report a mistake
+description: کسی صفحے پر غلط معنی، ترجمہ، صرفی و نحوی تجزیہ، حوالہ، ٹائپنگ یا ٹوٹا ہوا لنک
+title: "غلطی: "
+labels: ["mistake"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        شکریہ! پہلے [پرانی رپورٹیں](../issues) دیکھ لیں کہ یہ غلطی پہلے تو نہیں بتائی گئی۔
+        Thank you. Please check the existing issues first.
+  - type: input
+    id: page
+    attributes:
+      label: صفحے کا لنک / Page link
+      description: براؤزر کے ایڈریس بار سے کاپی کریں (ہر صفحے کے نیچے والا لنک اسے خود لکھ دیتا ہے)
+      placeholder: https://quranic-arabic-urdu.pages.dev/...
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: غلطی کس چیز میں ہے؟ / What kind of mistake?
+      options:
+        - لفظ کا معنی / word meaning
+        - صرفی و نحوی تجزیہ / grammatical analysis
+        - گرامر کی کتاب کی تشریح / grammar book explanation
+        - حوالہ یا اقتباس / source note or quotation
+        - آیت یا حدیث کا متن یا ترجمہ / verse or hadith text or translation
+        - ٹائپنگ، لنک یا صفحے کی شکل / typing, link or page display
+        - کچھ اور / something else
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: کیا غلط ہے؟ / What is wrong?
+      description: کون سا لفظ، آیت، سطر یا حوالہ؛ ممکن ہو تو اسے کاپی کر کے یہاں لکھیں
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: درست بات کیا ہے؟ / What is right?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: حوالہ (اگر ممکن ہو) / Source (if you can)
+      description: کتاب کا نام اور صفحہ، یا shamela.ws پر اس صفحے کا لنک۔ حوالے والی اصلاح جلد شامل ہو سکتی ہے۔

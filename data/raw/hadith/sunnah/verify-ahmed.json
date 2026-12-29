@@ -1,0 +1,9625 @@
+{
+"book": "ahmed",
+"sunnah_slug": "ahmad",
+"note": "key = hadith-json id; en: E exact, T same except trailing [source] tag, M bracketed words missing, D differs, N no English; ar: Arabic letters identical to sunnah.com",
+"entries": {
+"36164": {
+"share": "/ahmad:1",
+"ref": "1",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36165": {
+"share": "/ahmad:2",
+"ref": "2",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36166": {
+"share": "/ahmad:3",
+"ref": "3",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36167": {
+"share": "/ahmad:4",
+"ref": "4",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36168": {
+"share": "/ahmad:5",
+"ref": "5",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36169": {
+"share": "/ahmad:6",
+"ref": "6",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36170": {
+"share": "/ahmad:7",
+"ref": "7",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36171": {
+"share": "/ahmad:8",
+"ref": "8",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36172": {
+"share": "/ahmad:9",
+"ref": "9",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36173": {
+"share": "/ahmad:10",
+"ref": "10",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36174": {
+"share": "/ahmad:11",
+"ref": "11",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36175": {
+"share": "/ahmad:12",
+"ref": "12",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36176": {
+"share": "/ahmad:13",
+"ref": "13",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36177": {
+"share": "/ahmad:14",
+"ref": "14",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36178": {
+"share": "/ahmad:15",
+"ref": "15",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36179": {
+"share": "/ahmad:16",
+"ref": "16",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36180": {
+"share": "/ahmad:17",
+"ref": "17",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36181": {
+"share": "/ahmad:18",
+"ref": "18",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36182": {
+"share": "/ahmad:19",
+"ref": "19",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36183": {
+"share": "/ahmad:20",
+"ref": "20",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36184": {
+"share": "/ahmad:21",
+"ref": "21",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36185": {
+"share": "/ahmad:22",
+"ref": "22",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36186": {
+"share": "/ahmad:23",
+"ref": "23",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36187": {
+"share": "/ahmad:24",
+"ref": "24",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36188": {
+"share": "/ahmad:25",
+"ref": "25",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36189": {
+"share": "/ahmad:26",
+"ref": "26",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36190": {
+"share": "/ahmad:27",
+"ref": "27",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36191": {
+"share": "/ahmad:28",
+"ref": "28",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36192": {
+"share": "/ahmad:29",
+"ref": "29",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36193": {
+"share": "/ahmad:30",
+"ref": "30",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36194": {
+"share": "/ahmad:31",
+"ref": "31",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36195": {
+"share": "/ahmad:32",
+"ref": "32",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36196": {
+"share": "/ahmad:33",
+"ref": "33",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36197": {
+"share": "/ahmad:34",
+"ref": "34",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36198": {
+"share": "/ahmad:35",
+"ref": "35",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36199": {
+"share": "/ahmad:37",
+"ref": "37",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36200": {
+"share": "/ahmad:38",
+"ref": "38",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36201": {
+"share": "/ahmad:39",
+"ref": "39",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36202": {
+"share": "/ahmad:40",
+"ref": "40",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36203": {
+"share": "/ahmad:41",
+"ref": "41",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36204": {
+"share": "/ahmad:42",
+"ref": "42",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36205": {
+"share": "/ahmad:43",
+"ref": "43",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36206": {
+"share": "/ahmad:44",
+"ref": "44",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36207": {
+"share": "/ahmad:45",
+"ref": "45",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36208": {
+"share": "/ahmad:46",
+"ref": "46",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36209": {
+"share": "/ahmad:47",
+"ref": "47",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36210": {
+"share": "/ahmad:49",
+"ref": "49",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36211": {
+"share": "/ahmad:50",
+"ref": "50",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36212": {
+"share": "/ahmad:51",
+"ref": "51",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36213": {
+"share": "/ahmad:53",
+"ref": "53",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36214": {
+"share": "/ahmad:54",
+"ref": "54",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36215": {
+"share": "/ahmad:55",
+"ref": "55",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36216": {
+"share": "/ahmad:56",
+"ref": "56",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36217": {
+"share": "/ahmad:57",
+"ref": "57",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36218": {
+"share": "/ahmad:58",
+"ref": "58",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36219": {
+"share": "/ahmad:59",
+"ref": "59",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36220": {
+"share": "/ahmad:60",
+"ref": "60",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36221": {
+"share": "/ahmad:61",
+"ref": "61",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36222": {
+"share": "/ahmad:62",
+"ref": "62",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36223": {
+"share": "/ahmad:63",
+"ref": "63",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36224": {
+"share": "/ahmad:64",
+"ref": "64",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36225": {
+"share": "/ahmad:65",
+"ref": "65",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36226": {
+"share": "/ahmad:66",
+"ref": "66",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36227": {
+"share": "/ahmad:67",
+"ref": "67",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36228": {
+"share": "/ahmad:68",
+"ref": "68",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36229": {
+"share": "/ahmad:69",
+"ref": "69",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36230": {
+"share": "/ahmad:71",
+"ref": "71",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36231": {
+"share": "/ahmad:72",
+"ref": "72",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36232": {
+"share": "/ahmad:73",
+"ref": "73",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36233": {
+"share": "/ahmad:74",
+"ref": "74",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36234": {
+"share": "/ahmad:75",
+"ref": "75",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36235": {
+"share": "/ahmad:76",
+"ref": "76",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36236": {
+"share": "/ahmad:77",
+"ref": "77",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36237": {
+"share": "/ahmad:78",
+"ref": "78",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36238": {
+"share": "/ahmad:79",
+"ref": "79",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36239": {
+"share": "/ahmad:80",
+"ref": "80",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36240": {
+"share": "/ahmad:81",
+"ref": "81",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36241": {
+"share": "/ahmad:82",
+"ref": "82",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36242": {
+"share": "/ahmad:83",
+"ref": "83",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36243": {
+"share": "/ahmad:84",
+"ref": "84",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36244": {
+"share": "/ahmad:85",
+"ref": "85",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36245": {
+"share": "/ahmad:86",
+"ref": "86",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36246": {
+"share": "/ahmad:87",
+"ref": "87",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36247": {
+"share": "/ahmad:88",
+"ref": "88",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36248": {
+"share": "/ahmad:89",
+"ref": "89",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36249": {
+"share": "/ahmad:90",
+"ref": "90",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36250": {
+"share": "/ahmad:91",
+"ref": "91",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36251": {
+"share": "/ahmad:92",
+"ref": "92",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36252": {
+"share": "/ahmad:93",
+"ref": "93",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36253": {
+"share": "/ahmad:94",
+"ref": "94",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36254": {
+"share": "/ahmad:95",
+"ref": "95",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36255": {
+"share": "/ahmad:96",
+"ref": "96",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36256": {
+"share": "/ahmad:97",
+"ref": "97",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36257": {
+"share": "/ahmad:98",
+"ref": "98",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36258": {
+"share": "/ahmad:99",
+"ref": "99",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36259": {
+"share": "/ahmad:100",
+"ref": "100",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36260": {
+"share": "/ahmad:101",
+"ref": "101",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36261": {
+"share": "/ahmad:102",
+"ref": "102",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36262": {
+"share": "/ahmad:104",
+"ref": "104",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36263": {
+"share": "/ahmad:105",
+"ref": "105",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36264": {
+"share": "/ahmad:106",
+"ref": "106",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36265": {
+"share": "/ahmad:107",
+"ref": "107",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36266": {
+"share": "/ahmad:108",
+"ref": "108",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36267": {
+"share": "/ahmad:109",
+"ref": "109",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36268": {
+"share": "/ahmad:110",
+"ref": "110",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36269": {
+"share": "/ahmad:111",
+"ref": "111",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36270": {
+"share": "/ahmad:112",
+"ref": "112",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36271": {
+"share": "/ahmad:113",
+"ref": "113",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36272": {
+"share": "/ahmad:114",
+"ref": "114",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36273": {
+"share": "/ahmad:115",
+"ref": "115",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36274": {
+"share": "/ahmad:116",
+"ref": "116",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36275": {
+"share": "/ahmad:117",
+"ref": "117",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36276": {
+"share": "/ahmad:118",
+"ref": "118",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36277": {
+"share": "/ahmad:119",
+"ref": "119",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36278": {
+"share": "/ahmad:120",
+"ref": "120",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36279": {
+"share": "/ahmad:121",
+"ref": "121",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36280": {
+"share": "/ahmad:122",
+"ref": "122",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36281": {
+"share": "/ahmad:123",
+"ref": "123",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36282": {
+"share": "/ahmad:124",
+"ref": "124",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36283": {
+"share": "/ahmad:125",
+"ref": "125",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36284": {
+"share": "/ahmad:126",
+"ref": "126",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36285": {
+"share": "/ahmad:127",
+"ref": "127",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36286": {
+"share": "/ahmad:128",
+"ref": "128",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36287": {
+"share": "/ahmad:129",
+"ref": "129",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36288": {
+"share": "/ahmad:130",
+"ref": "130",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36289": {
+"share": "/ahmad:131",
+"ref": "131",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36290": {
+"share": "/ahmad:132",
+"ref": "132",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36291": {
+"share": "/ahmad:133",
+"ref": "133",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36292": {
+"share": "/ahmad:134",
+"ref": "134",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36293": {
+"share": "/ahmad:135",
+"ref": "135",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36294": {
+"share": "/ahmad:136",
+"ref": "136",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36295": {
+"share": "/ahmad:138",
+"ref": "138",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36296": {
+"share": "/ahmad:139",
+"ref": "139",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36297": {
+"share": "/ahmad:140",
+"ref": "140",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36298": {
+"share": "/ahmad:141",
+"ref": "141",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36299": {
+"share": "/ahmad:142",
+"ref": "142",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36300": {
+"share": "/ahmad:143",
+"ref": "143",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36301": {
+"share": "/ahmad:144",
+"ref": "144",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36302": {
+"share": "/ahmad:145",
+"ref": "145",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36303": {
+"share": "/ahmad:146",
+"ref": "146",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36304": {
+"share": "/ahmad:147",
+"ref": "147",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36305": {
+"share": "/ahmad:148",
+"ref": "148",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36306": {
+"share": "/ahmad:149",
+"ref": "149",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36307": {
+"share": "/ahmad:150",
+"ref": "150",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36308": {
+"share": "/ahmad:151",
+"ref": "151",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36309": {
+"share": "/ahmad:152",
+"ref": "152",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36310": {
+"share": "/ahmad:153",
+"ref": "153",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36311": {
+"share": "/ahmad:154",
+"ref": "154",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36312": {
+"share": "/ahmad:155",
+"ref": "155",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36313": {
+"share": "/ahmad:156",
+"ref": "156",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36314": {
+"share": "/ahmad:157",
+"ref": "157",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36315": {
+"share": "/ahmad:158",
+"ref": "158",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36316": {
+"share": "/ahmad:159",
+"ref": "159",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36317": {
+"share": "/ahmad:160",
+"ref": "160",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36318": {
+"share": "/ahmad:161",
+"ref": "161",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36319": {
+"share": "/ahmad:162",
+"ref": "162",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36320": {
+"share": "/ahmad:163",
+"ref": "163",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36321": {
+"share": "/ahmad:164",
+"ref": "164",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36322": {
+"share": "/ahmad:165",
+"ref": "165",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36323": {
+"share": "/ahmad:166",
+"ref": "166",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36324": {
+"share": "/ahmad:167",
+"ref": "167",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36325": {
+"share": "/ahmad:168",
+"ref": "168",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36326": {
+"share": "/ahmad:169",
+"ref": "169",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36327": {
+"share": "/ahmad:170",
+"ref": "170",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36328": {
+"share": "/ahmad:171",
+"ref": "171",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36329": {
+"share": "/ahmad:172",
+"ref": "172",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36330": {
+"share": "/ahmad:173",
+"ref": "173",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36331": {
+"share": "/ahmad:174",
+"ref": "174",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36332": {
+"share": "/ahmad:175",
+"ref": "175",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36333": {
+"share": "/ahmad:176",
+"ref": "176",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36334": {
+"share": "/ahmad:177",
+"ref": "177",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36335": {
+"share": "/ahmad:178",
+"ref": "178",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36336": {
+"share": "/ahmad:179",
+"ref": "179",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36337": {
+"share": "/ahmad:180",
+"ref": "180",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36338": {
+"share": "/ahmad:181",
+"ref": "181",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36339": {
+"share": "/ahmad:182",
+"ref": "182",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36340": {
+"share": "/ahmad:183",
+"ref": "183",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36341": {
+"share": "/ahmad:184",
+"ref": "184",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36342": {
+"share": "/ahmad:185",
+"ref": "185",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36343": {
+"share": "/ahmad:186",
+"ref": "186",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36344": {
+"share": "/ahmad:187",
+"ref": "187",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36345": {
+"share": "/ahmad:188",
+"ref": "188",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36346": {
+"share": "/ahmad:189",
+"ref": "189",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36347": {
+"share": "/ahmad:190",
+"ref": "190",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36348": {
+"share": "/ahmad:191",
+"ref": "191",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36349": {
+"share": "/ahmad:192",
+"ref": "192",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36350": {
+"share": "/ahmad:193",
+"ref": "193",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36351": {
+"share": "/ahmad:194",
+"ref": "194",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36352": {
+"share": "/ahmad:195",
+"ref": "195",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36353": {
+"share": "/ahmad:196",
+"ref": "196",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36354": {
+"share": "/ahmad:197",
+"ref": "197",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36355": {
+"share": "/ahmad:198",
+"ref": "198",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36356": {
+"share": "/ahmad:199",
+"ref": "199",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36357": {
+"share": "/ahmad:200",
+"ref": "200",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36358": {
+"share": "/ahmad:201",
+"ref": "201",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36359": {
+"share": "/ahmad:202",
+"ref": "202",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36360": {
+"share": "/ahmad:203",
+"ref": "203",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36361": {
+"share": "/ahmad:204",
+"ref": "204",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36362": {
+"share": "/ahmad:205",
+"ref": "205",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36363": {
+"share": "/ahmad:206",
+"ref": "206",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36364": {
+"share": "/ahmad:207",
+"ref": "207",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36365": {
+"share": "/ahmad:208",
+"ref": "208",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36366": {
+"share": "/ahmad:209",
+"ref": "209",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36367": {
+"share": "/ahmad:210",
+"ref": "210",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36368": {
+"share": "/ahmad:211",
+"ref": "211",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36369": {
+"share": "/ahmad:212",
+"ref": "212",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36370": {
+"share": "/ahmad:213",
+"ref": "213",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36371": {
+"share": "/ahmad:214",
+"ref": "214",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36372": {
+"share": "/ahmad:215",
+"ref": "215",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36373": {
+"share": "/ahmad:216",
+"ref": "216",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36374": {
+"share": "/ahmad:217",
+"ref": "217",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36375": {
+"share": "/ahmad:218",
+"ref": "218",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36376": {
+"share": "/ahmad:219",
+"ref": "219",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36377": {
+"share": "/ahmad:220",
+"ref": "220",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36378": {
+"share": "/ahmad:221",
+"ref": "221",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36379": {
+"share": "/ahmad:222",
+"ref": "222",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36380": {
+"share": "/ahmad:223",
+"ref": "223",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36381": {
+"share": "/ahmad:224",
+"ref": "224",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36382": {
+"share": "/ahmad:226",
+"ref": "226",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36383": {
+"share": "/ahmad:227",
+"ref": "227",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36384": {
+"share": "/ahmad:228",
+"ref": "228",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36385": {
+"share": "/ahmad:229",
+"ref": "229",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36386": {
+"share": "/ahmad:230",
+"ref": "230",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36387": {
+"share": "/ahmad:231",
+"ref": "231",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36388": {
+"share": "/ahmad:232",
+"ref": "232",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36389": {
+"share": "/ahmad:233",
+"ref": "233",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36390": {
+"share": "/ahmad:234",
+"ref": "234",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36391": {
+"share": "/ahmad:235",
+"ref": "235",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36392": {
+"share": "/ahmad:237",
+"ref": "237",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36393": {
+"share": "/ahmad:238",
+"ref": "238",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36394": {
+"share": "/ahmad:239",
+"ref": "239",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36395": {
+"share": "/ahmad:240",
+"ref": "240",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36396": {
+"share": "/ahmad:241",
+"ref": "241",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36397": {
+"share": "/ahmad:242",
+"ref": "242",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36398": {
+"share": "/ahmad:243",
+"ref": "243",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36399": {
+"share": "/ahmad:244",
+"ref": "244",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36400": {
+"share": "/ahmad:246",
+"ref": "246",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36401": {
+"share": "/ahmad:247",
+"ref": "247",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36402": {
+"share": "/ahmad:248",
+"ref": "248",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36403": {
+"share": "/ahmad:249",
+"ref": "249",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36404": {
+"share": "/ahmad:250",
+"ref": "250",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36405": {
+"share": "/ahmad:251",
+"ref": "251",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"36406": {
+"share": "/ahmad:252",
+"ref": "252",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36407": {
+"share": "/ahmad:253",
+"ref": "253",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36408": {
+"share": "/ahmad:254",
+"ref": "254",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36409": {
+"share": "/ahmad:255",
+"ref": "255",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36410": {
+"share": "/ahmad:256",
+"ref": "256",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36411": {
+"share": "/ahmad:257",
+"ref": "257",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36412": {
+"share": "/ahmad:258",
+"ref": "258",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36413": {
+"share": "/ahmad:259",
+"ref": "259",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36414": {
+"share": "/ahmad:260",
+"ref": "260",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36415": {
+"share": "/ahmad:261",
+"ref": "261",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36416": {
+"share": "/ahmad:262",
+"ref": "262",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36417": {
+"share": "/ahmad:263",
+"ref": "263",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36418": {
+"share": "/ahmad:264",
+"ref": "264",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36419": {
+"share": "/ahmad:265",
+"ref": "265",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36420": {
+"share": "/ahmad:266",
+"ref": "266",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36421": {
+"share": "/ahmad:268",
+"ref": "268",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36422": {
+"share": "/ahmad:269",
+"ref": "269",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36423": {
+"share": "/ahmad:270",
+"ref": "270",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36424": {
+"share": "/ahmad:272",
+"ref": "272",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36425": {
+"share": "/ahmad:273",
+"ref": "273",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36426": {
+"share": "/ahmad:274",
+"ref": "274",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36427": {
+"share": "/ahmad:275",
+"ref": "275",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36428": {
+"share": "/ahmad:276",
+"ref": "276",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36429": {
+"share": "/ahmad:277",
+"ref": "277",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36430": {
+"share": "/ahmad:279",
+"ref": "279",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36431": {
+"share": "/ahmad:281",
+"ref": "281",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36432": {
+"share": "/ahmad:282",
+"ref": "282",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36433": {
+"share": "/ahmad:283",
+"ref": "283",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36434": {
+"share": "/ahmad:284",
+"ref": "284",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36435": {
+"share": "/ahmad:285",
+"ref": "285",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36436": {
+"share": "/ahmad:286",
+"ref": "286",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36437": {
+"share": "/ahmad:288",
+"ref": "288",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36438": {
+"share": "/ahmad:290",
+"ref": "290",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36439": {
+"share": "/ahmad:291",
+"ref": "291",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36440": {
+"share": "/ahmad:292",
+"ref": "292",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36441": {
+"share": "/ahmad:293",
+"ref": "293",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36442": {
+"share": "/ahmad:294",
+"ref": "294",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36443": {
+"share": "/ahmad:295",
+"ref": "295",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36444": {
+"share": "/ahmad:296",
+"ref": "296",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36445": {
+"share": "/ahmad:298",
+"ref": "298",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36446": {
+"share": "/ahmad:299",
+"ref": "299",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36447": {
+"share": "/ahmad:300",
+"ref": "300",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36448": {
+"share": "/ahmad:301",
+"ref": "301",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36449": {
+"share": "/ahmad:302",
+"ref": "302",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36450": {
+"share": "/ahmad:303",
+"ref": "303",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36451": {
+"share": "/ahmad:304",
+"ref": "304",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36452": {
+"share": "/ahmad:305",
+"ref": "305",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36453": {
+"share": "/ahmad:306",
+"ref": "306",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36454": {
+"share": "/ahmad:307",
+"ref": "307",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36455": {
+"share": "/ahmad:308",
+"ref": "308",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36456": {
+"share": "/ahmad:309",
+"ref": "309",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36457": {
+"share": "/ahmad:310",
+"ref": "310",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36458": {
+"share": "/ahmad:311",
+"ref": "311",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36459": {
+"share": "/ahmad:312",
+"ref": "312",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36460": {
+"share": "/ahmad:313",
+"ref": "313",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36461": {
+"share": "/ahmad:314",
+"ref": "314",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36462": {
+"share": "/ahmad:315",
+"ref": "315",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36463": {
+"share": "/ahmad:316",
+"ref": "316",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36464": {
+"share": "/ahmad:317",
+"ref": "317",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36465": {
+"share": "/ahmad:318",
+"ref": "318",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36466": {
+"share": "/ahmad:319",
+"ref": "319",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36467": {
+"share": "/ahmad:321",
+"ref": "321",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36468": {
+"share": "/ahmad:322",
+"ref": "322",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36469": {
+"share": "/ahmad:323",
+"ref": "323",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36470": {
+"share": "/ahmad:324",
+"ref": "324",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36471": {
+"share": "/ahmad:325",
+"ref": "325",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36472": {
+"share": "/ahmad:326",
+"ref": "326",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36473": {
+"share": "/ahmad:327",
+"ref": "327",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36474": {
+"share": "/ahmad:328",
+"ref": "328",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36475": {
+"share": "/ahmad:329",
+"ref": "329",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36476": {
+"share": "/ahmad:330",
+"ref": "330",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36477": {
+"share": "/ahmad:331",
+"ref": "331",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36478": {
+"share": "/ahmad:332",
+"ref": "332",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36479": {
+"share": "/ahmad:333",
+"ref": "333",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36480": {
+"share": "/ahmad:334",
+"ref": "334",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36481": {
+"share": "/ahmad:335",
+"ref": "335",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36482": {
+"share": "/ahmad:336",
+"ref": "336",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36483": {
+"share": "/ahmad:337",
+"ref": "337",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36484": {
+"share": "/ahmad:338",
+"ref": "338",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36485": {
+"share": "/ahmad:339",
+"ref": "339",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36486": {
+"share": "/ahmad:340",
+"ref": "340",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36487": {
+"share": "/ahmad:341",
+"ref": "341",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36488": {
+"share": "/ahmad:342",
+"ref": "342",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36489": {
+"share": "/ahmad:343",
+"ref": "343",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36490": {
+"share": "/ahmad:344",
+"ref": "344",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36491": {
+"share": "/ahmad:345",
+"ref": "345",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36492": {
+"share": "/ahmad:346",
+"ref": "346",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36493": {
+"share": "/ahmad:347",
+"ref": "347",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36494": {
+"share": "/ahmad:349",
+"ref": "349",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36495": {
+"share": "/ahmad:350",
+"ref": "350",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36496": {
+"share": "/ahmad:351",
+"ref": "351",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36497": {
+"share": "/ahmad:352",
+"ref": "352",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36498": {
+"share": "/ahmad:353",
+"ref": "353",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36499": {
+"share": "/ahmad:354",
+"ref": "354",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36500": {
+"share": "/ahmad:355",
+"ref": "355",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36501": {
+"share": "/ahmad:356",
+"ref": "356",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36502": {
+"share": "/ahmad:358",
+"ref": "358",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36503": {
+"share": "/ahmad:359",
+"ref": "359",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36504": {
+"share": "/ahmad:360",
+"ref": "360",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36505": {
+"share": "/ahmad:361",
+"ref": "361",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36506": {
+"share": "/ahmad:362",
+"ref": "362",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36507": {
+"share": "/ahmad:364",
+"ref": "364",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36508": {
+"share": "/ahmad:365",
+"ref": "365",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36509": {
+"share": "/ahmad:366",
+"ref": "366",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36510": {
+"share": "/ahmad:367",
+"ref": "367",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36511": {
+"share": "/ahmad:369",
+"ref": "369",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36512": {
+"share": "/ahmad:370",
+"ref": "370",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36513": {
+"share": "/ahmad:371",
+"ref": "371",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36514": {
+"share": "/ahmad:372",
+"ref": "372",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36515": {
+"share": "/ahmad:373",
+"ref": "373",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36516": {
+"share": "/ahmad:374",
+"ref": "374",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36517": {
+"share": "/ahmad:376",
+"ref": "376",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36518": {
+"share": "/ahmad:377",
+"ref": "377",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36519": {
+"share": "/ahmad:378",
+"ref": "378",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36520": {
+"share": "/ahmad:379",
+"ref": "379",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36521": {
+"share": "/ahmad:380",
+"ref": "380",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36522": {
+"share": "/ahmad:381",
+"ref": "381",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36523": {
+"share": "/ahmad:382",
+"ref": "382",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36524": {
+"share": "/ahmad:383",
+"ref": "383",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36525": {
+"share": "/ahmad:384",
+"ref": "384",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36526": {
+"share": "/ahmad:385",
+"ref": "385",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36527": {
+"share": "/ahmad:386",
+"ref": "386",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36528": {
+"share": "/ahmad:387",
+"ref": "387",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36529": {
+"share": "/ahmad:388",
+"ref": "388",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36530": {
+"share": "/ahmad:389",
+"ref": "389",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36531": {
+"share": "/ahmad:390",
+"ref": "390",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36532": {
+"share": "/ahmad:391",
+"ref": "391",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36533": {
+"share": "/ahmad:392",
+"ref": "392",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36534": {
+"share": "/ahmad:393",
+"ref": "393",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36535": {
+"share": "/ahmad:394",
+"ref": "394",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36536": {
+"share": "/ahmad:395",
+"ref": "395",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36537": {
+"share": "/ahmad:396",
+"ref": "396",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36538": {
+"share": "/ahmad:397",
+"ref": "397",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36539": {
+"share": "/ahmad:398",
+"ref": "398",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36540": {
+"share": "/ahmad:399",
+"ref": "399",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36541": {
+"share": "/ahmad:400",
+"ref": "400",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36542": {
+"share": "/ahmad:401",
+"ref": "401",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36543": {
+"share": "/ahmad:402",
+"ref": "402",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36544": {
+"share": "/ahmad:403",
+"ref": "403",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36545": {
+"share": "/ahmad:404",
+"ref": "404",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36546": {
+"share": "/ahmad:405",
+"ref": "405",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36547": {
+"share": "/ahmad:406",
+"ref": "406",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36548": {
+"share": "/ahmad:407",
+"ref": "407",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36549": {
+"share": "/ahmad:408",
+"ref": "408",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36550": {
+"share": "/ahmad:409",
+"ref": "409",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36551": {
+"share": "/ahmad:410",
+"ref": "410",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36552": {
+"share": "/ahmad:411",
+"ref": "411",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36553": {
+"share": "/ahmad:412",
+"ref": "412",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36554": {
+"share": "/ahmad:414",
+"ref": "414",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36555": {
+"share": "/ahmad:415",
+"ref": "415",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36556": {
+"share": "/ahmad:416",
+"ref": "416",
+"ref_kind": "num",
+"ar": false,
+"en": "E"
+},
+"36557": {
+"share": "/ahmad:418",
+"ref": "418",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36558": {
+"share": "/ahmad:420",
+"ref": "420",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36559": {
+"share": "/ahmad:421",
+"ref": "421",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36560": {
+"share": "/ahmad:422",
+"ref": "422",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36561": {
+"share": "/ahmad:423",
+"ref": "423",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36562": {
+"share": "/ahmad:424",
+"ref": "424",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36563": {
+"share": "/ahmad:425",
+"ref": "425",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36564": {
+"share": "/ahmad:426",
+"ref": "426",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36565": {
+"share": "/ahmad:427",
+"ref": "427",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36566": {
+"share": "/ahmad:429",
+"ref": "429",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36567": {
+"share": "/ahmad:430",
+"ref": "430",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36568": {
+"share": "/ahmad:431",
+"ref": "431",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36569": {
+"share": "/ahmad:432",
+"ref": "432",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36570": {
+"share": "/ahmad:433",
+"ref": "433",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36571": {
+"share": "/ahmad:434",
+"ref": "434",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36572": {
+"share": "/ahmad:435",
+"ref": "435",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36573": {
+"share": "/ahmad:436",
+"ref": "436",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36574": {
+"share": "/ahmad:437",
+"ref": "437",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36575": {
+"share": "/ahmad:439",
+"ref": "439",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36576": {
+"share": "/ahmad:440",
+"ref": "440",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36577": {
+"share": "/ahmad:441",
+"ref": "441",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36578": {
+"share": "/ahmad:442",
+"ref": "442",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36579": {
+"share": "/ahmad:443",
+"ref": "443",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36580": {
+"share": "/ahmad:444",
+"ref": "444",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36581": {
+"share": "/ahmad:446",
+"ref": "446",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36582": {
+"share": "/ahmad:447",
+"ref": "447",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36583": {
+"share": "/ahmad:448",
+"ref": "448",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36584": {
+"share": "/ahmad:449",
+"ref": "449",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36585": {
+"share": "/ahmad:450",
+"ref": "450",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36586": {
+"share": "/ahmad:452",
+"ref": "452",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36587": {
+"share": "/ahmad:453",
+"ref": "453",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36588": {
+"share": "/ahmad:454",
+"ref": "454",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36589": {
+"share": "/ahmad:455",
+"ref": "455",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36590": {
+"share": "/ahmad:457",
+"ref": "457",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36591": {
+"share": "/ahmad:458",
+"ref": "458",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36592": {
+"share": "/ahmad:459",
+"ref": "459",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36593": {
+"share": "/ahmad:460",
+"ref": "460",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36594": {
+"share": "/ahmad:461",
+"ref": "461",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36595": {
+"share": "/ahmad:462",
+"ref": "462",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36596": {
+"share": "/ahmad:463",
+"ref": "463",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36597": {
+"share": "/ahmad:464",
+"ref": "464",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36598": {
+"share": "/ahmad:465",
+"ref": "465",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36599": {
+"share": "/ahmad:466",
+"ref": "466",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36600": {
+"share": "/ahmad:467",
+"ref": "467",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36601": {
+"share": "/ahmad:468",
+"ref": "468",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36602": {
+"share": "/ahmad:469",
+"ref": "469",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36603": {
+"share": "/ahmad:470",
+"ref": "470",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36604": {
+"share": "/ahmad:471",
+"ref": "471",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36605": {
+"share": "/ahmad:472",
+"ref": "472",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36606": {
+"share": "/ahmad:473",
+"ref": "473",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36607": {
+"share": "/ahmad:474",
+"ref": "474",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36608": {
+"share": "/ahmad:475",
+"ref": "475",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36609": {
+"share": "/ahmad:476",
+"ref": "476",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36610": {
+"share": "/ahmad:477",
+"ref": "477",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36611": {
+"share": "/ahmad:478",
+"ref": "478",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36612": {
+"share": "/ahmad:479",
+"ref": "479",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36613": {
+"share": "/ahmad:480",
+"ref": "480",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36614": {
+"share": "/ahmad:481",
+"ref": "481",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36615": {
+"share": "/ahmad:483",
+"ref": "483",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36616": {
+"share": "/ahmad:484",
+"ref": "484",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36617": {
+"share": "/ahmad:485",
+"ref": "485",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36618": {
+"share": "/ahmad:486",
+"ref": "486",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36619": {
+"share": "/ahmad:487",
+"ref": "487",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36620": {
+"share": "/ahmad:488",
+"ref": "488",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36621": {
+"share": "/ahmad:489",
+"ref": "489",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36622": {
+"share": "/ahmad:490",
+"ref": "490",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36623": {
+"share": "/ahmad:491",
+"ref": "491",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36624": {
+"share": "/ahmad:492",
+"ref": "492",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36625": {
+"share": "/ahmad:493",
+"ref": "493",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36626": {
+"share": "/ahmad:494",
+"ref": "494",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36627": {
+"share": "/ahmad:495",
+"ref": "495",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36628": {
+"share": "/ahmad:496",
+"ref": "496",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36629": {
+"share": "/ahmad:497",
+"ref": "497",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36630": {
+"share": "/ahmad:498",
+"ref": "498",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36631": {
+"share": "/ahmad:499",
+"ref": "499",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36632": {
+"share": "/ahmad:500",
+"ref": "500",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36633": {
+"share": "/ahmad:501",
+"ref": "501",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36634": {
+"share": "/ahmad:502",
+"ref": "502",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36635": {
+"share": "/ahmad:503",
+"ref": "503",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36636": {
+"share": "/ahmad:504",
+"ref": "504",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36637": {
+"share": "/ahmad:505",
+"ref": "505",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36638": {
+"share": "/ahmad:506",
+"ref": "506",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36639": {
+"share": "/ahmad:507",
+"ref": "507",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36640": {
+"share": "/ahmad:508",
+"ref": "508",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36641": {
+"share": "/ahmad:509",
+"ref": "509",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36642": {
+"share": "/ahmad:510",
+"ref": "510",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36643": {
+"share": "/ahmad:511",
+"ref": "511",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36644": {
+"share": "/ahmad:512",
+"ref": "512",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36645": {
+"share": "/ahmad:513",
+"ref": "513",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36646": {
+"share": "/ahmad:514",
+"ref": "514",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36647": {
+"share": "/ahmad:516",
+"ref": "516",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36648": {
+"share": "/ahmad:517",
+"ref": "517",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36649": {
+"share": "/ahmad:518",
+"ref": "518",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36650": {
+"share": "/ahmad:519",
+"ref": "519",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36651": {
+"share": "/ahmad:520",
+"ref": "520",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36652": {
+"share": "/ahmad:521",
+"ref": "521",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36653": {
+"share": "/ahmad:522",
+"ref": "522",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36654": {
+"share": "/ahmad:523",
+"ref": "523",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36655": {
+"share": "/ahmad:524",
+"ref": "524",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36656": {
+"share": "/ahmad:525",
+"ref": "525",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36657": {
+"share": "/ahmad:526",
+"ref": "526",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36658": {
+"share": "/ahmad:527",
+"ref": "527",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36659": {
+"share": "/ahmad:528",
+"ref": "528",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36660": {
+"share": "/ahmad:529",
+"ref": "529",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36661": {
+"share": "/ahmad:530",
+"ref": "530",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36662": {
+"share": "/ahmad:531",
+"ref": "531",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36663": {
+"share": "/ahmad:532",
+"ref": "532",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36664": {
+"share": "/ahmad:533",
+"ref": "533",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36665": {
+"share": "/ahmad:534",
+"ref": "534",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36666": {
+"share": "/ahmad:535",
+"ref": "535",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36667": {
+"share": "/ahmad:536",
+"ref": "536",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36668": {
+"share": "/ahmad:537",
+"ref": "537",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36669": {
+"share": "/ahmad:538",
+"ref": "538",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36670": {
+"share": "/ahmad:539",
+"ref": "539",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36671": {
+"share": "/ahmad:540",
+"ref": "540",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36672": {
+"share": "/ahmad:541",
+"ref": "541",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36673": {
+"share": "/ahmad:542",
+"ref": "542",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36674": {
+"share": "/ahmad:543",
+"ref": "543",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36675": {
+"share": "/ahmad:544",
+"ref": "544",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36676": {
+"share": "/ahmad:545",
+"ref": "545",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36677": {
+"share": "/ahmad:546",
+"ref": "546",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36678": {
+"share": "/ahmad:547",
+"ref": "547",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36679": {
+"share": "/ahmad:548",
+"ref": "548",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"36680": {
+"share": "/ahmad:549",
+"ref": "549",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36681": {
+"share": "/ahmad:550",
+"ref": "550",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36682": {
+"share": "/ahmad:551",
+"ref": "551",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"36683": {
+"share": "/ahmad:552",
+"ref": "552",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36684": {
+"share": "/ahmad:553",
+"ref": "553",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36685": {
+"share": "/ahmad:554",
+"ref": "554",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36686": {
+"share": "/ahmad:555",
+"ref": "555",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36687": {
+"share": "/ahmad:556",
+"ref": "556",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36688": {
+"share": "/ahmad:557",
+"ref": "557",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36689": {
+"share": "/ahmad:558",
+"ref": "558",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36690": {
+"share": "/ahmad:560",
+"ref": "560",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36691": {
+"share": "/ahmad:561",
+"ref": "561",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36692": {
+"share": "/ahmad:562",
+"ref": "562",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36693": {
+"share": "/ahmad:563",
+"ref": "563",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36694": {
+"share": "/ahmad:564",
+"ref": "564",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36695": {
+"share": "/ahmad:565",
+"ref": "565",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36696": {
+"share": "/ahmad:566",
+"ref": "566",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36697": {
+"share": "/ahmad:567",
+"ref": "567",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36698": {
+"share": "/ahmad:568",
+"ref": "568",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36699": {
+"share": "/ahmad:569",
+"ref": "569",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36700": {
+"share": "/ahmad:570",
+"ref": "570",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36701": {
+"share": "/ahmad:571",
+"ref": "571",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"36702": {
+"share": "/ahmad:572",
+"ref": "572",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36703": {
+"share": "/ahmad:573",
+"ref": "573",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36704": {
+"share": "/ahmad:575",
+"ref": "575",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36705": {
+"share": "/ahmad:576",
+"ref": "576",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36706": {
+"share": "/ahmad:577",
+"ref": "577",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36707": {
+"share": "/ahmad:578",
+"ref": "578",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36708": {
+"share": "/ahmad:579",
+"ref": "579",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36709": {
+"share": "/ahmad:580",
+"ref": "580",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36710": {
+"share": "/ahmad:581",
+"ref": "581",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36711": {
+"share": "/ahmad:582",
+"ref": "582",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36712": {
+"share": "/ahmad:583",
+"ref": "583",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36713": {
+"share": "/ahmad:584",
+"ref": "584",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36714": {
+"share": "/ahmad:585",
+"ref": "585",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36715": {
+"share": "/ahmad:586",
+"ref": "586",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36716": {
+"share": "/ahmad:587",
+"ref": "587",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36717": {
+"share": "/ahmad:588",
+"ref": "588",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36718": {
+"share": "/ahmad:590",
+"ref": "590",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36719": {
+"share": "/ahmad:591",
+"ref": "591",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36720": {
+"share": "/ahmad:592",
+"ref": "592",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36721": {
+"share": "/ahmad:593",
+"ref": "593",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36722": {
+"share": "/ahmad:594",
+"ref": "594",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36723": {
+"share": "/ahmad:595",
+"ref": "595",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36724": {
+"share": "/ahmad:596",
+"ref": "596",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36725": {
+"share": "/ahmad:597",
+"ref": "597",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36726": {
+"share": "/ahmad:598",
+"ref": "598",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36727": {
+"share": "/ahmad:599",
+"ref": "599",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36728": {
+"share": "/ahmad:600",
+"ref": "600",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36729": {
+"share": "/ahmad:601",
+"ref": "601",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36730": {
+"share": "/ahmad:602",
+"ref": "602",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36731": {
+"share": "/ahmad:603",
+"ref": "603",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36732": {
+"share": "/ahmad:604",
+"ref": "604",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36733": {
+"share": "/ahmad:605",
+"ref": "605",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36734": {
+"share": "/ahmad:606",
+"ref": "606",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36735": {
+"share": "/ahmad:607",
+"ref": "607",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36736": {
+"share": "/ahmad:608",
+"ref": "608",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36737": {
+"share": "/ahmad:609",
+"ref": "609",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36738": {
+"share": "/ahmad:610",
+"ref": "610",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36739": {
+"share": "/ahmad:611",
+"ref": "611",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36740": {
+"share": "/ahmad:612",
+"ref": "612",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36741": {
+"share": "/ahmad:613",
+"ref": "613",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36742": {
+"share": "/ahmad:614",
+"ref": "614",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36743": {
+"share": "/ahmad:615",
+"ref": "615",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36744": {
+"share": "/ahmad:616",
+"ref": "616",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36745": {
+"share": "/ahmad:617",
+"ref": "617",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36746": {
+"share": "/ahmad:618",
+"ref": "618",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36747": {
+"share": "/ahmad:619",
+"ref": "619",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36748": {
+"share": "/ahmad:620",
+"ref": "620",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36749": {
+"share": "/ahmad:621",
+"ref": "621",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36750": {
+"share": "/ahmad:622",
+"ref": "622",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36751": {
+"share": "/ahmad:623",
+"ref": "623",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36752": {
+"share": "/ahmad:624",
+"ref": "624",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36753": {
+"share": "/ahmad:625",
+"ref": "625",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36754": {
+"share": "/ahmad:626",
+"ref": "626",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36755": {
+"share": "/ahmad:627",
+"ref": "627",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36756": {
+"share": "/ahmad:628",
+"ref": "628",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36757": {
+"share": "/ahmad:629",
+"ref": "629",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36758": {
+"share": "/ahmad:630",
+"ref": "630",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36759": {
+"share": "/ahmad:631",
+"ref": "631",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36760": {
+"share": "/ahmad:632",
+"ref": "632",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36761": {
+"share": "/ahmad:633",
+"ref": "633",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36762": {
+"share": "/ahmad:634",
+"ref": "634",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36763": {
+"share": "/ahmad:635",
+"ref": "635",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36764": {
+"share": "/ahmad:636",
+"ref": "636",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36765": {
+"share": "/ahmad:637",
+"ref": "637",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36766": {
+"share": "/ahmad:639",
+"ref": "639",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36767": {
+"share": "/ahmad:640",
+"ref": "640",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36768": {
+"share": "/ahmad:641",
+"ref": "641",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36769": {
+"share": "/ahmad:642",
+"ref": "642",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36770": {
+"share": "/ahmad:643",
+"ref": "643",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36771": {
+"share": "/ahmad:644",
+"ref": "644",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36772": {
+"share": "/ahmad:645",
+"ref": "645",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36773": {
+"share": "/ahmad:646",
+"ref": "646",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36774": {
+"share": "/ahmad:647",
+"ref": "647",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36775": {
+"share": "/ahmad:648",
+"ref": "648",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36776": {
+"share": "/ahmad:649",
+"ref": "649",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36777": {
+"share": "/ahmad:650",
+"ref": "650",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36778": {
+"share": "/ahmad:651",
+"ref": "651",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36779": {
+"share": "/ahmad:652",
+"ref": "652",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36780": {
+"share": "/ahmad:653",
+"ref": "653",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36781": {
+"share": "/ahmad:654",
+"ref": "654",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36782": {
+"share": "/ahmad:655",
+"ref": "655",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36783": {
+"share": "/ahmad:656",
+"ref": "656",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36784": {
+"share": "/ahmad:657",
+"ref": "657",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36785": {
+"share": "/ahmad:659",
+"ref": "659",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36786": {
+"share": "/ahmad:660",
+"ref": "660",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36787": {
+"share": "/ahmad:661",
+"ref": "661",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36788": {
+"share": "/ahmad:662",
+"ref": "662",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36789": {
+"share": "/ahmad:663",
+"ref": "663",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36790": {
+"share": "/ahmad:664",
+"ref": "664",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36791": {
+"share": "/ahmad:665",
+"ref": "665",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36792": {
+"share": "/ahmad:666",
+"ref": "666",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36793": {
+"share": "/ahmad:667",
+"ref": "667",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36794": {
+"share": "/ahmad:668",
+"ref": "668",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36795": {
+"share": "/ahmad:670",
+"ref": "670",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36796": {
+"share": "/ahmad:671",
+"ref": "671",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36797": {
+"share": "/ahmad:672",
+"ref": "672",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36798": {
+"share": "/ahmad:673",
+"ref": "673",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36799": {
+"share": "/ahmad:675",
+"ref": "675",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36800": {
+"share": "/ahmad:676",
+"ref": "676",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36801": {
+"share": "/ahmad:677",
+"ref": "677",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36802": {
+"share": "/ahmad:678",
+"ref": "678",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36803": {
+"share": "/ahmad:679",
+"ref": "679",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36804": {
+"share": "/ahmad:680",
+"ref": "680",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36805": {
+"share": "/ahmad:681",
+"ref": "681",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36806": {
+"share": "/ahmad:682",
+"ref": "682",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36807": {
+"share": "/ahmad:683",
+"ref": "683",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36808": {
+"share": "/ahmad:684",
+"ref": "684",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36809": {
+"share": "/ahmad:685",
+"ref": "685",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36810": {
+"share": "/ahmad:686",
+"ref": "686",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36811": {
+"share": "/ahmad:687",
+"ref": "687",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36812": {
+"share": "/ahmad:688",
+"ref": "688",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36813": {
+"share": "/ahmad:689",
+"ref": "689",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36814": {
+"share": "/ahmad:690",
+"ref": "690",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36815": {
+"share": "/ahmad:691",
+"ref": "691",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36816": {
+"share": "/ahmad:692",
+"ref": "692",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36817": {
+"share": "/ahmad:693",
+"ref": "693",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36818": {
+"share": "/ahmad:694",
+"ref": "694",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36819": {
+"share": "/ahmad:695",
+"ref": "695",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36820": {
+"share": "/ahmad:696",
+"ref": "696",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36821": {
+"share": "/ahmad:697",
+"ref": "697",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36822": {
+"share": "/ahmad:698",
+"ref": "698",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36823": {
+"share": "/ahmad:699",
+"ref": "699",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36824": {
+"share": "/ahmad:700",
+"ref": "700",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36825": {
+"share": "/ahmad:701",
+"ref": "701",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36826": {
+"share": "/ahmad:702",
+"ref": "702",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36827": {
+"share": "/ahmad:703",
+"ref": "703",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36828": {
+"share": "/ahmad:704",
+"ref": "704",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36829": {
+"share": "/ahmad:705",
+"ref": "705",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36830": {
+"share": "/ahmad:706",
+"ref": "706",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36831": {
+"share": "/ahmad:707",
+"ref": "707",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36832": {
+"share": "/ahmad:708",
+"ref": "708",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36833": {
+"share": "/ahmad:709",
+"ref": "709",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36834": {
+"share": "/ahmad:710",
+"ref": "710",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36835": {
+"share": "/ahmad:711",
+"ref": "711",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36836": {
+"share": "/ahmad:712",
+"ref": "712",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36837": {
+"share": "/ahmad:713",
+"ref": "713",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36838": {
+"share": "/ahmad:714",
+"ref": "714",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36839": {
+"share": "/ahmad:715",
+"ref": "715",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36840": {
+"share": "/ahmad:716",
+"ref": "716",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36841": {
+"share": "/ahmad:717",
+"ref": "717",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36842": {
+"share": "/ahmad:718",
+"ref": "718",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36843": {
+"share": "/ahmad:719",
+"ref": "719",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36844": {
+"share": "/ahmad:720",
+"ref": "720",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36845": {
+"share": "/ahmad:721",
+"ref": "721",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36846": {
+"share": "/ahmad:722",
+"ref": "722",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36847": {
+"share": "/ahmad:723",
+"ref": "723",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36848": {
+"share": "/ahmad:724",
+"ref": "724",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36849": {
+"share": "/ahmad:725",
+"ref": "725",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36850": {
+"share": "/ahmad:726",
+"ref": "726",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36851": {
+"share": "/ahmad:727",
+"ref": "727",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36852": {
+"share": "/ahmad:728",
+"ref": "728",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36853": {
+"share": "/ahmad:729",
+"ref": "729",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36854": {
+"share": "/ahmad:730",
+"ref": "730",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36855": {
+"share": "/ahmad:731",
+"ref": "731",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36856": {
+"share": "/ahmad:732",
+"ref": "732",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"36857": {
+"share": "/ahmad:733",
+"ref": "733",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36858": {
+"share": "/ahmad:734",
+"ref": "734",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36859": {
+"share": "/ahmad:735",
+"ref": "735",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36860": {
+"share": "/ahmad:736",
+"ref": "736",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36861": {
+"share": "/ahmad:737",
+"ref": "737",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36862": {
+"share": "/ahmad:738",
+"ref": "738",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36863": {
+"share": "/ahmad:739",
+"ref": "739",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36864": {
+"share": "/ahmad:740",
+"ref": "740",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36865": {
+"share": "/ahmad:741",
+"ref": "741",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36866": {
+"share": "/ahmad:742",
+"ref": "742",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"36867": {
+"share": "/ahmad:743",
+"ref": "743",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36868": {
+"share": "/ahmad:744",
+"ref": "744",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36869": {
+"share": "/ahmad:745",
+"ref": "745",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36870": {
+"share": "/ahmad:746",
+"ref": "746",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36871": {
+"share": "/ahmad:747",
+"ref": "747",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36872": {
+"share": "/ahmad:748",
+"ref": "748",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36873": {
+"share": "/ahmad:750",
+"ref": "750",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36874": {
+"share": "/ahmad:751",
+"ref": "751",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36875": {
+"share": "/ahmad:752",
+"ref": "752",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36876": {
+"share": "/ahmad:753",
+"ref": "753",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36877": {
+"share": "/ahmad:754",
+"ref": "754",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36878": {
+"share": "/ahmad:755",
+"ref": "755",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36879": {
+"share": "/ahmad:756",
+"ref": "756",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36880": {
+"share": "/ahmad:757",
+"ref": "757",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36881": {
+"share": "/ahmad:758",
+"ref": "758",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36882": {
+"share": "/ahmad:759",
+"ref": "759",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36883": {
+"share": "/ahmad:760",
+"ref": "760",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36884": {
+"share": "/ahmad:761",
+"ref": "761",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36885": {
+"share": "/ahmad:762",
+"ref": "762",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36886": {
+"share": "/ahmad:763",
+"ref": "763",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36887": {
+"share": "/ahmad:764",
+"ref": "764",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36888": {
+"share": "/ahmad:765",
+"ref": "765",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36889": {
+"share": "/ahmad:766",
+"ref": "766",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36890": {
+"share": "/ahmad:767",
+"ref": "767",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36891": {
+"share": "/ahmad:768",
+"ref": "768",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36892": {
+"share": "/ahmad:769",
+"ref": "769",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36893": {
+"share": "/ahmad:770",
+"ref": "770",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36894": {
+"share": "/ahmad:771",
+"ref": "771",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36895": {
+"share": "/ahmad:772",
+"ref": "772",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36896": {
+"share": "/ahmad:773",
+"ref": "773",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36897": {
+"share": "/ahmad:774",
+"ref": "774",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36898": {
+"share": "/ahmad:775",
+"ref": "775",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36899": {
+"share": "/ahmad:776",
+"ref": "776",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36900": {
+"share": "/ahmad:777",
+"ref": "777",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36901": {
+"share": "/ahmad:778",
+"ref": "778",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36902": {
+"share": "/ahmad:779",
+"ref": "779",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36903": {
+"share": "/ahmad:780",
+"ref": "780",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36904": {
+"share": "/ahmad:781",
+"ref": "781",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36905": {
+"share": "/ahmad:782",
+"ref": "782",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36906": {
+"share": "/ahmad:783",
+"ref": "783",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36907": {
+"share": "/ahmad:784",
+"ref": "784",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36908": {
+"share": "/ahmad:785",
+"ref": "785",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36909": {
+"share": "/ahmad:786",
+"ref": "786",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36910": {
+"share": "/ahmad:787",
+"ref": "787",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36911": {
+"share": "/ahmad:788",
+"ref": "788",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36912": {
+"share": "/ahmad:789",
+"ref": "789",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36913": {
+"share": "/ahmad:790",
+"ref": "790",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36914": {
+"share": "/ahmad:791",
+"ref": "791",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36915": {
+"share": "/ahmad:792",
+"ref": "792",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36916": {
+"share": "/ahmad:793",
+"ref": "793",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36917": {
+"share": "/ahmad:794",
+"ref": "794",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36918": {
+"share": "/ahmad:795",
+"ref": "795",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36919": {
+"share": "/ahmad:796",
+"ref": "796",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36920": {
+"share": "/ahmad:797",
+"ref": "797",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36921": {
+"share": "/ahmad:798",
+"ref": "798",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36922": {
+"share": "/ahmad:799",
+"ref": "799",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36923": {
+"share": "/ahmad:800",
+"ref": "800",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36924": {
+"share": "/ahmad:801",
+"ref": "801",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36925": {
+"share": "/ahmad:802",
+"ref": "802",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36926": {
+"share": "/ahmad:803",
+"ref": "803",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36927": {
+"share": "/ahmad:806",
+"ref": "806",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36928": {
+"share": "/ahmad:807",
+"ref": "807",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36929": {
+"share": "/ahmad:808",
+"ref": "808",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36930": {
+"share": "/ahmad:809",
+"ref": "809",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36931": {
+"share": "/ahmad:810",
+"ref": "810",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36932": {
+"share": "/ahmad:811",
+"ref": "811",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36933": {
+"share": "/ahmad:812",
+"ref": "812",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36934": {
+"share": "/ahmad:813",
+"ref": "813",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36935": {
+"share": "/ahmad:814",
+"ref": "814",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36936": {
+"share": "/ahmad:815",
+"ref": "815",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36937": {
+"share": "/ahmad:816",
+"ref": "816",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36938": {
+"share": "/ahmad:817",
+"ref": "817",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36939": {
+"share": "/ahmad:818",
+"ref": "818",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36940": {
+"share": "/ahmad:819",
+"ref": "819",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36941": {
+"share": "/ahmad:820",
+"ref": "820",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36942": {
+"share": "/ahmad:821",
+"ref": "821",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36943": {
+"share": "/ahmad:822",
+"ref": "822",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36944": {
+"share": "/ahmad:823",
+"ref": "823",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36945": {
+"share": "/ahmad:824",
+"ref": "824",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"36946": {
+"share": "/ahmad:825",
+"ref": "825",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36947": {
+"share": "/ahmad:826",
+"ref": "826",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36948": {
+"share": "/ahmad:827",
+"ref": "827",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36949": {
+"share": "/ahmad:828",
+"ref": "828",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36950": {
+"share": "/ahmad:829",
+"ref": "829",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36951": {
+"share": "/ahmad:830",
+"ref": "830",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36952": {
+"share": "/ahmad:831",
+"ref": "831",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36953": {
+"share": "/ahmad:832",
+"ref": "832",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36954": {
+"share": "/ahmad:833",
+"ref": "833",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36955": {
+"share": "/ahmad:834",
+"ref": "834",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36956": {
+"share": "/ahmad:835",
+"ref": "835",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36957": {
+"share": "/ahmad:836",
+"ref": "836",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36958": {
+"share": "/ahmad:837",
+"ref": "837",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36959": {
+"share": "/ahmad:838",
+"ref": "838",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36960": {
+"share": "/ahmad:839",
+"ref": "839",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36961": {
+"share": "/ahmad:840",
+"ref": "840",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36962": {
+"share": "/ahmad:841",
+"ref": "841",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36963": {
+"share": "/ahmad:842",
+"ref": "842",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36964": {
+"share": "/ahmad:843",
+"ref": "843",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36965": {
+"share": "/ahmad:844",
+"ref": "844",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36966": {
+"share": "/ahmad:845",
+"ref": "845",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36967": {
+"share": "/ahmad:846",
+"ref": "846",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36968": {
+"share": "/ahmad:847",
+"ref": "847",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36969": {
+"share": "/ahmad:848",
+"ref": "848",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36970": {
+"share": "/ahmad:849",
+"ref": "849",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36971": {
+"share": "/ahmad:851",
+"ref": "851",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36972": {
+"share": "/ahmad:852",
+"ref": "852",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36973": {
+"share": "/ahmad:853",
+"ref": "853",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36974": {
+"share": "/ahmad:854",
+"ref": "854",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36975": {
+"share": "/ahmad:855",
+"ref": "855",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36976": {
+"share": "/ahmad:856",
+"ref": "856",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36977": {
+"share": "/ahmad:857",
+"ref": "857",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36978": {
+"share": "/ahmad:858",
+"ref": "858",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36979": {
+"share": "/ahmad:859",
+"ref": "859",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36980": {
+"share": "/ahmad:860",
+"ref": "860",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36981": {
+"share": "/ahmad:861",
+"ref": "861",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36982": {
+"share": "/ahmad:862",
+"ref": "862",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"36983": {
+"share": "/ahmad:863",
+"ref": "863",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36984": {
+"share": "/ahmad:864",
+"ref": "864",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36985": {
+"share": "/ahmad:865",
+"ref": "865",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36986": {
+"share": "/ahmad:866",
+"ref": "866",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36987": {
+"share": "/ahmad:867",
+"ref": "867",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36988": {
+"share": "/ahmad:868",
+"ref": "868",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36989": {
+"share": "/ahmad:869",
+"ref": "869",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36990": {
+"share": "/ahmad:870",
+"ref": "870",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36991": {
+"share": "/ahmad:871",
+"ref": "871",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"36992": {
+"share": "/ahmad:872",
+"ref": "872",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36993": {
+"share": "/ahmad:873",
+"ref": "873",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36994": {
+"share": "/ahmad:874",
+"ref": "874",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36995": {
+"share": "/ahmad:875",
+"ref": "875",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36996": {
+"share": "/ahmad:876",
+"ref": "876",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36997": {
+"share": "/ahmad:877",
+"ref": "877",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36998": {
+"share": "/ahmad:878",
+"ref": "878",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"36999": {
+"share": "/ahmad:879",
+"ref": "879",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37000": {
+"share": "/ahmad:880",
+"ref": "880",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37001": {
+"share": "/ahmad:881",
+"ref": "881",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37002": {
+"share": "/ahmad:882",
+"ref": "882",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37003": {
+"share": "/ahmad:883",
+"ref": "883",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37004": {
+"share": "/ahmad:884",
+"ref": "884",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37005": {
+"share": "/ahmad:885",
+"ref": "885",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37006": {
+"share": "/ahmad:886",
+"ref": "886",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37007": {
+"share": "/ahmad:887",
+"ref": "887",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37008": {
+"share": "/ahmad:888",
+"ref": "888",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37009": {
+"share": "/ahmad:889",
+"ref": "889",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37010": {
+"share": "/ahmad:890",
+"ref": "890",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37011": {
+"share": "/ahmad:891",
+"ref": "891",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37012": {
+"share": "/ahmad:892",
+"ref": "892",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37013": {
+"share": "/ahmad:893",
+"ref": "893",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37014": {
+"share": "/ahmad:894",
+"ref": "894",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37015": {
+"share": "/ahmad:895",
+"ref": "895",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37016": {
+"share": "/ahmad:896",
+"ref": "896",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37017": {
+"share": "/ahmad:897",
+"ref": "897",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37018": {
+"share": "/ahmad:898",
+"ref": "898",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37019": {
+"share": "/ahmad:899",
+"ref": "899",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37020": {
+"share": "/ahmad:900",
+"ref": "900",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"37021": {
+"share": "/ahmad:902",
+"ref": "902",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37022": {
+"share": "/ahmad:903",
+"ref": "903",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37023": {
+"share": "/ahmad:904",
+"ref": "904",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37024": {
+"share": "/ahmad:905",
+"ref": "905",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"37025": {
+"share": "/ahmad:906",
+"ref": "906",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"37026": {
+"share": "/ahmad:908",
+"ref": "908",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37027": {
+"share": "/ahmad:909",
+"ref": "909",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"37028": {
+"share": "/ahmad:910",
+"ref": "910",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37029": {
+"share": "/ahmad:911",
+"ref": "911",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37030": {
+"share": "/ahmad:912",
+"ref": "912",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37031": {
+"share": "/ahmad:913",
+"ref": "913",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37032": {
+"share": "/ahmad:914",
+"ref": "914",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37033": {
+"share": "/ahmad:915",
+"ref": "915",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37034": {
+"share": "/ahmad:916",
+"ref": "916",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37035": {
+"share": "/ahmad:917",
+"ref": "917",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37036": {
+"share": "/ahmad:918",
+"ref": "918",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37037": {
+"share": "/ahmad:919",
+"ref": "919",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37038": {
+"share": "/ahmad:920",
+"ref": "920",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37039": {
+"share": "/ahmad:921",
+"ref": "921",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37040": {
+"share": "/ahmad:922",
+"ref": "922",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37041": {
+"share": "/ahmad:923",
+"ref": "923",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37042": {
+"share": "/ahmad:924",
+"ref": "924",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37043": {
+"share": "/ahmad:925",
+"ref": "925",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37044": {
+"share": "/ahmad:926",
+"ref": "926",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37045": {
+"share": "/ahmad:927",
+"ref": "927",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37046": {
+"share": "/ahmad:928",
+"ref": "928",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37047": {
+"share": "/ahmad:929",
+"ref": "929",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37048": {
+"share": "/ahmad:930",
+"ref": "930",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37049": {
+"share": "/ahmad:931",
+"ref": "931",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37050": {
+"share": "/ahmad:932",
+"ref": "932",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37051": {
+"share": "/ahmad:933",
+"ref": "933",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37052": {
+"share": "/ahmad:934",
+"ref": "934",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37053": {
+"share": "/ahmad:935",
+"ref": "935",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37054": {
+"share": "/ahmad:936",
+"ref": "936",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37055": {
+"share": "/ahmad:937",
+"ref": "937",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"37056": {
+"share": "/ahmad:938",
+"ref": "938",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37057": {
+"share": "/ahmad:939",
+"ref": "939",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37058": {
+"share": "/ahmad:940",
+"ref": "940",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37059": {
+"share": "/ahmad:941",
+"ref": "941",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37060": {
+"share": "/ahmad:942",
+"ref": "942",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37061": {
+"share": "/ahmad:943",
+"ref": "943",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37062": {
+"share": "/ahmad:944",
+"ref": "944",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37063": {
+"share": "/ahmad:945",
+"ref": "945",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37064": {
+"share": "/ahmad:946",
+"ref": "946",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37065": {
+"share": "/ahmad:947",
+"ref": "947",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37066": {
+"share": "/ahmad:948",
+"ref": "948",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37067": {
+"share": "/ahmad:949",
+"ref": "949",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37068": {
+"share": "/ahmad:950",
+"ref": "950",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37069": {
+"share": "/ahmad:953",
+"ref": "953",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37070": {
+"share": "/ahmad:954",
+"ref": "954",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37071": {
+"share": "/ahmad:955",
+"ref": "955",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"37072": {
+"share": "/ahmad:956",
+"ref": "956",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37073": {
+"share": "/ahmad:957",
+"ref": "957",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37074": {
+"share": "/ahmad:958",
+"ref": "958",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37075": {
+"share": "/ahmad:959",
+"ref": "959",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37076": {
+"share": "/ahmad:960",
+"ref": "960",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37077": {
+"share": "/ahmad:961",
+"ref": "961",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37078": {
+"share": "/ahmad:962",
+"ref": "962",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37079": {
+"share": "/ahmad:963",
+"ref": "963",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37080": {
+"share": "/ahmad:964",
+"ref": "964",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37081": {
+"share": "/ahmad:965",
+"ref": "965",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37082": {
+"share": "/ahmad:966",
+"ref": "966",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37083": {
+"share": "/ahmad:967",
+"ref": "967",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37084": {
+"share": "/ahmad:969",
+"ref": "969",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37085": {
+"share": "/ahmad:970",
+"ref": "970",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37086": {
+"share": "/ahmad:971",
+"ref": "971",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37087": {
+"share": "/ahmad:972",
+"ref": "972",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37088": {
+"share": "/ahmad:973",
+"ref": "973",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37089": {
+"share": "/ahmad:974",
+"ref": "974",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37090": {
+"share": "/ahmad:975",
+"ref": "975",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37091": {
+"share": "/ahmad:976",
+"ref": "976",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37092": {
+"share": "/ahmad:977",
+"ref": "977",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37093": {
+"share": "/ahmad:978",
+"ref": "978",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37094": {
+"share": "/ahmad:979",
+"ref": "979",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37095": {
+"share": "/ahmad:980",
+"ref": "980",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37096": {
+"share": "/ahmad:981",
+"ref": "981",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37097": {
+"share": "/ahmad:982",
+"ref": "982",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37098": {
+"share": "/ahmad:983",
+"ref": "983",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37099": {
+"share": "/ahmad:984",
+"ref": "984",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37100": {
+"share": "/ahmad:985",
+"ref": "985",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37101": {
+"share": "/ahmad:986",
+"ref": "986",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37102": {
+"share": "/ahmad:987",
+"ref": "987",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37103": {
+"share": "/ahmad:988",
+"ref": "988",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37104": {
+"share": "/ahmad:989",
+"ref": "989",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37105": {
+"share": "/ahmad:990",
+"ref": "990",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37106": {
+"share": "/ahmad:991",
+"ref": "991",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37107": {
+"share": "/ahmad:992",
+"ref": "992",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37108": {
+"share": "/ahmad:993",
+"ref": "993",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37109": {
+"share": "/ahmad:994",
+"ref": "994",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37110": {
+"share": "/ahmad:995",
+"ref": "995",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37111": {
+"share": "/ahmad:996",
+"ref": "996",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37112": {
+"share": "/ahmad:997",
+"ref": "997",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37113": {
+"share": "/ahmad:998",
+"ref": "998",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37114": {
+"share": "/ahmad:999",
+"ref": "999",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37115": {
+"share": "/ahmad:1000",
+"ref": "1000",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37116": {
+"share": "/ahmad:1002",
+"ref": "1002",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37117": {
+"share": "/ahmad:1004",
+"ref": "1004",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37118": {
+"share": "/ahmad:1005",
+"ref": "1005",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37119": {
+"share": "/ahmad:1006",
+"ref": "1006",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37120": {
+"share": "/ahmad:1007",
+"ref": "1007",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37121": {
+"share": "/ahmad:1008",
+"ref": "1008",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37122": {
+"share": "/ahmad:1009",
+"ref": "1009",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37123": {
+"share": "/ahmad:1010",
+"ref": "1010",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37124": {
+"share": "/ahmad:1011",
+"ref": "1011",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37125": {
+"share": "/ahmad:1012",
+"ref": "1012",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37126": {
+"share": "/ahmad:1013",
+"ref": "1013",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37127": {
+"share": "/ahmad:1014",
+"ref": "1014",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37128": {
+"share": "/ahmad:1015",
+"ref": "1015",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"37129": {
+"share": "/ahmad:1016",
+"ref": "1016",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37130": {
+"share": "/ahmad:1017",
+"ref": "1017",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37131": {
+"share": "/ahmad:1018",
+"ref": "1018",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37132": {
+"share": "/ahmad:1019",
+"ref": "1019",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37133": {
+"share": "/ahmad:1020",
+"ref": "1020",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37134": {
+"share": "/ahmad:1021",
+"ref": "1021",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"37135": {
+"share": "/ahmad:1023",
+"ref": "1023",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37136": {
+"share": "/ahmad:1024",
+"ref": "1024",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37137": {
+"share": "/ahmad:1025",
+"ref": "1025",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37138": {
+"share": "/ahmad:1026",
+"ref": "1026",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37139": {
+"share": "/ahmad:1027",
+"ref": "1027",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37140": {
+"share": "/ahmad:1028",
+"ref": "1028",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37141": {
+"share": "/ahmad:1030",
+"ref": "1030",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37142": {
+"share": "/ahmad:1031",
+"ref": "1031",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37143": {
+"share": "/ahmad:1032",
+"ref": "1032",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37144": {
+"share": "/ahmad:1033",
+"ref": "1033",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37145": {
+"share": "/ahmad:1034",
+"ref": "1034",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37146": {
+"share": "/ahmad:1035",
+"ref": "1035",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37147": {
+"share": "/ahmad:1036",
+"ref": "1036",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37148": {
+"share": "/ahmad:1037",
+"ref": "1037",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37149": {
+"share": "/ahmad:1038",
+"ref": "1038",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37150": {
+"share": "/ahmad:1039",
+"ref": "1039",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37151": {
+"share": "/ahmad:1040",
+"ref": "1040",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37152": {
+"share": "/ahmad:1041",
+"ref": "1041",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37153": {
+"share": "/ahmad:1042",
+"ref": "1042",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37154": {
+"share": "/ahmad:1043",
+"ref": "1043",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37155": {
+"share": "/ahmad:1044",
+"ref": "1044",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37156": {
+"share": "/ahmad:1045",
+"ref": "1045",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37157": {
+"share": "/ahmad:1046",
+"ref": "1046",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37158": {
+"share": "/ahmad:1048",
+"ref": "1048",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37159": {
+"share": "/ahmad:1049",
+"ref": "1049",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37160": {
+"share": "/ahmad:1050",
+"ref": "1050",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37161": {
+"share": "/ahmad:1051",
+"ref": "1051",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37162": {
+"share": "/ahmad:1052",
+"ref": "1052",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37163": {
+"share": "/ahmad:1053",
+"ref": "1053",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37164": {
+"share": "/ahmad:1054",
+"ref": "1054",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37165": {
+"share": "/ahmad:1055",
+"ref": "1055",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37166": {
+"share": "/ahmad:1056",
+"ref": "1056",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"37167": {
+"share": "/ahmad:1057",
+"ref": "1057",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37168": {
+"share": "/ahmad:1058",
+"ref": "1058",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37169": {
+"share": "/ahmad:1059",
+"ref": "1059",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37170": {
+"share": "/ahmad:1060",
+"ref": "1060",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37171": {
+"share": "/ahmad:1061",
+"ref": "1061",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37172": {
+"share": "/ahmad:1062",
+"ref": "1062",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37173": {
+"share": "/ahmad:1063",
+"ref": "1063",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37174": {
+"share": "/ahmad:1064",
+"ref": "1064",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37175": {
+"share": "/ahmad:1065",
+"ref": "1065",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37176": {
+"share": "/ahmad:1066",
+"ref": "1066",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"37177": {
+"share": "/ahmad:1067",
+"ref": "1067",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37178": {
+"share": "/ahmad:1069",
+"ref": "1069",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37179": {
+"share": "/ahmad:1070",
+"ref": "1070",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37180": {
+"share": "/ahmad:1071",
+"ref": "1071",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37181": {
+"share": "/ahmad:1072",
+"ref": "1072",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37182": {
+"share": "/ahmad:1073",
+"ref": "1073",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37183": {
+"share": "/ahmad:1074",
+"ref": "1074",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37184": {
+"share": "/ahmad:1075",
+"ref": "1075",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37185": {
+"share": "/ahmad:1076",
+"ref": "1076",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37186": {
+"share": "/ahmad:1077",
+"ref": "1077",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37187": {
+"share": "/ahmad:1078",
+"ref": "1078",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37188": {
+"share": "/ahmad:1079",
+"ref": "1079",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37189": {
+"share": "/ahmad:1080",
+"ref": "1080",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37190": {
+"share": "/ahmad:1082",
+"ref": "1082",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37191": {
+"share": "/ahmad:1083",
+"ref": "1083",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37192": {
+"share": "/ahmad:1084",
+"ref": "1084",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37193": {
+"share": "/ahmad:1085",
+"ref": "1085",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"37194": {
+"share": "/ahmad:1086",
+"ref": "1086",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37195": {
+"share": "/ahmad:1087",
+"ref": "1087",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37196": {
+"share": "/ahmad:1088",
+"ref": "1088",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37197": {
+"share": "/ahmad:1089",
+"ref": "1089",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37198": {
+"share": "/ahmad:1090",
+"ref": "1090",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37199": {
+"share": "/ahmad:1091",
+"ref": "1091",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37200": {
+"share": "/ahmad:1092",
+"ref": "1092",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37201": {
+"share": "/ahmad:1093",
+"ref": "1093",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37202": {
+"share": "/ahmad:1094",
+"ref": "1094",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37203": {
+"share": "/ahmad:1095",
+"ref": "1095",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37204": {
+"share": "/ahmad:1096",
+"ref": "1096",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37205": {
+"share": "/ahmad:1097",
+"ref": "1097",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37206": {
+"share": "/ahmad:1098",
+"ref": "1098",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37207": {
+"share": "/ahmad:1099",
+"ref": "1099",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37208": {
+"share": "/ahmad:1100",
+"ref": "1100",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37209": {
+"share": "/ahmad:1102",
+"ref": "1102",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37210": {
+"share": "/ahmad:1103",
+"ref": "1103",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37211": {
+"share": "/ahmad:1104",
+"ref": "1104",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37212": {
+"share": "/ahmad:1105",
+"ref": "1105",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37213": {
+"share": "/ahmad:1106",
+"ref": "1106",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"37214": {
+"share": "/ahmad:1107",
+"ref": "1107",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37215": {
+"share": "/ahmad:1108",
+"ref": "1108",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37216": {
+"share": "/ahmad:1109",
+"ref": "1109",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37217": {
+"share": "/ahmad:1110",
+"ref": "1110",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"37218": {
+"share": "/ahmad:1111",
+"ref": "1111",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37219": {
+"share": "/ahmad:1112",
+"ref": "1112",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37220": {
+"share": "/ahmad:1113",
+"ref": "1113",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37221": {
+"share": "/ahmad:1114",
+"ref": "1114",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37222": {
+"share": "/ahmad:1115",
+"ref": "1115",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37223": {
+"share": "/ahmad:1116",
+"ref": "1116",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37224": {
+"share": "/ahmad:1117",
+"ref": "1117",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37225": {
+"share": "/ahmad:1118",
+"ref": "1118",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37226": {
+"share": "/ahmad:1119",
+"ref": "1119",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37227": {
+"share": "/ahmad:1120",
+"ref": "1120",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37228": {
+"share": "/ahmad:1121",
+"ref": "1121",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37229": {
+"share": "/ahmad:1122",
+"ref": "1122",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37230": {
+"share": "/ahmad:1123",
+"ref": "1123",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37231": {
+"share": "/ahmad:1124",
+"ref": "1124",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37232": {
+"share": "/ahmad:1125",
+"ref": "1125",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37233": {
+"share": "/ahmad:1126",
+"ref": "1126",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37234": {
+"share": "/ahmad:1127",
+"ref": "1127",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37235": {
+"share": "/ahmad:1128",
+"ref": "1128",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37236": {
+"share": "/ahmad:1129",
+"ref": "1129",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37237": {
+"share": "/ahmad:1130",
+"ref": "1130",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37238": {
+"share": "/ahmad:1131",
+"ref": "1131",
+"ref_kind": "num",
+"ar": true,
+"en": "T"
+},
+"37239": {
+"share": "/ahmad:1132",
+"ref": "1132",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37240": {
+"share": "/ahmad:1133",
+"ref": "1133",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37241": {
+"share": "/ahmad:1134",
+"ref": "1134",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37242": {
+"share": "/ahmad:1135",
+"ref": "1135",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37243": {
+"share": "/ahmad:1136",
+"ref": "1136",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37244": {
+"share": "/ahmad:1137",
+"ref": "1137",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37245": {
+"share": "/ahmad:1139",
+"ref": "1139",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37246": {
+"share": "/ahmad:1140",
+"ref": "1140",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37247": {
+"share": "/ahmad:1141",
+"ref": "1141",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37248": {
+"share": "/ahmad:1142",
+"ref": "1142",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37249": {
+"share": "/ahmad:1143",
+"ref": "1143",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37250": {
+"share": "/ahmad:1145",
+"ref": "1145",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37251": {
+"share": "/ahmad:1146",
+"ref": "1146",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37252": {
+"share": "/ahmad:1147",
+"ref": "1147",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37253": {
+"share": "/ahmad:1148",
+"ref": "1148",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37254": {
+"share": "/ahmad:1149",
+"ref": "1149",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37255": {
+"share": "/ahmad:1150",
+"ref": "1150",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37256": {
+"share": "/ahmad:1151",
+"ref": "1151",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37257": {
+"share": "/ahmad:1152",
+"ref": "1152",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37258": {
+"share": "/ahmad:1153",
+"ref": "1153",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37259": {
+"share": "/ahmad:1154",
+"ref": "1154",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37260": {
+"share": "/ahmad:1155",
+"ref": "1155",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37261": {
+"share": "/ahmad:1157",
+"ref": "1157",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37262": {
+"share": "/ahmad:1158",
+"ref": "1158",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37263": {
+"share": "/ahmad:1159",
+"ref": "1159",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37264": {
+"share": "/ahmad:1160",
+"ref": "1160",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37265": {
+"share": "/ahmad:1161",
+"ref": "1161",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37266": {
+"share": "/ahmad:1162",
+"ref": "1162",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37267": {
+"share": "/ahmad:1164",
+"ref": "1164",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37268": {
+"share": "/ahmad:1165",
+"ref": "1165",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37269": {
+"share": "/ahmad:1166",
+"ref": "1166",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37270": {
+"share": "/ahmad:1167",
+"ref": "1167",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37271": {
+"share": "/ahmad:1168",
+"ref": "1168",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37272": {
+"share": "/ahmad:1169",
+"ref": "1169",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37273": {
+"share": "/ahmad:1170",
+"ref": "1170",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37274": {
+"share": "/ahmad:1171",
+"ref": "1171",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37275": {
+"share": "/ahmad:1172",
+"ref": "1172",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37276": {
+"share": "/ahmad:1173",
+"ref": "1173",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37277": {
+"share": "/ahmad:1175",
+"ref": "1175",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37278": {
+"share": "/ahmad:1176",
+"ref": "1176",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37279": {
+"share": "/ahmad:1178",
+"ref": "1178",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37280": {
+"share": "/ahmad:1179",
+"ref": "1179",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37281": {
+"share": "/ahmad:1180",
+"ref": "1180",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37282": {
+"share": "/ahmad:1181",
+"ref": "1181",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37283": {
+"share": "/ahmad:1182",
+"ref": "1182",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37284": {
+"share": "/ahmad:1183",
+"ref": "1183",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37285": {
+"share": "/ahmad:1184",
+"ref": "1184",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37286": {
+"share": "/ahmad:1185",
+"ref": "1185",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37287": {
+"share": "/ahmad:1186",
+"ref": "1186",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37288": {
+"share": "/ahmad:1187",
+"ref": "1187",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37289": {
+"share": "/ahmad:1188",
+"ref": "1188",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37290": {
+"share": "/ahmad:1189",
+"ref": "1189",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37291": {
+"share": "/ahmad:1190",
+"ref": "1190",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37292": {
+"share": "/ahmad:1191",
+"ref": "1191",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37293": {
+"share": "/ahmad:1193",
+"ref": "1193",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37294": {
+"share": "/ahmad:1194",
+"ref": "1194",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37295": {
+"share": "/ahmad:1195",
+"ref": "1195",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37296": {
+"share": "/ahmad:1196",
+"ref": "1196",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37297": {
+"share": "/ahmad:1197",
+"ref": "1197",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37298": {
+"share": "/ahmad:1198",
+"ref": "1198",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37299": {
+"share": "/ahmad:1199",
+"ref": "1199",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37300": {
+"share": "/ahmad:1200",
+"ref": "1200",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37301": {
+"share": "/ahmad:1201",
+"ref": "1201",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37302": {
+"share": "/ahmad:1202",
+"ref": "1202",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37303": {
+"share": "/ahmad:1204",
+"ref": "1204",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37304": {
+"share": "/ahmad:1205",
+"ref": "1205",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37305": {
+"share": "/ahmad:1206",
+"ref": "1206",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37306": {
+"share": "/ahmad:1207",
+"ref": "1207",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37307": {
+"share": "/ahmad:1208",
+"ref": "1208",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37308": {
+"share": "/ahmad:1209",
+"ref": "1209",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37309": {
+"share": "/ahmad:1210",
+"ref": "1210",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37310": {
+"share": "/ahmad:1211",
+"ref": "1211",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37311": {
+"share": "/ahmad:1212",
+"ref": "1212",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37312": {
+"share": "/ahmad:1213",
+"ref": "1213",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37313": {
+"share": "/ahmad:1214",
+"ref": "1214",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37314": {
+"share": "/ahmad:1215",
+"ref": "1215",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37315": {
+"share": "/ahmad:1216",
+"ref": "1216",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37316": {
+"share": "/ahmad:1217",
+"ref": "1217",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37317": {
+"share": "/ahmad:1218",
+"ref": "1218",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37318": {
+"share": "/ahmad:1219",
+"ref": "1219",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37319": {
+"share": "/ahmad:1220",
+"ref": "1220",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37320": {
+"share": "/ahmad:1221",
+"ref": "1221",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37321": {
+"share": "/ahmad:1222",
+"ref": "1222",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"37322": {
+"share": "/ahmad:1223",
+"ref": "1223",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37323": {
+"share": "/ahmad:1224",
+"ref": "1224",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37324": {
+"share": "/ahmad:1225",
+"ref": "1225",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37325": {
+"share": "/ahmad:1226",
+"ref": "1226",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37326": {
+"share": "/ahmad:1227",
+"ref": "1227",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37327": {
+"share": "/ahmad:1228",
+"ref": "1228",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37328": {
+"share": "/ahmad:1229",
+"ref": "1229",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37329": {
+"share": "/ahmad:1230",
+"ref": "1230",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37330": {
+"share": "/ahmad:1231",
+"ref": "1231",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37331": {
+"share": "/ahmad:1232",
+"ref": "1232",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37332": {
+"share": "/ahmad:1233",
+"ref": "1233",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37333": {
+"share": "/ahmad:1234",
+"ref": "1234",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37334": {
+"share": "/ahmad:1235",
+"ref": "1235",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37335": {
+"share": "/ahmad:1236",
+"ref": "1236",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37336": {
+"share": "/ahmad:1238",
+"ref": "1238",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37337": {
+"share": "/ahmad:1239",
+"ref": "1239",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37338": {
+"share": "/ahmad:1240",
+"ref": "1240",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"37339": {
+"share": "/ahmad:1241",
+"ref": "1241",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37340": {
+"share": "/ahmad:1242",
+"ref": "1242",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37341": {
+"share": "/ahmad:1243",
+"ref": "1243",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37342": {
+"share": "/ahmad:1244",
+"ref": "1244",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37343": {
+"share": "/ahmad:1245",
+"ref": "1245",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37344": {
+"share": "/ahmad:1246",
+"ref": "1246",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37345": {
+"share": "/ahmad:1247",
+"ref": "1247",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37346": {
+"share": "/ahmad:1249",
+"ref": "1249",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37347": {
+"share": "/ahmad:1250",
+"ref": "1250",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37348": {
+"share": "/ahmad:1251",
+"ref": "1251",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37349": {
+"share": "/ahmad:1252",
+"ref": "1252",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37350": {
+"share": "/ahmad:1253",
+"ref": "1253",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37351": {
+"share": "/ahmad:1254",
+"ref": "1254",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37352": {
+"share": "/ahmad:1255",
+"ref": "1255",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37353": {
+"share": "/ahmad:1256",
+"ref": "1256",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37354": {
+"share": "/ahmad:1257",
+"ref": "1257",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37355": {
+"share": "/ahmad:1258",
+"ref": "1258",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37356": {
+"share": "/ahmad:1259",
+"ref": "1259",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37357": {
+"share": "/ahmad:1260",
+"ref": "1260",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37358": {
+"share": "/ahmad:1261",
+"ref": "1261",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37359": {
+"share": "/ahmad:1262",
+"ref": "1262",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37360": {
+"share": "/ahmad:1263",
+"ref": "1263",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37361": {
+"share": "/ahmad:1264",
+"ref": "1264",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37362": {
+"share": "/ahmad:1265",
+"ref": "1265",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37363": {
+"share": "/ahmad:1266",
+"ref": "1266",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37364": {
+"share": "/ahmad:1267",
+"ref": "1267",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37365": {
+"share": "/ahmad:1268",
+"ref": "1268",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37366": {
+"share": "/ahmad:1269",
+"ref": "1269",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37367": {
+"share": "/ahmad:1270",
+"ref": "1270",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37368": {
+"share": "/ahmad:1271",
+"ref": "1271",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37369": {
+"share": "/ahmad:1272",
+"ref": "1272",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37370": {
+"share": "/ahmad:1273",
+"ref": "1273",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37371": {
+"share": "/ahmad:1274",
+"ref": "1274",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37372": {
+"share": "/ahmad:1275",
+"ref": "1275",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37373": {
+"share": "/ahmad:1276",
+"ref": "1276",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37374": {
+"share": "/ahmad:1277",
+"ref": "1277",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37375": {
+"share": "/ahmad:1278",
+"ref": "1278",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37376": {
+"share": "/ahmad:1279",
+"ref": "1279",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37377": {
+"share": "/ahmad:1280",
+"ref": "1280",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37378": {
+"share": "/ahmad:1281",
+"ref": "1281",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37379": {
+"share": "/ahmad:1284",
+"ref": "1284",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37380": {
+"share": "/ahmad:1285",
+"ref": "1285",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37381": {
+"share": "/ahmad:1286",
+"ref": "1286",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37382": {
+"share": "/ahmad:1287",
+"ref": "1287",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37383": {
+"share": "/ahmad:1288",
+"ref": "1288",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37384": {
+"share": "/ahmad:1289",
+"ref": "1289",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37385": {
+"share": "/ahmad:1290",
+"ref": "1290",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37386": {
+"share": "/ahmad:1291",
+"ref": "1291",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37387": {
+"share": "/ahmad:1292",
+"ref": "1292",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37388": {
+"share": "/ahmad:1293",
+"ref": "1293",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37389": {
+"share": "/ahmad:1294",
+"ref": "1294",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37390": {
+"share": "/ahmad:1295",
+"ref": "1295",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37391": {
+"share": "/ahmad:1296",
+"ref": "1296",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37392": {
+"share": "/ahmad:1297",
+"ref": "1297",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37393": {
+"share": "/ahmad:1298",
+"ref": "1298",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37394": {
+"share": "/ahmad:1299",
+"ref": "1299",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37395": {
+"share": "/ahmad:1300",
+"ref": "1300",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37396": {
+"share": "/ahmad:1302",
+"ref": "1302",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37397": {
+"share": "/ahmad:1303",
+"ref": "1303",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37398": {
+"share": "/ahmad:1304",
+"ref": "1304",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37399": {
+"share": "/ahmad:1306",
+"ref": "1306",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37400": {
+"share": "/ahmad:1307",
+"ref": "1307",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37401": {
+"share": "/ahmad:1308",
+"ref": "1308",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37402": {
+"share": "/ahmad:1309",
+"ref": "1309",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37403": {
+"share": "/ahmad:1310",
+"ref": "1310",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37404": {
+"share": "/ahmad:1311",
+"ref": "1311",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37405": {
+"share": "/ahmad:1312",
+"ref": "1312",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37406": {
+"share": "/ahmad:1313",
+"ref": "1313",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37407": {
+"share": "/ahmad:1314",
+"ref": "1314",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37408": {
+"share": "/ahmad:1315",
+"ref": "1315",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"37409": {
+"share": "/ahmad:1316",
+"ref": "1316",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37410": {
+"share": "/ahmad:1317",
+"ref": "1317",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37411": {
+"share": "/ahmad:1318",
+"ref": "1318",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37412": {
+"share": "/ahmad:1319",
+"ref": "1319",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37413": {
+"share": "/ahmad:1320",
+"ref": "1320",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37414": {
+"share": "/ahmad:1321",
+"ref": "1321",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37415": {
+"share": "/ahmad:1322",
+"ref": "1322",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37416": {
+"share": "/ahmad:1323",
+"ref": "1323",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37417": {
+"share": "/ahmad:1324",
+"ref": "1324",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37418": {
+"share": "/ahmad:1325",
+"ref": "1325",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37419": {
+"share": "/ahmad:1327",
+"ref": "1327",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37420": {
+"share": "/ahmad:1328",
+"ref": "1328",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37421": {
+"share": "/ahmad:1329",
+"ref": "1329",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37422": {
+"share": "/ahmad:1330",
+"ref": "1330",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37423": {
+"share": "/ahmad:1331",
+"ref": "1331",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37424": {
+"share": "/ahmad:1332",
+"ref": "1332",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37425": {
+"share": "/ahmad:1333",
+"ref": "1333",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37426": {
+"share": "/ahmad:1334",
+"ref": "1334",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37427": {
+"share": "/ahmad:1335",
+"ref": "1335",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37428": {
+"share": "/ahmad:1336",
+"ref": "1336",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37429": {
+"share": "/ahmad:1337",
+"ref": "1337",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37430": {
+"share": "/ahmad:1338",
+"ref": "1338",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37431": {
+"share": "/ahmad:1339",
+"ref": "1339",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37432": {
+"share": "/ahmad:1340",
+"ref": "1340",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37433": {
+"share": "/ahmad:1341",
+"ref": "1341",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37434": {
+"share": "/ahmad:1342",
+"ref": "1342",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37435": {
+"share": "/ahmad:1343",
+"ref": "1343",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37436": {
+"share": "/ahmad:1345",
+"ref": "1345",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37437": {
+"share": "/ahmad:1346",
+"ref": "1346",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37438": {
+"share": "/ahmad:1347",
+"ref": "1347",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37439": {
+"share": "/ahmad:1348",
+"ref": "1348",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37440": {
+"share": "/ahmad:1349",
+"ref": "1349",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37441": {
+"share": "/ahmad:1350",
+"ref": "1350",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37442": {
+"share": "/ahmad:1351",
+"ref": "1351",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37443": {
+"share": "/ahmad:1352",
+"ref": "1352",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37444": {
+"share": "/ahmad:1353",
+"ref": "1353",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37445": {
+"share": "/ahmad:1354",
+"ref": "1354",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37446": {
+"share": "/ahmad:1355",
+"ref": "1355",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37447": {
+"share": "/ahmad:1356",
+"ref": "1356",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"37448": {
+"share": "/ahmad:1357",
+"ref": "1357",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37449": {
+"share": "/ahmad:1358",
+"ref": "1358",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37450": {
+"share": "/ahmad:1359",
+"ref": "1359",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37451": {
+"share": "/ahmad:1360",
+"ref": "1360",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37452": {
+"share": "/ahmad:1361",
+"ref": "1361",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37453": {
+"share": "/ahmad:1362",
+"ref": "1362",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37454": {
+"share": "/ahmad:1363",
+"ref": "1363",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37455": {
+"share": "/ahmad:1364",
+"ref": "1364",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37456": {
+"share": "/ahmad:1365",
+"ref": "1365",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37457": {
+"share": "/ahmad:1366",
+"ref": "1366",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37458": {
+"share": "/ahmad:1367",
+"ref": "1367",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37459": {
+"share": "/ahmad:1369",
+"ref": "1369",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37460": {
+"share": "/ahmad:1370",
+"ref": "1370",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37461": {
+"share": "/ahmad:1371",
+"ref": "1371",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37462": {
+"share": "/ahmad:1372",
+"ref": "1372",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37463": {
+"share": "/ahmad:1373",
+"ref": "1373",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37464": {
+"share": "/ahmad:1374",
+"ref": "1374",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37465": {
+"share": "/ahmad:1375",
+"ref": "1375",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"37466": {
+"share": "/ahmad:1376",
+"ref": "1376",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37467": {
+"share": "/ahmad:1377",
+"ref": "1377",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37468": {
+"share": "/ahmad:1378",
+"ref": "1378",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37469": {
+"share": "/ahmad:1380",
+"ref": "1380",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37470": {
+"share": "/ahmad:1381",
+"ref": "1381",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37471": {
+"share": "/ahmad:1382",
+"ref": "1382",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37472": {
+"share": "/ahmad:1383",
+"ref": "1383",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37473": {
+"share": "/ahmad:1384",
+"ref": "1384",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37474": {
+"share": "/ahmad:1385",
+"ref": "1385",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37475": {
+"share": "/ahmad:1386",
+"ref": "1386",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"37476": {
+"share": "/ahmad:1387",
+"ref": "1387",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37477": {
+"share": "/ahmad:1388",
+"ref": "1388",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37478": {
+"share": "/ahmad:1389",
+"ref": "1389",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37479": {
+"share": "/ahmad:1390",
+"ref": "1390",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37480": {
+"share": "/ahmad:1391",
+"ref": "1391",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"37481": {
+"share": "/ahmad:1392",
+"ref": "1392",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37482": {
+"share": "/ahmad:1393",
+"ref": "1393",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37483": {
+"share": "/ahmad:1395",
+"ref": "1395",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37484": {
+"share": "/ahmad:1396",
+"ref": "1396",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37485": {
+"share": "/ahmad:1397",
+"ref": "1397",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37486": {
+"share": "/ahmad:1398",
+"ref": "1398",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37487": {
+"share": "/ahmad:1399",
+"ref": "1399",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37488": {
+"share": "/ahmad:1401",
+"ref": "1401",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37489": {
+"share": "/ahmad:1402",
+"ref": "1402",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37490": {
+"share": "/ahmad:1403",
+"ref": "1403",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37491": {
+"share": "/ahmad:1404",
+"ref": "1404",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37492": {
+"share": "/ahmad:1405",
+"ref": "1405",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"37493": {
+"share": "/ahmad:1406",
+"ref": "1406",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37494": {
+"share": "/ahmad:1407",
+"ref": "1407",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37495": {
+"share": "/ahmad:1408",
+"ref": "1408",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37496": {
+"share": "/ahmad:1409",
+"ref": "1409",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37497": {
+"share": "/ahmad:1410",
+"ref": "1410",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37498": {
+"share": "/ahmad:1411",
+"ref": "1411",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37499": {
+"share": "/ahmad:1412",
+"ref": "1412",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37500": {
+"share": "/ahmad:1413",
+"ref": "1413",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37501": {
+"share": "/ahmad:1414",
+"ref": "1414",
+"ref_kind": "num",
+"ar": true,
+"en": "M"
+},
+"37502": {
+"share": "/ahmad:1415",
+"ref": "1415",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37503": {
+"share": "/ahmad:1416",
+"ref": "1416",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37504": {
+"share": "/ahmad:1417",
+"ref": "1417",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37505": {
+"share": "/ahmad:1418",
+"ref": "1418",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37506": {
+"share": "/ahmad:1419",
+"ref": "1419",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37507": {
+"share": "/ahmad:1420",
+"ref": "1420",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37508": {
+"share": "/ahmad:1421",
+"ref": "1421",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37509": {
+"share": "/ahmad:1422",
+"ref": "1422",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37510": {
+"share": "/ahmad:1423",
+"ref": "1423",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37511": {
+"share": "/ahmad:1424",
+"ref": "1424",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37512": {
+"share": "/ahmad:1425",
+"ref": "1425",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37513": {
+"share": "/ahmad:1426",
+"ref": "1426",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37514": {
+"share": "/ahmad:1428",
+"ref": "1428",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37515": {
+"share": "/ahmad:1429",
+"ref": "1429",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37516": {
+"share": "/ahmad:1430",
+"ref": "1430",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37517": {
+"share": "/ahmad:1433",
+"ref": "1433",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37518": {
+"share": "/ahmad:1434",
+"ref": "1434",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37519": {
+"share": "/ahmad:1435",
+"ref": "1435",
+"ref_kind": "num",
+"ar": true,
+"en": "D"
+},
+"37520": {
+"share": "/ahmad:1436",
+"ref": "1436",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37521": {
+"share": "/ahmad:1437",
+"ref": "1437",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37522": {
+"share": "/ahmad:1438",
+"ref": "1438",
+"ref_kind": "num",
+"ar": true,
+"en": "E"
+},
+"37523": {
+"share": "/urn/5368070",
+"ref": "31/7104",
+"ref_kind": "book",
+"ar": true,
+"en": "N"
+},
+"37524": {
+"share": "/urn/5368080",
+"ref": "31/7105",
+"ref_kind": "book",
+"ar": true,
+"en": "N"
+},
+"37525": {
+"share": "/urn/5368090",
+"ref": "31/7106",
+"ref_kind": "book",
+"ar": true,
+"en": "N"
+},
+"37526": {
+"share": "/urn/5368100",
+"ref": "31/7107",
+"ref_kind": "book",
+"ar": true,
+"en": "N"
+},
+"37527": {
+"share": "/urn/5368110",
+"ref": "31/7108",
+"ref_kind": "book",
+"ar": true,
+"en": "N"
+},
+"37528": {
+"share": "/urn/5368120",
+"ref": "31/7109",
+"ref_kind": "book",
+"ar": true,
+"en": "N"
+},
+"37529": {
+"share": "/urn/5368130",
+"ref": "31/7110",
+"ref_kind": "book",
+"ar": true,
+"en": "N"
+},
+"37530": {
+"share": "/urn/5368140",
+"ref": "31/7111",
+"ref_kind": "book",
+"ar": true,
+"en": "N"
+},
+"37531": {
+"share": "/urn/5368150",
+"ref": "31/7112",
+"ref_kind": "book",
+"ar": true,
+"en": "N"
+},
+"37532": {
+"share": "/urn/5368160",
+"ref": "31/7113",
+"ref_kind": "book",
+"ar": true,
+"en": "N"
+},
+"37533": {
+"share": "/urn/5368170",
+"ref": "31/7114",
+"ref_kind": "book",
+"ar": true,
+"en": "N"
+},
+"37534": {
+"share": "/urn/5368180",
+"ref": "31/7115",
+"ref_kind": "book",
+"ar": true,
+"en": "N"
+},
+"37535": {
+"share": "/urn/5368190",
+"ref": "31/7116",
+"ref_kind": "book",
+"ar": true,
+"en": "N"
+},
+"37536": {
+"share": "/urn/5368200",
+"ref": "31/7117",
+"ref_kind": "book",
+"ar": true,
+"en": "N"
+},
+"37537": {
+"share": "/urn/5368210",
+"ref": "31/7118",
+"ref_kind": "book",
+"ar": true,
+"en": "N"
+}
+}
+}

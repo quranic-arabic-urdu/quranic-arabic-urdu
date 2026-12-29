@@ -1,0 +1,5298 @@
+{
+"book": "bukhari",
+"diff": {
+"16": {
+"en": true,
+"share": "/bukhari:16"
+},
+"79": {
+"en": true,
+"share": "/bukhari:79"
+},
+"107": {
+"en": true,
+"share": "/bukhari:107"
+},
+"136": {
+"en": true,
+"share": "/bukhari:136"
+},
+"137": {
+"en": true,
+"share": "/bukhari:137"
+},
+"169": {
+"en": true,
+"share": "/bukhari:169"
+},
+"195": {
+"en": true,
+"share": "/bukhari:195"
+},
+"200": {
+"en": true,
+"share": "/bukhari:200"
+},
+"256": {
+"en": true,
+"share": "/bukhari:256"
+},
+"315": {
+"en": true,
+"share": "/bukhari:315"
+},
+"316": {
+"en": true,
+"share": "/bukhari:316"
+},
+"319": {
+"en": true,
+"share": "/bukhari:319"
+},
+"344": {
+"en": true,
+"share": "/bukhari:344"
+},
+"347": {
+"en": true,
+"share": "/bukhari:347"
+},
+"371": {
+"en": true,
+"share": "/bukhari:371"
+},
+"377": {
+"en": true,
+"share": "/bukhari:377"
+},
+"456": {
+"en": true,
+"share": "/bukhari:456"
+},
+"457": {
+"en": true,
+"share": "/bukhari:457"
+},
+"476": {
+"en": true,
+"share": "/bukhari:476"
+},
+"482": {
+"en": true,
+"share": "/bukhari:482"
+},
+"506": {
+"en": true,
+"share": "/bukhari:506"
+},
+"553": {
+"en": true,
+"share": "/bukhari:553"
+},
+"559": {
+"en": true,
+"share": "/bukhari:559"
+},
+"560": {
+"en": true,
+"share": "/bukhari:560"
+},
+"575": {
+"en": true,
+"share": "/bukhari:575"
+},
+"713": {
+"en": true,
+"share": "/bukhari:713"
+},
+"745": {
+"en": true,
+"share": "/bukhari:745"
+},
+"770": {
+"en": true,
+"share": "/bukhari:770"
+},
+"773": {
+"en": true,
+"share": "/bukhari:773"
+},
+"806": {
+"en": true,
+"share": "/bukhari:806"
+},
+"834": {
+"ar": true,
+"share": "/bukhari:834"
+},
+"876": {
+"en": true,
+"share": "/bukhari:876"
+},
+"877": {
+"en": true,
+"share": "/bukhari:877"
+},
+"878": {
+"en": true,
+"share": "/bukhari:878"
+},
+"879": {
+"en": true,
+"share": "/bukhari:879"
+},
+"881": {
+"en": true,
+"share": "/bukhari:881"
+},
+"883": {
+"en": true,
+"share": "/bukhari:883"
+},
+"899": {
+"en": true,
+"share": "/bukhari:899"
+},
+"901": {
+"en": true,
+"share": "/bukhari:901"
+},
+"920": {
+"en": true,
+"share": "/bukhari:920"
+},
+"924": {
+"en": true,
+"share": "/bukhari:924"
+},
+"925": {
+"en": true,
+"share": "/bukhari:925"
+},
+"936": {
+"en": true,
+"share": "/bukhari:936"
+},
+"948": {
+"en": true,
+"share": "/bukhari:948"
+},
+"951": {
+"en": true,
+"share": "/bukhari:951"
+},
+"954": {
+"en": true,
+"share": "/bukhari:954"
+},
+"955": {
+"en": true,
+"share": "/bukhari:955"
+},
+"956": {
+"en": true,
+"share": "/bukhari:956"
+},
+"976": {
+"en": true,
+"share": "/bukhari:976"
+},
+"980": {
+"en": true,
+"share": "/bukhari:980"
+},
+"1005": {
+"en": true,
+"share": "/bukhari:1005"
+},
+"1006": {
+"en": true,
+"share": "/bukhari:1006"
+},
+"1013": {
+"en": true,
+"share": "/bukhari:1013"
+},
+"1014": {
+"en": true,
+"share": "/bukhari:1014"
+},
+"1033": {
+"en": true,
+"share": "/bukhari:1033"
+},
+"1040": {
+"en": true,
+"share": "/bukhari:1040"
+},
+"1044": {
+"en": true,
+"share": "/bukhari:1044"
+},
+"1046": {
+"en": true,
+"share": "/bukhari:1046"
+},
+"1063": {
+"en": true,
+"share": "/bukhari:1063"
+},
+"1083": {
+"en": true,
+"share": "/bukhari:1083"
+},
+"1085": {
+"en": true,
+"share": "/bukhari:1085"
+},
+"1088": {
+"en": true,
+"share": "/bukhari:1088"
+},
+"1103": {
+"en": true,
+"share": "/bukhari:1103"
+},
+"1104": {
+"en": true,
+"share": "/bukhari:1104"
+},
+"1140": {
+"en": true,
+"share": "/bukhari:1140"
+},
+"1144": {
+"en": true,
+"share": "/bukhari:1144"
+},
+"1145": {
+"en": true,
+"share": "/bukhari:1145"
+},
+"1161": {
+"en": true,
+"share": "/bukhari:1161"
+},
+"1162": {
+"en": true,
+"share": "/bukhari:1162"
+},
+"1165": {
+"en": true,
+"share": "/bukhari:1165"
+},
+"1166": {
+"en": true,
+"share": "/bukhari:1166"
+},
+"1169": {
+"en": true,
+"share": "/bukhari:1169"
+},
+"1183": {
+"en": true,
+"share": "/bukhari:1183"
+},
+"1185": {
+"en": true,
+"share": "/bukhari:1185"
+},
+"1223": {
+"en": true,
+"share": "/bukhari:1223"
+},
+"1233": {
+"en": true,
+"share": "/bukhari:1233"
+},
+"1234": {
+"en": true,
+"share": "/bukhari:1234"
+},
+"1269": {
+"en": true,
+"share": "/bukhari:1269"
+},
+"1275": {
+"en": true,
+"share": "/bukhari:1275"
+},
+"1276": {
+"en": true,
+"share": "/bukhari:1276"
+},
+"1295": {
+"en": true,
+"share": "/bukhari:1295"
+},
+"1299": {
+"en": true,
+"share": "/bukhari:1299"
+},
+"1318": {
+"en": true,
+"share": "/bukhari:1318"
+},
+"1322": {
+"en": true,
+"share": "/bukhari:1322"
+},
+"1336": {
+"en": true,
+"share": "/bukhari:1336"
+},
+"1337": {
+"en": true,
+"share": "/bukhari:1337"
+},
+"1339": {
+"en": true,
+"share": "/bukhari:1339"
+},
+"1340": {
+"en": true,
+"share": "/bukhari:1340"
+},
+"1358": {
+"en": true,
+"share": "/bukhari:1358"
+},
+"1359": {
+"en": true,
+"share": "/bukhari:1359"
+},
+"1366": {
+"en": true,
+"share": "/bukhari:1366"
+},
+"1367": {
+"en": true,
+"share": "/bukhari:1367"
+},
+"1381": {
+"en": true,
+"share": "/bukhari:1381"
+},
+"1383": {
+"en": true,
+"share": "/bukhari:1383"
+},
+"1386": {
+"en": true,
+"share": "/bukhari:1386"
+},
+"1397": {
+"en": true,
+"share": "/bukhari:1397"
+},
+"1398": {
+"en": true,
+"share": "/bukhari:1398"
+},
+"1421": {
+"en": true,
+"share": "/bukhari:1421"
+},
+"1423": {
+"en": true,
+"share": "/bukhari:1423"
+},
+"1424": {
+"en": true,
+"share": "/bukhari:1424"
+},
+"1440": {
+"en": true,
+"share": "/bukhari:1440"
+},
+"1458": {
+"en": true,
+"share": "/bukhari:1458"
+},
+"1461": {
+"en": true,
+"share": "/bukhari:1461"
+},
+"1462": {
+"en": true,
+"share": "/bukhari:1462"
+},
+"1465": {
+"en": true,
+"share": "/bukhari:1465"
+},
+"1466": {
+"en": true,
+"share": "/bukhari:1466"
+},
+"1488": {
+"en": true,
+"share": "/bukhari:1488"
+},
+"1500": {
+"en": true,
+"share": "/bukhari:1500"
+},
+"1501": {
+"en": true,
+"share": "/bukhari:1501"
+},
+"1507": {
+"en": true,
+"share": "/bukhari:1507"
+},
+"1524": {
+"en": true,
+"share": "/bukhari:1524"
+},
+"1525": {
+"en": true,
+"share": "/bukhari:1525"
+},
+"1526": {
+"en": true,
+"share": "/bukhari:1526"
+},
+"1529": {
+"en": true,
+"share": "/bukhari:1529"
+},
+"1530": {
+"en": true,
+"share": "/bukhari:1530"
+},
+"1545": {
+"en": true,
+"share": "/bukhari:1545"
+},
+"1551": {
+"en": true,
+"share": "/bukhari:1551"
+},
+"1552": {
+"en": true,
+"share": "/bukhari:1552"
+},
+"1565": {
+"en": true,
+"share": "/bukhari:1565"
+},
+"1572": {
+"en": true,
+"share": "/bukhari:1572"
+},
+"1600": {
+"en": true,
+"share": "/bukhari:1600"
+},
+"1636": {
+"en": true,
+"share": "/bukhari:1636"
+},
+"1651": {
+"en": true,
+"share": "/bukhari:1651"
+},
+"1653": {
+"en": true,
+"share": "/bukhari:1653"
+},
+"1657": {
+"en": true,
+"share": "/bukhari:1657"
+},
+"1678": {
+"en": true,
+"share": "/bukhari:1678"
+},
+"1693": {
+"en": true,
+"share": "/bukhari:1693"
+},
+"1697": {
+"en": true,
+"share": "/bukhari:1697"
+},
+"1715": {
+"en": true,
+"share": "/bukhari:1715"
+},
+"1716": {
+"en": true,
+"share": "/bukhari:1716"
+},
+"1720": {
+"en": true,
+"share": "/bukhari:1720"
+},
+"1733": {
+"en": true,
+"share": "/bukhari:1733"
+},
+"1753": {
+"en": true,
+"share": "/bukhari:1753"
+},
+"1754": {
+"en": true,
+"share": "/bukhari:1754"
+},
+"1778": {
+"en": true,
+"share": "/bukhari:1778"
+},
+"1780": {
+"en": true,
+"share": "/bukhari:1780"
+},
+"1796": {
+"en": true,
+"share": "/bukhari:1796"
+},
+"1797": {
+"en": true,
+"share": "/bukhari:1797"
+},
+"1816": {
+"en": true,
+"share": "/bukhari:1816"
+},
+"1817": {
+"en": true,
+"share": "/bukhari:1817"
+},
+"1831": {
+"ar": true,
+"share": "/bukhari:1831"
+},
+"1855": {
+"en": true,
+"share": "/bukhari:1855"
+},
+"1889": {
+"en": true,
+"share": "/bukhari:1889"
+},
+"1922": {
+"en": true,
+"share": "/bukhari:1922"
+},
+"1960": {
+"en": true,
+"share": "/bukhari:1960"
+},
+"2045": {
+"en": true,
+"share": "/bukhari:2045"
+},
+"2082": {
+"en": true,
+"share": "/bukhari:2082"
+},
+"2098": {
+"ar": true,
+"share": "/bukhari:2098"
+},
+"2125": {
+"en": true,
+"share": "/bukhari:2125"
+},
+"2127": {
+"en": true,
+"share": "/bukhari:2127"
+},
+"2138": {
+"en": true,
+"share": "/bukhari:2138"
+},
+"2196": {
+"en": true,
+"share": "/bukhari:2196"
+},
+"2273": {
+"en": true,
+"share": "/bukhari:2273"
+},
+"2276": {
+"en": true,
+"share": "/bukhari:2276"
+},
+"2289": {
+"en": true,
+"share": "/bukhari:2289"
+},
+"2309": {
+"en": true,
+"share": "/bukhari:2309"
+},
+"2323": {
+"ar": true,
+"share": "/bukhari:2323"
+},
+"2370": {
+"en": true,
+"share": "/bukhari:2370"
+},
+"2371": {
+"en": true,
+"share": "/bukhari:2371"
+},
+"2409": {
+"en": true,
+"share": "/bukhari:2409"
+},
+"2421": {
+"en": true,
+"share": "/bukhari:2421"
+},
+"2425": {
+"en": true,
+"share": "/bukhari:2425"
+},
+"2437": {
+"en": true,
+"share": "/bukhari:2437"
+},
+"2438": {
+"en": true,
+"share": "/bukhari:2438"
+},
+"2450": {
+"en": true,
+"share": "/bukhari:2450"
+},
+"2488": {
+"en": true,
+"share": "/bukhari:2488"
+},
+"2507": {
+"en": true,
+"share": "/bukhari:2507"
+},
+"2560": {
+"en": true,
+"share": "/bukhari:2560"
+},
+"2607": {
+"en": true,
+"share": "/bukhari:2607"
+},
+"2613": {
+"en": true,
+"share": "/bukhari:2613"
+},
+"2630": {
+"en": true,
+"share": "/bukhari:2630"
+},
+"2631": {
+"en": true,
+"share": "/bukhari:2631"
+},
+"2633": {
+"en": true,
+"share": "/bukhari:2633"
+},
+"2651": {
+"en": true,
+"share": "/bukhari:2651"
+},
+"2652": {
+"en": true,
+"share": "/bukhari:2652"
+},
+"2654": {
+"en": true,
+"share": "/bukhari:2654"
+},
+"2672": {
+"en": true,
+"share": "/bukhari:2672"
+},
+"2690": {
+"en": true,
+"share": "/bukhari:2690"
+},
+"2699": {
+"en": true,
+"share": "/bukhari:2699"
+},
+"2737": {
+"en": true,
+"share": "/bukhari:2737"
+},
+"2752": {
+"en": true,
+"share": "/bukhari:2752"
+},
+"2754": {
+"en": true,
+"share": "/bukhari:2754"
+},
+"2769": {
+"en": true,
+"share": "/bukhari:2769"
+},
+"2772": {
+"en": true,
+"share": "/bukhari:2772"
+},
+"2785": {
+"en": true,
+"share": "/bukhari:2785"
+},
+"2790": {
+"en": true,
+"share": "/bukhari:2790"
+},
+"2807": {
+"en": true,
+"share": "/bukhari:2807"
+},
+"2809": {
+"en": true,
+"share": "/bukhari:2809"
+},
+"2826": {
+"en": true,
+"share": "/bukhari:2826"
+},
+"2827": {
+"en": true,
+"share": "/bukhari:2827"
+},
+"2828": {
+"en": true,
+"share": "/bukhari:2828"
+},
+"2832": {
+"en": true,
+"share": "/bukhari:2832"
+},
+"2847": {
+"en": true,
+"share": "/bukhari:2847"
+},
+"2850": {
+"ar": true,
+"share": "/bukhari:2850"
+},
+"2868": {
+"en": true,
+"share": "/bukhari:2868"
+},
+"2870": {
+"en": true,
+"share": "/bukhari:2870"
+},
+"2872": {
+"en": true,
+"share": "/bukhari:2872"
+},
+"2886": {
+"en": true,
+"share": "/bukhari:2886"
+},
+"2887": {
+"en": true,
+"share": "/bukhari:2887"
+},
+"2891": {
+"en": true,
+"share": "/bukhari:2891"
+},
+"2892": {
+"en": true,
+"share": "/bukhari:2892"
+},
+"2893": {
+"en": true,
+"share": "/bukhari:2893"
+},
+"2911": {
+"en": true,
+"share": "/bukhari:2911"
+},
+"2915": {
+"en": true,
+"share": "/bukhari:2915"
+},
+"2934": {
+"en": true,
+"share": "/bukhari:2934"
+},
+"2952": {
+"en": true,
+"share": "/bukhari:2952"
+},
+"2954": {
+"en": true,
+"share": "/bukhari:2954"
+},
+"2955": {
+"en": true,
+"share": "/bukhari:2955"
+},
+"2975": {
+"en": true,
+"share": "/bukhari:2975"
+},
+"2978": {
+"en": true,
+"share": "/bukhari:2978"
+},
+"2995": {
+"en": true,
+"share": "/bukhari:2995"
+},
+"2999": {
+"en": true,
+"share": "/bukhari:2999"
+},
+"3018": {
+"en": true,
+"share": "/bukhari:3018"
+},
+"3020": {
+"en": true,
+"share": "/bukhari:3020"
+},
+"3033": {
+"en": true,
+"share": "/bukhari:3033"
+},
+"3037": {
+"en": true,
+"share": "/bukhari:3037"
+},
+"3039": {
+"en": true,
+"share": "/bukhari:3039"
+},
+"3058": {
+"en": true,
+"share": "/bukhari:3058"
+},
+"3059": {
+"en": true,
+"share": "/bukhari:3059"
+},
+"3064": {
+"en": true,
+"share": "/bukhari:3064"
+},
+"3075": {
+"en": true,
+"share": "/bukhari:3075"
+},
+"3076": {
+"en": true,
+"share": "/bukhari:3076"
+},
+"3081": {
+"en": true,
+"share": "/bukhari:3081"
+},
+"3107": {
+"en": true,
+"share": "/bukhari:3107"
+},
+"3110": {
+"en": true,
+"share": "/bukhari:3110"
+},
+"3126": {
+"en": true,
+"share": "/bukhari:3126"
+},
+"3129": {
+"en": true,
+"share": "/bukhari:3129"
+},
+"3142": {
+"en": true,
+"share": "/bukhari:3142"
+},
+"3144": {
+"en": true,
+"share": "/bukhari:3144"
+},
+"3147": {
+"en": true,
+"share": "/bukhari:3147"
+},
+"3173": {
+"en": true,
+"share": "/bukhari:3173"
+},
+"3176": {
+"en": true,
+"share": "/bukhari:3176"
+},
+"3177": {
+"en": true,
+"share": "/bukhari:3177"
+},
+"3190": {
+"en": true,
+"share": "/bukhari:3190"
+},
+"3191": {
+"en": true,
+"share": "/bukhari:3191"
+},
+"3197": {
+"en": true,
+"share": "/bukhari:3197"
+},
+"3210": {
+"en": true,
+"share": "/bukhari:3210"
+},
+"3214": {
+"en": true,
+"share": "/bukhari:3214"
+},
+"3218": {
+"en": true,
+"share": "/bukhari:3218"
+},
+"3259": {
+"en": true,
+"share": "/bukhari:3259"
+},
+"3275": {
+"en": true,
+"share": "/bukhari:3275"
+},
+"3280": {
+"en": true,
+"share": "/bukhari:3280"
+},
+"3325": {
+"en": true,
+"share": "/bukhari:3325"
+},
+"3337": {
+"en": true,
+"share": "/bukhari:3337"
+},
+"3342": {
+"en": true,
+"share": "/bukhari:3342"
+},
+"3344": {
+"en": true,
+"share": "/bukhari:3344"
+},
+"3355": {
+"en": true,
+"share": "/bukhari:3355"
+},
+"3356": {
+"en": true,
+"share": "/bukhari:3356"
+},
+"3364": {
+"en": true,
+"share": "/bukhari:3364"
+},
+"3365": {
+"en": true,
+"share": "/bukhari:3365"
+},
+"3380": {
+"en": true,
+"share": "/bukhari:3380"
+},
+"3382": {
+"en": true,
+"share": "/bukhari:3382"
+},
+"3383": {
+"en": true,
+"share": "/bukhari:3383"
+},
+"3398": {
+"en": true,
+"share": "/bukhari:3398"
+},
+"3400": {
+"en": true,
+"share": "/bukhari:3400"
+},
+"3401": {
+"en": true,
+"share": "/bukhari:3401"
+},
+"3405": {
+"en": true,
+"share": "/bukhari:3405"
+},
+"3418": {
+"en": true,
+"share": "/bukhari:3418"
+},
+"3421": {
+"ar": true,
+"share": "/bukhari:3421"
+},
+"3425": {
+"en": true,
+"share": "/bukhari:3425"
+},
+"3441": {
+"en": true,
+"share": "/bukhari:3441"
+},
+"3447": {
+"en": true,
+"share": "/bukhari:3447"
+},
+"3465": {
+"en": true,
+"share": "/bukhari:3465"
+},
+"3471": {
+"en": true,
+"share": "/bukhari:3471"
+},
+"3483": {
+"en": true,
+"share": "/bukhari:3483"
+},
+"3484": {
+"en": true,
+"share": "/bukhari:3484"
+},
+"3506": {
+"en": true,
+"share": "/bukhari:3506"
+},
+"3541": {
+"en": true,
+"share": "/bukhari:3541"
+},
+"3544": {
+"en": true,
+"share": "/bukhari:3544"
+},
+"3545": {
+"en": true,
+"share": "/bukhari:3545"
+},
+"3548": {
+"en": true,
+"share": "/bukhari:3548"
+},
+"3563": {
+"en": true,
+"share": "/bukhari:3563"
+},
+"3565": {
+"en": true,
+"share": "/bukhari:3565"
+},
+"3570": {
+"en": true,
+"share": "/bukhari:3570"
+},
+"3581": {
+"en": true,
+"share": "/bukhari:3581"
+},
+"3586": {
+"en": true,
+"share": "/bukhari:3586"
+},
+"3591": {
+"en": true,
+"share": "/bukhari:3591"
+},
+"3606": {
+"en": true,
+"share": "/bukhari:3606"
+},
+"3632": {
+"en": true,
+"share": "/bukhari:3632"
+},
+"3635": {
+"en": true,
+"share": "/bukhari:3635"
+},
+"3649": {
+"en": true,
+"share": "/bukhari:3649"
+},
+"3657": {
+"ar": true,
+"share": "/bukhari:3657"
+},
+"3672": {
+"en": true,
+"share": "/bukhari:3672"
+},
+"3674": {
+"en": true,
+"share": "/bukhari:3674"
+},
+"3696": {
+"en": true,
+"share": "/bukhari:3696"
+},
+"3698": {
+"en": true,
+"share": "/bukhari:3698"
+},
+"3713": {
+"en": true,
+"share": "/bukhari:3713"
+},
+"3733": {
+"ar": true,
+"share": "/bukhari:3733"
+},
+"3735": {
+"en": true,
+"share": "/bukhari:3735"
+},
+"3743": {
+"en": true,
+"share": "/bukhari:3743"
+},
+"3787": {
+"en": true,
+"share": "/bukhari:3787"
+},
+"3811": {
+"en": true,
+"share": "/bukhari:3811"
+},
+"3813": {
+"en": true,
+"share": "/bukhari:3813"
+},
+"3814": {
+"en": true,
+"share": "/bukhari:3814"
+},
+"3831": {
+"en": true,
+"share": "/bukhari:3831"
+},
+"3832": {
+"en": true,
+"share": "/bukhari:3832"
+},
+"3833": {
+"en": true,
+"share": "/bukhari:3833"
+},
+"3845": {
+"en": true,
+"share": "/bukhari:3845"
+},
+"3849": {
+"en": true,
+"share": "/bukhari:3849"
+},
+"3852": {
+"en": true,
+"share": "/bukhari:3852"
+},
+"3853": {
+"en": true,
+"share": "/bukhari:3853"
+},
+"3854": {
+"en": true,
+"share": "/bukhari:3854"
+},
+"3866": {
+"en": true,
+"share": "/bukhari:3866"
+},
+"3870": {
+"en": true,
+"share": "/bukhari:3870"
+},
+"3872": {
+"en": true,
+"share": "/bukhari:3872"
+},
+"3896": {
+"en": true,
+"share": "/bukhari:3896"
+},
+"3897": {
+"en": true,
+"share": "/bukhari:3897"
+},
+"3904": {
+"en": true,
+"share": "/bukhari:3904"
+},
+"3924": {
+"en": true,
+"share": "/bukhari:3924"
+},
+"3937": {
+"en": true,
+"share": "/bukhari:3937"
+},
+"3941": {
+"en": true,
+"share": "/bukhari:3941"
+},
+"3958": {
+"en": true,
+"share": "/bukhari:3958"
+},
+"3965": {
+"en": true,
+"share": "/bukhari:3965"
+},
+"3983": {
+"en": true,
+"share": "/bukhari:3983"
+},
+"3985": {
+"en": true,
+"share": "/bukhari:3985"
+},
+"4000": {
+"en": true,
+"share": "/bukhari:4000"
+},
+"4003": {
+"en": true,
+"share": "/bukhari:4003"
+},
+"4004": {
+"en": true,
+"share": "/bukhari:4004"
+},
+"4023": {
+"en": true,
+"share": "/bukhari:4023"
+},
+"4024": {
+"en": true,
+"share": "/bukhari:4024"
+},
+"4045": {
+"en": true,
+"share": "/bukhari:4045"
+},
+"4067": {
+"en": true,
+"share": "/bukhari:4067"
+},
+"4069": {
+"en": true,
+"share": "/bukhari:4069"
+},
+"4072": {
+"en": true,
+"share": "/bukhari:4072"
+},
+"4087": {
+"en": true,
+"share": "/bukhari:4087"
+},
+"4090": {
+"en": true,
+"share": "/bukhari:4090"
+},
+"4109": {
+"en": true,
+"share": "/bukhari:4109"
+},
+"4110": {
+"en": true,
+"share": "/bukhari:4110"
+},
+"4131": {
+"en": true,
+"share": "/bukhari:4131"
+},
+"4152": {
+"en": true,
+"share": "/bukhari:4152"
+},
+"4176": {
+"en": true,
+"share": "/bukhari:4176"
+},
+"4191": {
+"en": true,
+"share": "/bukhari:4191"
+},
+"4199": {
+"en": true,
+"share": "/bukhari:4199"
+},
+"4211": {
+"en": true,
+"share": "/bukhari:4211"
+},
+"4213": {
+"en": true,
+"share": "/bukhari:4213"
+},
+"4234": {
+"en": true,
+"share": "/bukhari:4234"
+},
+"4235": {
+"en": true,
+"share": "/bukhari:4235"
+},
+"4238": {
+"en": true,
+"share": "/bukhari:4238"
+},
+"4239": {
+"en": true,
+"share": "/bukhari:4239"
+},
+"4258": {
+"en": true,
+"share": "/bukhari:4258"
+},
+"4263": {
+"en": true,
+"share": "/bukhari:4263"
+},
+"4276": {
+"en": true,
+"share": "/bukhari:4276"
+},
+"4280": {
+"en": true,
+"share": "/bukhari:4280"
+},
+"4299": {
+"en": true,
+"share": "/bukhari:4299"
+},
+"4301": {
+"en": true,
+"share": "/bukhari:4301"
+},
+"4320": {
+"en": true,
+"share": "/bukhari:4320"
+},
+"4323": {
+"en": true,
+"share": "/bukhari:4323"
+},
+"4328": {
+"en": true,
+"share": "/bukhari:4328"
+},
+"4329": {
+"en": true,
+"share": "/bukhari:4329"
+},
+"4346": {
+"en": true,
+"share": "/bukhari:4346"
+},
+"4347": {
+"en": true,
+"share": "/bukhari:4347"
+},
+"4351": {
+"en": true,
+"share": "/bukhari:4351"
+},
+"4368": {
+"en": true,
+"share": "/bukhari:4368"
+},
+"4369": {
+"en": true,
+"share": "/bukhari:4369"
+},
+"4391": {
+"en": true,
+"share": "/bukhari:4391"
+},
+"4393": {
+"en": true,
+"share": "/bukhari:4393"
+},
+"4395": {
+"en": true,
+"share": "/bukhari:4395"
+},
+"4396": {
+"en": true,
+"share": "/bukhari:4396"
+},
+"4408": {
+"en": true,
+"share": "/bukhari:4408"
+},
+"4415": {
+"en": true,
+"share": "/bukhari:4415"
+},
+"4431": {
+"en": true,
+"share": "/bukhari:4431"
+},
+"4435": {
+"en": true,
+"share": "/bukhari:4435"
+},
+"4437": {
+"en": true,
+"share": "/bukhari:4437"
+},
+"4460": {
+"en": true,
+"share": "/bukhari:4460"
+},
+"4476": {
+"en": true,
+"share": "/bukhari:4476"
+},
+"4480": {
+"en": true,
+"share": "/bukhari:4480"
+},
+"4481": {
+"en": true,
+"share": "/bukhari:4481"
+},
+"4504": {
+"en": true,
+"share": "/bukhari:4504"
+},
+"4505": {
+"en": true,
+"share": "/bukhari:4505"
+},
+"4507": {
+"en": true,
+"share": "/bukhari:4507"
+},
+"4512": {
+"en": true,
+"share": "/bukhari:4512"
+},
+"4529": {
+"en": true,
+"share": "/bukhari:4529"
+},
+"4531": {
+"en": true,
+"share": "/bukhari:4531"
+},
+"4532": {
+"en": true,
+"share": "/bukhari:4532"
+},
+"4553": {
+"en": true,
+"share": "/bukhari:4553"
+},
+"4554": {
+"en": true,
+"share": "/bukhari:4554"
+},
+"4569": {
+"ar": true,
+"share": "/bukhari:4569"
+},
+"4572": {
+"en": true,
+"share": "/bukhari:4572"
+},
+"4576": {
+"en": true,
+"share": "/bukhari:4576"
+},
+"4577": {
+"en": true,
+"share": "/bukhari:4577"
+},
+"4589": {
+"en": true,
+"share": "/bukhari:4589"
+},
+"4593": {
+"en": true,
+"share": "/bukhari:4593"
+},
+"4610": {
+"en": true,
+"share": "/bukhari:4610"
+},
+"4611": {
+"en": true,
+"share": "/bukhari:4611"
+},
+"4613": {
+"en": true,
+"share": "/bukhari:4613"
+},
+"4617": {
+"en": true,
+"share": "/bukhari:4617"
+},
+"4632": {
+"en": true,
+"share": "/bukhari:4632"
+},
+"4634": {
+"en": true,
+"share": "/bukhari:4634"
+},
+"4652": {
+"en": true,
+"share": "/bukhari:4652"
+},
+"4653": {
+"ar": true,
+"share": "/bukhari:4653"
+},
+"4672": {
+"en": true,
+"share": "/bukhari:4672"
+},
+"4688": {
+"en": true,
+"share": "/bukhari:4688"
+},
+"4689": {
+"en": true,
+"share": "/bukhari:4689"
+},
+"4690": {
+"en": true,
+"share": "/bukhari:4690"
+},
+"4693": {
+"en": true,
+"share": "/bukhari:4693"
+},
+"4711": {
+"en": true,
+"share": "/bukhari:4711"
+},
+"4712": {
+"en": true,
+"share": "/bukhari:4712"
+},
+"4733": {
+"en": true,
+"share": "/bukhari:4733"
+},
+"4734": {
+"en": true,
+"share": "/bukhari:4734"
+},
+"4750": {
+"en": true,
+"share": "/bukhari:4750"
+},
+"4757": {
+"en": true,
+"share": "/bukhari:4757"
+},
+"4769": {
+"en": true,
+"share": "/bukhari:4769"
+},
+"4771": {
+"en": true,
+"share": "/bukhari:4771"
+},
+"4792": {
+"ar": true,
+"share": "/bukhari:4792"
+},
+"4810": {
+"en": true,
+"share": "/bukhari:4810"
+},
+"4813": {
+"en": true,
+"share": "/bukhari:4813"
+},
+"4838": {
+"en": true,
+"share": "/bukhari:4838"
+},
+"4853": {
+"en": true,
+"share": "/bukhari:4853"
+},
+"4855": {
+"en": true,
+"share": "/bukhari:4855"
+},
+"4875": {
+"en": true,
+"share": "/bukhari:4875"
+},
+"4876": {
+"en": true,
+"share": "/bukhari:4876"
+},
+"4913": {
+"en": true,
+"ar": true,
+"share": "/bukhari:4913"
+},
+"4941": {
+"en": true,
+"share": "/bukhari:4941"
+},
+"4985": {
+"en": true,
+"share": "/bukhari:4985"
+},
+"5010": {
+"en": true,
+"share": "/bukhari:5010"
+},
+"5015": {
+"en": true,
+"ar": true,
+"share": "/bukhari:5015"
+},
+"5054": {
+"ar": true,
+"share": "/bukhari:5054"
+},
+"5191": {
+"en": true,
+"share": "/bukhari:5191"
+},
+"5231": {
+"en": true,
+"share": "/bukhari:5231"
+},
+"5233": {
+"en": true,
+"share": "/bukhari:5233"
+},
+"5358": {
+"en": true,
+"share": "/bukhari:5358"
+},
+"5456": {
+"en": true,
+"share": "/bukhari:5456"
+},
+"5490": {
+"en": true,
+"share": "/bukhari:5490"
+},
+"5493": {
+"en": true,
+"share": "/bukhari:5493"
+},
+"5696": {
+"en": true,
+"share": "/bukhari:5696"
+},
+"5722": {
+"en": true,
+"share": "/bukhari:5722"
+},
+"5807": {
+"en": true,
+"share": "/bukhari:5807"
+},
+"5810": {
+"en": true,
+"share": "/bukhari:5810"
+},
+"5843": {
+"en": true,
+"share": "/bukhari:5843"
+},
+"5884": {
+"en": true,
+"share": "/bukhari:5884"
+},
+"5914": {
+"en": true,
+"share": "/bukhari:5914"
+},
+"5941": {
+"en": true,
+"share": "/bukhari:5941"
+},
+"5968": {
+"en": true,
+"share": "/bukhari:5968"
+},
+"6015": {
+"en": true,
+"share": "/bukhari:6015"
+},
+"6036": {
+"en": true,
+"share": "/bukhari:6036"
+},
+"6097": {
+"en": true,
+"share": "/bukhari:6097"
+},
+"6229": {
+"en": true,
+"share": "/bukhari:6229"
+},
+"6306": {
+"en": true,
+"share": "/bukhari:6306"
+},
+"6445": {
+"en": true,
+"share": "/bukhari:6445"
+},
+"6448": {
+"en": true,
+"share": "/bukhari:6448"
+},
+"6564": {
+"en": true,
+"share": "/bukhari:6564"
+},
+"6718": {
+"en": true,
+"share": "/bukhari:6718"
+},
+"6720": {
+"en": true,
+"share": "/bukhari:6720"
+},
+"6742": {
+"ar": true,
+"share": "/bukhari:6742"
+},
+"6809": {
+"en": true,
+"share": "/bukhari:6809"
+},
+"6851": {
+"en": true,
+"share": "/bukhari:6851"
+},
+"6882": {
+"en": true,
+"share": "/bukhari:6882"
+},
+"6948": {
+"en": true,
+"share": "/bukhari:6948"
+},
+"7049": {
+"ar": true,
+"share": "/bukhari:7049"
+},
+"7053": {
+"en": true,
+"share": "/bukhari:7053"
+},
+"7054": {
+"en": true,
+"share": "/bukhari:7054"
+},
+"7109": {
+"en": true,
+"share": "/bukhari:7109"
+},
+"7112": {
+"ar": true,
+"share": "/bukhari:7112"
+},
+"7135": {
+"en": true,
+"share": "/bukhari:7135"
+},
+"7155": {
+"ar": true,
+"share": "/bukhari:7155"
+},
+"7170": {
+"en": true,
+"share": "/bukhari:7170"
+},
+"7191": {
+"en": true,
+"share": "/bukhari:7191"
+},
+"7253": {
+"en": true,
+"share": "/bukhari:7253"
+},
+"7376": {
+"ar": true,
+"share": "/bukhari:7376"
+},
+"7439": {
+"en": true,
+"share": "/bukhari:7439"
+},
+"7521": {
+"en": true,
+"share": "/bukhari:7521"
+},
+"7": {
+"en": true,
+"share": "/bukhari:7"
+},
+"42": {
+"en": true,
+"share": "/bukhari:42"
+},
+"89": {
+"en": true,
+"share": "/bukhari:89"
+},
+"125": {
+"ar": true,
+"share": "/bukhari:125"
+},
+"127": {
+"en": true,
+"ar": true,
+"share": "/bukhari:127"
+},
+"156": {
+"en": true,
+"share": "/bukhari:156"
+},
+"183": {
+"en": true,
+"share": "/bukhari:183"
+},
+"247": {
+"en": true,
+"share": "/bukhari:247"
+},
+"313": {
+"en": true,
+"share": "/bukhari:313"
+},
+"350": {
+"en": true,
+"share": "/bukhari:350"
+},
+"382": {
+"en": true,
+"share": "/bukhari:382"
+},
+"383": {
+"en": true,
+"share": "/bukhari:383"
+},
+"399": {
+"en": true,
+"share": "/bukhari:399"
+},
+"427": {
+"en": true,
+"share": "/bukhari:427"
+},
+"428": {
+"en": true,
+"share": "/bukhari:428"
+},
+"443": {
+"en": true,
+"share": "/bukhari:443"
+},
+"463": {
+"en": true,
+"share": "/bukhari:463"
+},
+"471": {
+"en": true,
+"share": "/bukhari:471"
+},
+"499": {
+"en": true,
+"share": "/bukhari:499"
+},
+"516": {
+"en": true,
+"share": "/bukhari:516"
+},
+"541": {
+"en": true,
+"share": "/bukhari:541"
+},
+"612": {
+"ar": true,
+"share": "/bukhari:612"
+},
+"613": {
+"ar": true,
+"share": "/bukhari:613"
+},
+"645": {
+"en": true,
+"share": "/bukhari:645"
+},
+"646": {
+"en": true,
+"share": "/bukhari:646"
+},
+"667": {
+"en": true,
+"share": "/bukhari:667"
+},
+"669": {
+"en": true,
+"share": "/bukhari:669"
+},
+"697": {
+"en": true,
+"share": "/bukhari:697"
+},
+"703": {
+"en": true,
+"share": "/bukhari:703"
+},
+"754": {
+"en": true,
+"share": "/bukhari:754"
+},
+"780": {
+"en": true,
+"share": "/bukhari:780"
+},
+"783": {
+"en": true,
+"share": "/bukhari:783"
+},
+"870": {
+"en": true,
+"share": "/bukhari:870"
+},
+"885": {
+"en": true,
+"share": "/bukhari:885"
+},
+"889": {
+"en": true,
+"share": "/bukhari:889"
+},
+"893": {
+"en": true,
+"share": "/bukhari:893"
+},
+"908": {
+"en": true,
+"share": "/bukhari:908"
+},
+"909": {
+"en": true,
+"share": "/bukhari:909"
+},
+"910": {
+"en": true,
+"share": "/bukhari:910"
+},
+"911": {
+"en": true,
+"share": "/bukhari:911"
+},
+"912": {
+"ar": true,
+"share": "/bukhari:912"
+},
+"915": {
+"en": true,
+"share": "/bukhari:915"
+},
+"933": {
+"en": true,
+"share": "/bukhari:933"
+},
+"934": {
+"en": true,
+"share": "/bukhari:934"
+},
+"935": {
+"en": true,
+"share": "/bukhari:935"
+},
+"942": {
+"en": true,
+"share": "/bukhari:942"
+},
+"944": {
+"en": true,
+"share": "/bukhari:944"
+},
+"947": {
+"en": true,
+"share": "/bukhari:947"
+},
+"965": {
+"en": true,
+"share": "/bukhari:965"
+},
+"968": {
+"en": true,
+"share": "/bukhari:968"
+},
+"982": {
+"en": true,
+"share": "/bukhari:982"
+},
+"983": {
+"en": true,
+"share": "/bukhari:983"
+},
+"1015": {
+"en": true,
+"share": "/bukhari:1015"
+},
+"1016": {
+"en": true,
+"share": "/bukhari:1016"
+},
+"1017": {
+"en": true,
+"share": "/bukhari:1017"
+},
+"1018": {
+"en": true,
+"share": "/bukhari:1018"
+},
+"1019": {
+"en": true,
+"share": "/bukhari:1019"
+},
+"1020": {
+"en": true,
+"share": "/bukhari:1020"
+},
+"1021": {
+"en": true,
+"share": "/bukhari:1021"
+},
+"1022": {
+"en": true,
+"share": "/bukhari:1022"
+},
+"1038": {
+"en": true,
+"share": "/bukhari:1038"
+},
+"1039": {
+"en": true,
+"share": "/bukhari:1039"
+},
+"1052": {
+"en": true,
+"share": "/bukhari:1052"
+},
+"1053": {
+"en": true,
+"share": "/bukhari:1053"
+},
+"1058": {
+"en": true,
+"share": "/bukhari:1058"
+},
+"1071": {
+"en": true,
+"share": "/bukhari:1071"
+},
+"1074": {
+"en": true,
+"share": "/bukhari:1074"
+},
+"1089": {
+"en": true,
+"share": "/bukhari:1089"
+},
+"1093": {
+"en": true,
+"share": "/bukhari:1093"
+},
+"1112": {
+"en": true,
+"share": "/bukhari:1112"
+},
+"1114": {
+"en": true,
+"share": "/bukhari:1114"
+},
+"1116": {
+"en": true,
+"share": "/bukhari:1116"
+},
+"1117": {
+"en": true,
+"share": "/bukhari:1117"
+},
+"1133": {
+"en": true,
+"share": "/bukhari:1133"
+},
+"1134": {
+"en": true,
+"share": "/bukhari:1134"
+},
+"1150": {
+"en": true,
+"share": "/bukhari:1150"
+},
+"1151": {
+"en": true,
+"share": "/bukhari:1151"
+},
+"1154": {
+"en": true,
+"share": "/bukhari:1154"
+},
+"1155": {
+"en": true,
+"share": "/bukhari:1155"
+},
+"1171": {
+"en": true,
+"share": "/bukhari:1171"
+},
+"1189": {
+"en": true,
+"share": "/bukhari:1189"
+},
+"1190": {
+"en": true,
+"share": "/bukhari:1190"
+},
+"1197": {
+"en": true,
+"share": "/bukhari:1197"
+},
+"1212": {
+"en": true,
+"share": "/bukhari:1212"
+},
+"1227": {
+"en": true,
+"share": "/bukhari:1227"
+},
+"1229": {
+"en": true,
+"share": "/bukhari:1229"
+},
+"1239": {
+"en": true,
+"share": "/bukhari:1239"
+},
+"1266": {
+"en": true,
+"share": "/bukhari:1266"
+},
+"1284": {
+"en": true,
+"share": "/bukhari:1284"
+},
+"1303": {
+"en": true,
+"share": "/bukhari:1303"
+},
+"1304": {
+"en": true,
+"share": "/bukhari:1304"
+},
+"1305": {
+"en": true,
+"share": "/bukhari:1305"
+},
+"1308": {
+"en": true,
+"share": "/bukhari:1308"
+},
+"1325": {
+"en": true,
+"share": "/bukhari:1325"
+},
+"1329": {
+"en": true,
+"share": "/bukhari:1329"
+},
+"1330": {
+"en": true,
+"share": "/bukhari:1330"
+},
+"1350": {
+"en": true,
+"share": "/bukhari:1350"
+},
+"1369": {
+"en": true,
+"share": "/bukhari:1369"
+},
+"1388": {
+"en": true,
+"share": "/bukhari:1388"
+},
+"1391": {
+"en": true,
+"share": "/bukhari:1391"
+},
+"1392": {
+"en": true,
+"share": "/bukhari:1392"
+},
+"1393": {
+"en": true,
+"share": "/bukhari:1393"
+},
+"1394": {
+"en": true,
+"share": "/bukhari:1394"
+},
+"1405": {
+"en": true,
+"share": "/bukhari:1405"
+},
+"1410": {
+"en": true,
+"share": "/bukhari:1410"
+},
+"1413": {
+"en": true,
+"share": "/bukhari:1413"
+},
+"1414": {
+"en": true,
+"share": "/bukhari:1414"
+},
+"1426": {
+"en": true,
+"share": "/bukhari:1426"
+},
+"1429": {
+"en": true,
+"share": "/bukhari:1429"
+},
+"1435": {
+"en": true,
+"share": "/bukhari:1435"
+},
+"1448": {
+"en": true,
+"share": "/bukhari:1448"
+},
+"1452": {
+"en": true,
+"share": "/bukhari:1452"
+},
+"1453": {
+"en": true,
+"share": "/bukhari:1453"
+},
+"1454": {
+"en": true,
+"share": "/bukhari:1454"
+},
+"1468": {
+"en": true,
+"share": "/bukhari:1468"
+},
+"1469": {
+"en": true,
+"share": "/bukhari:1469"
+},
+"1471": {
+"en": true,
+"share": "/bukhari:1471"
+},
+"1473": {
+"en": true,
+"share": "/bukhari:1473"
+},
+"1477": {
+"en": true,
+"share": "/bukhari:1477"
+},
+"1478": {
+"en": true,
+"share": "/bukhari:1478"
+},
+"1490": {
+"en": true,
+"share": "/bukhari:1490"
+},
+"1495": {
+"en": true,
+"share": "/bukhari:1495"
+},
+"1498": {
+"en": true,
+"share": "/bukhari:1498"
+},
+"1521": {
+"en": true,
+"share": "/bukhari:1521"
+},
+"1539": {
+"en": true,
+"share": "/bukhari:1539"
+},
+"1554": {
+"en": true,
+"share": "/bukhari:1554"
+},
+"1556": {
+"en": true,
+"share": "/bukhari:1556"
+},
+"1558": {
+"en": true,
+"share": "/bukhari:1558"
+},
+"1560": {
+"en": true,
+"share": "/bukhari:1560"
+},
+"1562": {
+"en": true,
+"share": "/bukhari:1562"
+},
+"1563": {
+"en": true,
+"share": "/bukhari:1563"
+},
+"1586": {
+"en": true,
+"share": "/bukhari:1586"
+},
+"1618": {
+"en": true,
+"share": "/bukhari:1618"
+},
+"1638": {
+"en": true,
+"share": "/bukhari:1638"
+},
+"1643": {
+"en": true,
+"share": "/bukhari:1643"
+},
+"1647": {
+"en": true,
+"share": "/bukhari:1647"
+},
+"1659": {
+"en": true,
+"share": "/bukhari:1659"
+},
+"1660": {
+"en": true,
+"share": "/bukhari:1660"
+},
+"1661": {
+"en": true,
+"share": "/bukhari:1661"
+},
+"1662": {
+"en": true,
+"share": "/bukhari:1662"
+},
+"1663": {
+"en": true,
+"share": "/bukhari:1663"
+},
+"1667": {
+"en": true,
+"share": "/bukhari:1667"
+},
+"1683": {
+"en": true,
+"share": "/bukhari:1683"
+},
+"1689": {
+"en": true,
+"share": "/bukhari:1689"
+},
+"1706": {
+"en": true,
+"share": "/bukhari:1706"
+},
+"1709": {
+"en": true,
+"share": "/bukhari:1709"
+},
+"1724": {
+"en": true,
+"share": "/bukhari:1724"
+},
+"1726": {
+"en": true,
+"share": "/bukhari:1726"
+},
+"1742": {
+"en": true,
+"share": "/bukhari:1742"
+},
+"1748": {
+"ar": true,
+"share": "/bukhari:1748"
+},
+"1768": {
+"en": true,
+"share": "/bukhari:1768"
+},
+"1785": {
+"en": true,
+"share": "/bukhari:1785"
+},
+"1787": {
+"en": true,
+"share": "/bukhari:1787"
+},
+"1789": {
+"en": true,
+"share": "/bukhari:1789"
+},
+"1806": {
+"en": true,
+"share": "/bukhari:1806"
+},
+"1813": {
+"en": true,
+"share": "/bukhari:1813"
+},
+"1821": {
+"en": true,
+"share": "/bukhari:1821"
+},
+"1822": {
+"en": true,
+"share": "/bukhari:1822"
+},
+"1840": {
+"en": true,
+"share": "/bukhari:1840"
+},
+"1863": {
+"ar": true,
+"share": "/bukhari:1863"
+},
+"1917": {
+"en": true,
+"share": "/bukhari:1917"
+},
+"1938": {
+"en": true,
+"share": "/bukhari:1938"
+},
+"1976": {
+"en": true,
+"share": "/bukhari:1976"
+},
+"1980": {
+"en": true,
+"share": "/bukhari:1980"
+},
+"1994": {
+"en": true,
+"share": "/bukhari:1994"
+},
+"1999": {
+"en": true,
+"share": "/bukhari:1999"
+},
+"2037": {
+"en": true,
+"share": "/bukhari:2037"
+},
+"2040": {
+"en": true,
+"share": "/bukhari:2040"
+},
+"2095": {
+"en": true,
+"share": "/bukhari:2095"
+},
+"2110": {
+"en": true,
+"share": "/bukhari:2110"
+},
+"2116": {
+"en": true,
+"share": "/bukhari:2116"
+},
+"2134": {
+"en": true,
+"share": "/bukhari:2134"
+},
+"2215": {
+"en": true,
+"share": "/bukhari:2215"
+},
+"2217": {
+"en": true,
+"share": "/bukhari:2217"
+},
+"2246": {
+"en": true,
+"share": "/bukhari:2246"
+},
+"2297": {
+"en": true,
+"share": "/bukhari:2297"
+},
+"2318": {
+"en": true,
+"share": "/bukhari:2318"
+},
+"2338": {
+"en": true,
+"share": "/bukhari:2338"
+},
+"2358": {
+"en": true,
+"share": "/bukhari:2358"
+},
+"2377": {
+"en": true,
+"share": "/bukhari:2377"
+},
+"2379": {
+"en": true,
+"share": "/bukhari:2379"
+},
+"2394": {
+"en": true,
+"share": "/bukhari:2394"
+},
+"2397": {
+"en": true,
+"share": "/bukhari:2397"
+},
+"2428": {
+"en": true,
+"share": "/bukhari:2428"
+},
+"2445": {
+"en": true,
+"share": "/bukhari:2445"
+},
+"2462": {
+"en": true,
+"share": "/bukhari:2462"
+},
+"2465": {
+"en": true,
+"share": "/bukhari:2465"
+},
+"2468": {
+"en": true,
+"share": "/bukhari:2468"
+},
+"2503": {
+"en": true,
+"share": "/bukhari:2503"
+},
+"2508": {
+"en": true,
+"share": "/bukhari:2508"
+},
+"2512": {
+"en": true,
+"share": "/bukhari:2512"
+},
+"2567": {
+"en": true,
+"share": "/bukhari:2567"
+},
+"2597": {
+"en": true,
+"share": "/bukhari:2597"
+},
+"2624": {
+"en": true,
+"share": "/bukhari:2624"
+},
+"2642": {
+"en": true,
+"share": "/bukhari:2642"
+},
+"2657": {
+"en": true,
+"share": "/bukhari:2657"
+},
+"2661": {
+"en": true,
+"share": "/bukhari:2661"
+},
+"2664": {
+"en": true,
+"share": "/bukhari:2664"
+},
+"2686": {
+"en": true,
+"share": "/bukhari:2686"
+},
+"2687": {
+"en": true,
+"share": "/bukhari:2687"
+},
+"2703": {
+"en": true,
+"share": "/bukhari:2703"
+},
+"2708": {
+"en": true,
+"share": "/bukhari:2708"
+},
+"2729": {
+"en": true,
+"share": "/bukhari:2729"
+},
+"2730": {
+"en": true,
+"share": "/bukhari:2730"
+},
+"2739": {
+"en": true,
+"share": "/bukhari:2739"
+},
+"2745": {
+"en": true,
+"share": "/bukhari:2745"
+},
+"2758": {
+"en": true,
+"share": "/bukhari:2758"
+},
+"2778": {
+"en": true,
+"share": "/bukhari:2778"
+},
+"2779": {
+"en": true,
+"share": "/bukhari:2779"
+},
+"2780": {
+"en": true,
+"share": "/bukhari:2780"
+},
+"2799": {
+"en": true,
+"share": "/bukhari:2799"
+},
+"2801": {
+"en": true,
+"share": "/bukhari:2801"
+},
+"2814": {
+"en": true,
+"share": "/bukhari:2814"
+},
+"2816": {
+"en": true,
+"share": "/bukhari:2816"
+},
+"2819": {
+"en": true,
+"share": "/bukhari:2819"
+},
+"2835": {
+"en": true,
+"share": "/bukhari:2835"
+},
+"2843": {
+"en": true,
+"share": "/bukhari:2843"
+},
+"2854": {
+"en": true,
+"share": "/bukhari:2854"
+},
+"2855": {
+"en": true,
+"share": "/bukhari:2855"
+},
+"2859": {
+"en": true,
+"share": "/bukhari:2859"
+},
+"2875": {
+"en": true,
+"share": "/bukhari:2875"
+},
+"2876": {
+"en": true,
+"share": "/bukhari:2876"
+},
+"2879": {
+"en": true,
+"share": "/bukhari:2879"
+},
+"2880": {
+"en": true,
+"share": "/bukhari:2880"
+},
+"2883": {
+"en": true,
+"share": "/bukhari:2883"
+},
+"2898": {
+"en": true,
+"share": "/bukhari:2898"
+},
+"2917": {
+"en": true,
+"share": "/bukhari:2917"
+},
+"2924": {
+"en": true,
+"share": "/bukhari:2924"
+},
+"2961": {
+"en": true,
+"share": "/bukhari:2961"
+},
+"2964": {
+"en": true,
+"share": "/bukhari:2964"
+},
+"2981": {
+"en": true,
+"share": "/bukhari:2981"
+},
+"3006": {
+"en": true,
+"share": "/bukhari:3006"
+},
+"3007": {
+"en": true,
+"ar": true,
+"share": "/bukhari:3007"
+},
+"3022": {
+"en": true,
+"share": "/bukhari:3022"
+},
+"3045": {
+"en": true,
+"share": "/bukhari:3045"
+},
+"3066": {
+"en": true,
+"share": "/bukhari:3066"
+},
+"3070": {
+"en": true,
+"share": "/bukhari:3070"
+},
+"3071": {
+"en": true,
+"share": "/bukhari:3071"
+},
+"3072": {
+"en": true,
+"share": "/bukhari:3072"
+},
+"3073": {
+"en": true,
+"share": "/bukhari:3073"
+},
+"3091": {
+"en": true,
+"share": "/bukhari:3091"
+},
+"3094": {
+"en": true,
+"share": "/bukhari:3094"
+},
+"3112": {
+"en": true,
+"share": "/bukhari:3112"
+},
+"3114": {
+"en": true,
+"share": "/bukhari:3114"
+},
+"3136": {
+"en": true,
+"share": "/bukhari:3136"
+},
+"3138": {
+"en": true,
+"share": "/bukhari:3138"
+},
+"3140": {
+"en": true,
+"share": "/bukhari:3140"
+},
+"3158": {
+"en": true,
+"share": "/bukhari:3158"
+},
+"3162": {
+"en": true,
+"share": "/bukhari:3162"
+},
+"3163": {
+"en": true,
+"share": "/bukhari:3163"
+},
+"3178": {
+"en": true,
+"share": "/bukhari:3178"
+},
+"3179": {
+"en": true,
+"share": "/bukhari:3179"
+},
+"3180": {
+"en": true,
+"share": "/bukhari:3180"
+},
+"3182": {
+"en": true,
+"share": "/bukhari:3182"
+},
+"3185": {
+"en": true,
+"share": "/bukhari:3185"
+},
+"3207": {
+"en": true,
+"share": "/bukhari:3207"
+},
+"3208": {
+"en": true,
+"share": "/bukhari:3208"
+},
+"3221": {
+"en": true,
+"share": "/bukhari:3221"
+},
+"3222": {
+"en": true,
+"share": "/bukhari:3222"
+},
+"3223": {
+"en": true,
+"share": "/bukhari:3223"
+},
+"3268": {
+"en": true,
+"share": "/bukhari:3268"
+},
+"3282": {
+"en": true,
+"share": "/bukhari:3282"
+},
+"3302": {
+"en": true,
+"share": "/bukhari:3302"
+},
+"3306": {
+"en": true,
+"share": "/bukhari:3306"
+},
+"3308": {
+"ar": true,
+"share": "/bukhari:3308"
+},
+"3331": {
+"en": true,
+"share": "/bukhari:3331"
+},
+"3346": {
+"en": true,
+"share": "/bukhari:3346"
+},
+"3348": {
+"en": true,
+"share": "/bukhari:3348"
+},
+"3353": {
+"en": true,
+"share": "/bukhari:3353"
+},
+"3370": {
+"en": true,
+"share": "/bukhari:3370"
+},
+"3372": {
+"en": true,
+"share": "/bukhari:3372"
+},
+"3374": {
+"en": true,
+"share": "/bukhari:3374"
+},
+"3387": {
+"en": true,
+"share": "/bukhari:3387"
+},
+"3390": {
+"en": true,
+"share": "/bukhari:3390"
+},
+"3436": {
+"en": true,
+"share": "/bukhari:3436"
+},
+"3437": {
+"en": true,
+"share": "/bukhari:3437"
+},
+"3458": {
+"en": true,
+"share": "/bukhari:3458"
+},
+"3479": {
+"en": true,
+"share": "/bukhari:3479"
+},
+"3489": {
+"en": true,
+"share": "/bukhari:3489"
+},
+"3521": {
+"en": true,
+"share": "/bukhari:3521"
+},
+"3522": {
+"en": true,
+"share": "/bukhari:3522"
+},
+"3527": {
+"en": true,
+"share": "/bukhari:3527"
+},
+"3551": {
+"en": true,
+"share": "/bukhari:3551"
+},
+"3571": {
+"en": true,
+"share": "/bukhari:3571"
+},
+"3597": {
+"en": true,
+"share": "/bukhari:3597"
+},
+"3599": {
+"en": true,
+"share": "/bukhari:3599"
+},
+"3617": {
+"en": true,
+"share": "/bukhari:3617"
+},
+"3619": {
+"en": true,
+"share": "/bukhari:3619"
+},
+"3636": {
+"en": true,
+"share": "/bukhari:3636"
+},
+"3646": {
+"en": true,
+"share": "/bukhari:3646"
+},
+"3662": {
+"en": true,
+"share": "/bukhari:3662"
+},
+"3663": {
+"en": true,
+"share": "/bukhari:3663"
+},
+"3665": {
+"en": true,
+"share": "/bukhari:3665"
+},
+"3683": {
+"en": true,
+"share": "/bukhari:3683"
+},
+"3689": {
+"en": true,
+"share": "/bukhari:3689"
+},
+"3700": {
+"en": true,
+"share": "/bukhari:3700"
+},
+"3701": {
+"en": true,
+"share": "/bukhari:3701"
+},
+"3703": {
+"en": true,
+"share": "/bukhari:3703"
+},
+"3705": {
+"en": true,
+"share": "/bukhari:3705"
+},
+"3728": {
+"en": true,
+"share": "/bukhari:3728"
+},
+"3745": {
+"en": true,
+"share": "/bukhari:3745"
+},
+"3753": {
+"en": true,
+"share": "/bukhari:3753"
+},
+"3778": {
+"en": true,
+"share": "/bukhari:3778"
+},
+"3800": {
+"en": true,
+"share": "/bukhari:3800"
+},
+"3804": {
+"en": true,
+"share": "/bukhari:3804"
+},
+"3823": {
+"en": true,
+"share": "/bukhari:3823"
+},
+"3837": {
+"en": true,
+"share": "/bukhari:3837"
+},
+"3840": {
+"en": true,
+"share": "/bukhari:3840"
+},
+"3843": {
+"en": true,
+"share": "/bukhari:3843"
+},
+"3858": {
+"en": true,
+"share": "/bukhari:3858"
+},
+"3861": {
+"en": true,
+"share": "/bukhari:3861"
+},
+"3863": {
+"en": true,
+"share": "/bukhari:3863"
+},
+"3887": {
+"en": true,
+"share": "/bukhari:3887"
+},
+"3893": {
+"en": true,
+"share": "/bukhari:3893"
+},
+"3894": {
+"en": true,
+"share": "/bukhari:3894"
+},
+"3905": {
+"en": true,
+"share": "/bukhari:3905"
+},
+"3906": {
+"en": true,
+"share": "/bukhari:3906"
+},
+"3908": {
+"en": true,
+"share": "/bukhari:3908"
+},
+"3914": {
+"en": true,
+"share": "/bukhari:3914"
+},
+"3925": {
+"en": true,
+"share": "/bukhari:3925"
+},
+"3926": {
+"en": true,
+"share": "/bukhari:3926"
+},
+"3927": {
+"en": true,
+"share": "/bukhari:3927"
+},
+"3932": {
+"en": true,
+"share": "/bukhari:3932"
+},
+"3933": {
+"en": true,
+"share": "/bukhari:3933"
+},
+"3950": {
+"en": true,
+"share": "/bukhari:3950"
+},
+"3975": {
+"en": true,
+"share": "/bukhari:3975"
+},
+"3989": {
+"en": true,
+"share": "/bukhari:3989"
+},
+"3991": {
+"en": true,
+"share": "/bukhari:3991"
+},
+"3997": {
+"en": true,
+"share": "/bukhari:3997"
+},
+"3998": {
+"en": true,
+"share": "/bukhari:3998"
+},
+"4037": {
+"en": true,
+"share": "/bukhari:4037"
+},
+"4075": {
+"en": true,
+"share": "/bukhari:4075"
+},
+"4082": {
+"en": true,
+"share": "/bukhari:4082"
+},
+"4099": {
+"en": true,
+"share": "/bukhari:4099"
+},
+"4101": {
+"en": true,
+"share": "/bukhari:4101"
+},
+"4104": {
+"en": true,
+"share": "/bukhari:4104"
+},
+"4120": {
+"en": true,
+"share": "/bukhari:4120"
+},
+"4141": {
+"en": true,
+"share": "/bukhari:4141"
+},
+"4143": {
+"en": true,
+"share": "/bukhari:4143"
+},
+"4144": {
+"en": true,
+"share": "/bukhari:4144"
+},
+"4162": {
+"en": true,
+"share": "/bukhari:4162"
+},
+"4166": {
+"en": true,
+"share": "/bukhari:4166"
+},
+"4185": {
+"en": true,
+"share": "/bukhari:4185"
+},
+"4187": {
+"en": true,
+"share": "/bukhari:4187"
+},
+"4200": {
+"en": true,
+"share": "/bukhari:4200"
+},
+"4220": {
+"en": true,
+"share": "/bukhari:4220"
+},
+"4230": {
+"en": true,
+"share": "/bukhari:4230"
+},
+"4251": {
+"en": true,
+"share": "/bukhari:4251"
+},
+"4269": {
+"en": true,
+"share": "/bukhari:4269"
+},
+"4273": {
+"en": true,
+"share": "/bukhari:4273"
+},
+"4274": {
+"en": true,
+"share": "/bukhari:4274"
+},
+"4275": {
+"en": true,
+"share": "/bukhari:4275"
+},
+"4288": {
+"en": true,
+"share": "/bukhari:4288"
+},
+"4313": {
+"en": true,
+"share": "/bukhari:4313"
+},
+"4331": {
+"en": true,
+"share": "/bukhari:4331"
+},
+"4333": {
+"en": true,
+"share": "/bukhari:4333"
+},
+"4334": {
+"en": true,
+"share": "/bukhari:4334"
+},
+"4335": {
+"en": true,
+"share": "/bukhari:4335"
+},
+"4336": {
+"en": true,
+"share": "/bukhari:4336"
+},
+"4337": {
+"en": true,
+"share": "/bukhari:4337"
+},
+"4355": {
+"en": true,
+"share": "/bukhari:4355"
+},
+"4356": {
+"en": true,
+"share": "/bukhari:4356"
+},
+"4357": {
+"en": true,
+"share": "/bukhari:4357"
+},
+"4361": {
+"en": true,
+"share": "/bukhari:4361"
+},
+"4362": {
+"en": true,
+"share": "/bukhari:4362"
+},
+"4375": {
+"en": true,
+"share": "/bukhari:4375"
+},
+"4383": {
+"en": true,
+"share": "/bukhari:4383"
+},
+"4385": {
+"en": true,
+"share": "/bukhari:4385"
+},
+"4398": {
+"en": true,
+"share": "/bukhari:4398"
+},
+"4401": {
+"en": true,
+"share": "/bukhari:4401"
+},
+"4407": {
+"en": true,
+"share": "/bukhari:4407"
+},
+"4418": {
+"en": true,
+"share": "/bukhari:4418"
+},
+"4424": {
+"en": true,
+"share": "/bukhari:4424"
+},
+"4447": {
+"en": true,
+"share": "/bukhari:4447"
+},
+"4469": {
+"en": true,
+"share": "/bukhari:4469"
+},
+"4470": {
+"en": true,
+"share": "/bukhari:4470"
+},
+"4498": {
+"en": true,
+"share": "/bukhari:4498"
+},
+"4500": {
+"en": true,
+"share": "/bukhari:4500"
+},
+"4501": {
+"en": true,
+"share": "/bukhari:4501"
+},
+"4517": {
+"en": true,
+"share": "/bukhari:4517"
+},
+"4518": {
+"en": true,
+"share": "/bukhari:4518"
+},
+"4538": {
+"en": true,
+"share": "/bukhari:4538"
+},
+"4546": {
+"en": true,
+"share": "/bukhari:4546"
+},
+"4566": {
+"en": true,
+"share": "/bukhari:4566"
+},
+"4579": {
+"en": true,
+"share": "/bukhari:4579"
+},
+"4581": {
+"en": true,
+"share": "/bukhari:4581"
+},
+"4585": {
+"en": true,
+"share": "/bukhari:4585"
+},
+"4598": {
+"en": true,
+"share": "/bukhari:4598"
+},
+"4600": {
+"en": true,
+"ar": true,
+"share": "/bukhari:4600"
+},
+"4602": {
+"en": true,
+"share": "/bukhari:4602"
+},
+"4605": {
+"en": true,
+"share": "/bukhari:4605"
+},
+"4607": {
+"en": true,
+"share": "/bukhari:4607"
+},
+"4623": {
+"en": true,
+"share": "/bukhari:4623"
+},
+"4625": {
+"en": true,
+"share": "/bukhari:4625"
+},
+"4627": {
+"en": true,
+"share": "/bukhari:4627"
+},
+"4639": {
+"en": true,
+"share": "/bukhari:4639"
+},
+"4641": {
+"en": true,
+"share": "/bukhari:4641"
+},
+"4643": {
+"en": true,
+"share": "/bukhari:4643"
+},
+"4660": {
+"en": true,
+"share": "/bukhari:4660"
+},
+"4665": {
+"en": true,
+"share": "/bukhari:4665"
+},
+"4666": {
+"en": true,
+"share": "/bukhari:4666"
+},
+"4679": {
+"en": true,
+"share": "/bukhari:4679"
+},
+"4698": {
+"en": true,
+"share": "/bukhari:4698"
+},
+"4704": {
+"en": true,
+"share": "/bukhari:4704"
+},
+"4721": {
+"en": true,
+"share": "/bukhari:4721"
+},
+"4725": {
+"en": true,
+"share": "/bukhari:4725"
+},
+"4726": {
+"en": true,
+"share": "/bukhari:4726"
+},
+"4727": {
+"en": true,
+"share": "/bukhari:4727"
+},
+"4742": {
+"en": true,
+"share": "/bukhari:4742"
+},
+"4743": {
+"en": true,
+"share": "/bukhari:4743"
+},
+"4745": {
+"en": true,
+"share": "/bukhari:4745"
+},
+"4758": {
+"en": true,
+"share": "/bukhari:4758"
+},
+"4764": {
+"en": true,
+"share": "/bukhari:4764"
+},
+"4779": {
+"ar": true,
+"share": "/bukhari:4779"
+},
+"4782": {
+"en": true,
+"share": "/bukhari:4782"
+},
+"4783": {
+"en": true,
+"share": "/bukhari:4783"
+},
+"4784": {
+"en": true,
+"share": "/bukhari:4784"
+},
+"4801": {
+"en": true,
+"share": "/bukhari:4801"
+},
+"4806": {
+"en": true,
+"share": "/bukhari:4806"
+},
+"4807": {
+"ar": true,
+"share": "/bukhari:4807"
+},
+"4819": {
+"ar": true,
+"share": "/bukhari:4819"
+},
+"4821": {
+"en": true,
+"share": "/bukhari:4821"
+},
+"4824": {
+"en": true,
+"share": "/bukhari:4824"
+},
+"4841": {
+"en": true,
+"share": "/bukhari:4841"
+},
+"4844": {
+"en": true,
+"share": "/bukhari:4844"
+},
+"4845": {
+"en": true,
+"share": "/bukhari:4845"
+},
+"4847": {
+"en": true,
+"share": "/bukhari:4847"
+},
+"4861": {
+"en": true,
+"share": "/bukhari:4861"
+},
+"4884": {
+"en": true,
+"share": "/bukhari:4884"
+},
+"4885": {
+"en": true,
+"share": "/bukhari:4885"
+},
+"4886": {
+"en": true,
+"share": "/bukhari:4886"
+},
+"4887": {
+"en": true,
+"share": "/bukhari:4887"
+},
+"4953": {
+"en": true,
+"share": "/bukhari:4953"
+},
+"4954": {
+"en": true,
+"share": "/bukhari:4954"
+},
+"5005": {
+"en": true,
+"share": "/bukhari:5005"
+},
+"5024": {
+"en": true,
+"share": "/bukhari:5024"
+},
+"5026": {
+"en": true,
+"share": "/bukhari:5026"
+},
+"5088": {
+"en": true,
+"share": "/bukhari:5088"
+},
+"5119": {
+"en": true,
+"share": "/bukhari:5119"
+},
+"5167": {
+"ar": true,
+"share": "/bukhari:5167"
+},
+"5206": {
+"ar": true,
+"share": "/bukhari:5206"
+},
+"5269": {
+"en": true,
+"share": "/bukhari:5269"
+},
+"5471": {
+"ar": true,
+"share": "/bukhari:5471"
+},
+"5472": {
+"ar": true,
+"share": "/bukhari:5472"
+},
+"5494": {
+"en": true,
+"share": "/bukhari:5494"
+},
+"5705": {
+"en": true,
+"share": "/bukhari:5705"
+},
+"5869": {
+"en": true,
+"share": "/bukhari:5869"
+},
+"5902": {
+"en": true,
+"share": "/bukhari:5902"
+},
+"5915": {
+"en": true,
+"share": "/bukhari:5915"
+},
+"5916": {
+"en": true,
+"share": "/bukhari:5916"
+},
+"5918": {
+"en": true,
+"share": "/bukhari:5918"
+},
+"5946": {
+"en": true,
+"share": "/bukhari:5946"
+},
+"5990": {
+"ar": true,
+"share": "/bukhari:5990"
+},
+"6050": {
+"en": true,
+"share": "/bukhari:6050"
+},
+"6086": {
+"en": true,
+"share": "/bukhari:6086"
+},
+"6116": {
+"en": true,
+"share": "/bukhari:6116"
+},
+"6159": {
+"en": true,
+"share": "/bukhari:6159"
+},
+"6160": {
+"en": true,
+"share": "/bukhari:6160"
+},
+"6198": {
+"en": true,
+"share": "/bukhari:6198"
+},
+"6201": {
+"en": true,
+"share": "/bukhari:6201"
+},
+"6357": {
+"en": true,
+"share": "/bukhari:6357"
+},
+"6401": {
+"en": true,
+"share": "/bukhari:6401"
+},
+"6522": {
+"ar": true,
+"share": "/bukhari:6522"
+},
+"6695": {
+"ar": true,
+"share": "/bukhari:6695"
+},
+"6753": {
+"en": true,
+"share": "/bukhari:6753"
+},
+"6785": {
+"en": true,
+"share": "/bukhari:6785"
+},
+"6820": {
+"ar": true,
+"share": "/bukhari:6820"
+},
+"6880": {
+"en": true,
+"share": "/bukhari:6880"
+},
+"6899": {
+"en": true,
+"share": "/bukhari:6899"
+},
+"6921": {
+"en": true,
+"share": "/bukhari:6921"
+},
+"7119": {
+"en": true,
+"share": "/bukhari:7119"
+},
+"7143": {
+"en": true,
+"share": "/bukhari:7143"
+},
+"7163": {
+"en": true,
+"share": "/bukhari:7163"
+},
+"7179": {
+"en": true,
+"share": "/bukhari:7179"
+},
+"7230": {
+"en": true,
+"share": "/bukhari:7230"
+},
+"7367": {
+"en": true,
+"share": "/bukhari:7367"
+},
+"7370": {
+"ar": true,
+"share": "/bukhari:7370"
+},
+"570": {
+"en": true,
+"share": "/bukhari:570"
+},
+"774.2": {
+"en": true,
+"share": "/bukhari:774b"
+},
+"896": {
+"en": true,
+"share": "/bukhari:896"
+},
+"949": {
+"en": true,
+"share": "/bukhari:949"
+},
+"958": {
+"en": true,
+"share": "/bukhari:958"
+},
+"1008": {
+"en": true,
+"share": "/bukhari:1008"
+},
+"1065": {
+"en": true,
+"share": "/bukhari:1065"
+},
+"1121": {
+"en": true,
+"share": "/bukhari:1121"
+},
+"1132.2": {
+"en": true,
+"share": "/bukhari:1132b"
+},
+"1156": {
+"en": true,
+"share": "/bukhari:1156"
+},
+"1241": {
+"en": true,
+"share": "/bukhari:1241"
+},
+"1354": {
+"en": true,
+"share": "/bukhari:1354"
+},
+"1363": {
+"en": true,
+"share": "/bukhari:1363"
+},
+"1474": {
+"en": true,
+"share": "/bukhari:1474"
+},
+"1481": {
+"en": true,
+"share": "/bukhari:1481"
+},
+"1641": {
+"en": true,
+"share": "/bukhari:1641"
+},
+"1645": {
+"en": true,
+"share": "/bukhari:1645"
+},
+"1669": {
+"en": true,
+"share": "/bukhari:1669"
+},
+"1793": {
+"en": true,
+"share": "/bukhari:1793"
+},
+"2178": {
+"en": true,
+"share": "/bukhari:2178"
+},
+"2183": {
+"en": true,
+"share": "/bukhari:2183"
+},
+"2249": {
+"en": true,
+"share": "/bukhari:2249"
+},
+"2307": {
+"en": true,
+"share": "/bukhari:2307"
+},
+"2314": {
+"ar": true,
+"share": "/bukhari:2314"
+},
+"2346": {
+"en": true,
+"share": "/bukhari:2346"
+},
+"2405": {
+"en": true,
+"share": "/bukhari:2405"
+},
+"2505": {
+"en": true,
+"share": "/bukhari:2505"
+},
+"2731": {
+"en": true,
+"share": "/bukhari:2731"
+},
+"2940": {
+"en": true,
+"share": "/bukhari:2940"
+},
+"2956": {
+"en": true,
+"share": "/bukhari:2956"
+},
+"3056": {
+"en": true,
+"share": "/bukhari:3056"
+},
+"3078": {
+"en": true,
+"share": "/bukhari:3078"
+},
+"3131": {
+"en": true,
+"share": "/bukhari:3131"
+},
+"3156": {
+"en": true,
+"share": "/bukhari:3156"
+},
+"3159": {
+"en": true,
+"share": "/bukhari:3159"
+},
+"3164": {
+"en": true,
+"share": "/bukhari:3164"
+},
+"3426": {
+"en": true,
+"share": "/bukhari:3426"
+},
+"3493": {
+"en": true,
+"share": "/bukhari:3493"
+},
+"3495": {
+"en": true,
+"share": "/bukhari:3495"
+},
+"3529": {
+"en": true,
+"share": "/bukhari:3529"
+},
+"3587": {
+"en": true,
+"share": "/bukhari:3587"
+},
+"3667": {
+"en": true,
+"share": "/bukhari:3667"
+},
+"3738": {
+"en": true,
+"share": "/bukhari:3738"
+},
+"4016": {
+"en": true,
+"share": "/bukhari:4016"
+},
+"4033": {
+"en": true,
+"share": "/bukhari:4033"
+},
+"4178": {
+"en": true,
+"share": "/bukhari:4178"
+},
+"4221": {
+"en": true,
+"share": "/bukhari:4221"
+},
+"4241": {
+"num": "4240",
+"share": "/bukhari:4240"
+},
+"4282": {
+"en": true,
+"share": "/bukhari:4282"
+},
+"4305": {
+"en": true,
+"share": "/bukhari:4305"
+},
+"4326": {
+"en": true,
+"share": "/bukhari:4326"
+},
+"4353": {
+"en": true,
+"share": "/bukhari:4353"
+},
+"4376": {
+"en": true,
+"share": "/bukhari:4376"
+},
+"4378": {
+"en": true,
+"share": "/bukhari:4378"
+},
+"4513": {
+"en": true,
+"share": "/bukhari:4513"
+},
+"5709": {
+"num": "5709-5712",
+"share": "/bukhari:5709-5712"
+},
+"5773": {
+"num": "5773-5775",
+"share": "/bukhari:5773-5775"
+},
+"5908": {
+"en": true,
+"share": "/bukhari:5908"
+},
+"6073": {
+"en": true,
+"num": "6073-6075",
+"share": "/bukhari:6073-6075"
+},
+"6173": {
+"num": "6173-6175",
+"share": "/bukhari:6173-6175"
+},
+"7102": {
+"en": true,
+"share": "/bukhari:7102"
+},
+"7340": {
+"en": true,
+"share": "/bukhari:7340"
+},
+"1416": {
+"en": true,
+"share": "/bukhari:1416"
+},
+"2766": {
+"en": true,
+"share": "/bukhari:2766"
+},
+"4835": {
+"en": true,
+"share": "/bukhari:4835"
+}
+},
+"dup": {
+"300": "299",
+"301": "299",
+"330": "329",
+"396": "395",
+"409": "408",
+"411": "410",
+"436": "435",
+"455": "454",
+"479": "478",
+"522": "521",
+"534": "533",
+"537": "536",
+"571": "570",
+"583": "582",
+"623": "622",
+"653": "652",
+"654": "652",
+"656": "655",
+"721": "720",
+"819": "818",
+"833": "832",
+"840": "839",
+"850": "849",
+"897": "896",
+"950": "949",
+"959": "958",
+"960": "958",
+"961": "958",
+"988": "987",
+"1009": "1008",
+"1050": "1049",
+"1056": "1055",
+"1066": "1065",
+"1092": "1091",
+"1122": "1121",
+"1157": "1156",
+"1158": "1156",
+"1173": "1172",
+"1181": "1180",
+"1192": "1191",
+"1242": "1241",
+"1250": "1249",
+"1259": "1258",
+"1282": "1281",
+"1287": "1286",
+"1288": "1286",
+"1313": "1312",
+"1324": "1323",
+"1328": "1327",
+"1348": "1347",
+"1355": "1354",
+"1364": "1363",
+"1400": "1399",
+"1408": "1407",
+"1428": "1427",
+"1457": "1456",
+"1475": "1474",
+"1482": "1481",
+"1538": "1537",
+"1544": "1543",
+"1615": "1614",
+"1624": "1623",
+"1631": "1630",
+"1642": "1641",
+"1646": "1645",
+"1670": "1669",
+"1759": "1758",
+"1761": "1760",
+"1772": "1771",
+"1776": "1775",
+"1792": "1791",
+"1794": "1793",
+"1919": "1918",
+"1926": "1925",
+"1932": "1931",
+"1992": "1991",
+"1998": "1997",
+"2031": "2030",
+"2061": "2060",
+"2124": "2123",
+"2154": "2153",
+"2173": "2172",
+"2179": "2178",
+"2181": "2180",
+"2184": "2183",
+"2202": "2201",
+"2233": "2232",
+"2243": "2242",
+"2248": "2247",
+"2250": "2249",
+"2255": "2254",
+"2266": "2265",
+"2286": "2285",
+"2303": "2302",
+"2308": "2307",
+"2315": "2314",
+"2341": "2340",
+"2344": "2343",
+"2347": "2346",
+"2357": "2356",
+"2406": "2405",
+"2498": "2497",
+"2502": "2501",
+"2506": "2505",
+"2540": "2539",
+"2616": "2615",
+"2712": "2711",
+"2732": "2731",
+"2806": "2805",
+"2907": "2906",
+"2941": "2940",
+"2957": "2956",
+"2963": "2962",
+"2966": "2965",
+"3025": "3024",
+"3028": "3027",
+"3036": "3035",
+"3057": "3056",
+"3079": "3078",
+"3093": "3092",
+"3132": "3131",
+"3157": "3156",
+"3160": "3159",
+"3165": "3164",
+"3253": "3252",
+"3273": "3272",
+"3298": "3297",
+"3311": "3310",
+"3313": "3312",
+"3363": "3362",
+"3396": "3395",
+"3415": "3414",
+"3427": "3426",
+"3440": "3439",
+"3451": "3450",
+"3452": "3450",
+"3454": "3453",
+"3487": "3486",
+"3494": "3493",
+"3496": "3495",
+"3530": "3529",
+"3568": "3567",
+"3588": "3587",
+"3589": "3587",
+"3602": "3601",
+"3621": "3620",
+"3624": "3623",
+"3626": "3625",
+"3643": "3642",
+"3668": "3667",
+"3670": "3669",
+"3712": "3711",
+"3716": "3715",
+"3739": "3738",
+"3760": "3759",
+"3940": "3939",
+"3979": "3978",
+"3981": "3980",
+"4013": "4012",
+"4017": "4016",
+"4034": "4033",
+"4036": "4035",
+"4044": "4043",
+"4061": "4060",
+"4080": "4079",
+"4158": "4157",
+"4161": "4160",
+"4179": "4178",
+"4181": "4180",
+"4222": "4221",
+"4224": "4223",
+"4240": "4241",
+"4245": "4244",
+"4247": "4246",
+"4254": "4253",
+"4283": "4282",
+"4306": "4305",
+"4308": "4307",
+"4319": "4318",
+"4327": "4326",
+"4342": "4341",
+"4345": "4344",
+"4354": "4353",
+"4374": "4373",
+"4377": "4376",
+"4379": "4378",
+"4403": "4402",
+"4434": "4433",
+"4444": "4443",
+"4453": "4452",
+"4454": "4452",
+"4456": "4455",
+"4457": "4455",
+"4465": "4464",
+"4514": "4513",
+"4515": "4513",
+"4525": "4524",
+"4527": "4526",
+"4550": "4549",
+"4829": "4828",
+"4880": "4879",
+"4979": "4978",
+"5111": "5110",
+"5118": "5117",
+"5144": "5143",
+"5186": "5185",
+"5209": "5208",
+"5272": "5271",
+"5322": "5321",
+"5324": "5323",
+"5326": "5325",
+"5328": "5327",
+"5526": "5525",
+"5642": "5641",
+"5693": "5692",
+"5699": "5698",
+"5701": "5700",
+"5720": "5719",
+"5721": "5719",
+"5760": "5759",
+"5781": "5780",
+"5816": "5815",
+"5909": "5908",
+"5912": "5911",
+"6027": "6026",
+"6090": "6089",
+"6143": "6142",
+"6286": "6285",
+"6379": "6378",
+"6381": "6380",
+"6568": "6567",
+"6600": "6599",
+"6634": "6633",
+"6660": "6659",
+"6677": "6676",
+"6726": "6725",
+"6767": "6766",
+"6816": "6815",
+"6828": "6827",
+"6832": "6831",
+"6836": "6835",
+"6838": "6837",
+"6843": "6842",
+"6860": "6859",
+"6866": "6865",
+"6888": "6887",
+"6906": "6905",
+"6908": "6907",
+"6925": "6924",
+"6958": "6957",
+"7002": "7001",
+"7016": "7015",
+"7029": "7028",
+"7031": "7030",
+"7037": "7036",
+"7056": "7055",
+"7063": "7062",
+"7103": "7102",
+"7104": "7102",
+"7106": "7105",
+"7107": "7105",
+"7177": "7176",
+"7184": "7183",
+"7194": "7193",
+"7200": "7199",
+"7223": "7222",
+"7259": "7258",
+"7279": "7278",
+"7285": "7284",
+"7318": "7317",
+"7328": "7327",
+"7341": "7340",
+"7351": "7350",
+"7388": "7387",
+"7413": "7412",
+"7428": "7427",
+"7438": "7437",
+"7496": "7495",
+"273": "272",
+"1186": "1185",
+"1687": "1686",
+"1695": "1694",
+"2360": "2359",
+"2384": "2383",
+"2417": "2416",
+"2516": "2515",
+"2556": "2555",
+"2584": "2583",
+"2608": "2607",
+"2667": "2666",
+"2670": "2669",
+"2677": "2676",
+"2696": "2695",
+"2725": "2724",
+"2789": "2788",
+"2800": "2799",
+"2878": "2877",
+"2895": "2894",
+"3187": "3186",
+"3723": "3722",
+"3741": "3740",
+"6826": "6825",
+"6283": "6282"
+},
+"empty": [
+"5710",
+"5711",
+"5712",
+"5774",
+"5775",
+"6074",
+"6075",
+"6174",
+"6175"
+],
+"map": {
+"299": {
+"share": "/bukhari:299"
+},
+"329": {
+"share": "/bukhari:329"
+},
+"395": {
+"share": "/bukhari:395"
+},
+"402.2": {
+"share": "/bukhari:402b"
+},
+"408": {
+"share": "/bukhari:408"
+},
+"410": {
+"share": "/bukhari:410"
+},
+"435": {
+"share": "/bukhari:435"
+},
+"454": {
+"share": "/bukhari:454"
+},
+"478": {
+"share": "/bukhari:478"
+},
+"521": {
+"share": "/bukhari:521"
+},
+"533": {
+"share": "/bukhari:533"
+},
+"536": {
+"share": "/bukhari:536"
+},
+"570": {
+"share": "/bukhari:570"
+},
+"582": {
+"share": "/bukhari:582"
+},
+"622": {
+"share": "/bukhari:622"
+},
+"652": {
+"share": "/bukhari:652"
+},
+"655": {
+"share": "/bukhari:655"
+},
+"690.2": {
+"share": "/bukhari:690b"
+},
+"720": {
+"share": "/bukhari:720"
+},
+"774.2": {
+"share": "/bukhari:774b"
+},
+"818": {
+"share": "/bukhari:818"
+},
+"832": {
+"share": "/bukhari:832"
+},
+"839": {
+"share": "/bukhari:839"
+},
+"849": {
+"share": "/bukhari:849"
+},
+"896": {
+"share": "/bukhari:896"
+},
+"949": {
+"share": "/bukhari:949"
+},
+"958": {
+"share": "/bukhari:958"
+},
+"987": {
+"share": "/bukhari:987"
+},
+"1008": {
+"share": "/bukhari:1008"
+},
+"1049": {
+"share": "/bukhari:1049"
+},
+"1055": {
+"share": "/bukhari:1055"
+},
+"1065": {
+"share": "/bukhari:1065"
+},
+"1091": {
+"share": "/bukhari:1091"
+},
+"1121": {
+"share": "/bukhari:1121"
+},
+"1132.2": {
+"share": "/bukhari:1132b"
+},
+"1156": {
+"share": "/bukhari:1156"
+},
+"1172": {
+"share": "/bukhari:1172"
+},
+"1180": {
+"share": "/bukhari:1180"
+},
+"1191": {
+"share": "/bukhari:1191"
+},
+"1199.2": {
+"share": "/bukhari:1199b"
+},
+"1228.2": {
+"share": "/bukhari:1228b"
+},
+"1241": {
+"share": "/bukhari:1241"
+},
+"1249": {
+"share": "/bukhari:1249"
+},
+"1258": {
+"share": "/bukhari:1258"
+},
+"1281": {
+"share": "/bukhari:1281"
+},
+"1286": {
+"share": "/bukhari:1286"
+},
+"1312": {
+"share": "/bukhari:1312"
+},
+"1323": {
+"share": "/bukhari:1323"
+},
+"1327": {
+"share": "/bukhari:1327"
+},
+"1347": {
+"share": "/bukhari:1347"
+},
+"1354": {
+"share": "/bukhari:1354"
+},
+"1363": {
+"share": "/bukhari:1363"
+},
+"1390.2": {
+"share": "/bukhari:1390b"
+},
+"1390.3": {
+"share": "/bukhari:1390c"
+},
+"1399": {
+"share": "/bukhari:1399"
+},
+"1407": {
+"share": "/bukhari:1407"
+},
+"1427": {
+"share": "/bukhari:1427"
+},
+"1456": {
+"share": "/bukhari:1456"
+},
+"1474": {
+"share": "/bukhari:1474"
+},
+"1481": {
+"share": "/bukhari:1481"
+},
+"1537": {
+"share": "/bukhari:1537"
+},
+"1543": {
+"share": "/bukhari:1543"
+},
+"1614": {
+"share": "/bukhari:1614"
+},
+"1623": {
+"share": "/bukhari:1623"
+},
+"1630": {
+"share": "/bukhari:1630"
+},
+"1641": {
+"share": "/bukhari:1641"
+},
+"1645": {
+"share": "/bukhari:1645"
+},
+"1669": {
+"share": "/bukhari:1669"
+},
+"1758": {
+"share": "/bukhari:1758"
+},
+"1760": {
+"share": "/bukhari:1760"
+},
+"1771": {
+"share": "/bukhari:1771"
+},
+"1775": {
+"share": "/bukhari:1775"
+},
+"1791": {
+"share": "/bukhari:1791"
+},
+"1793": {
+"share": "/bukhari:1793"
+},
+"1918": {
+"share": "/bukhari:1918"
+},
+"1925": {
+"share": "/bukhari:1925"
+},
+"1931": {
+"share": "/bukhari:1931"
+},
+"1991": {
+"share": "/bukhari:1991"
+},
+"1997": {
+"share": "/bukhari:1997"
+},
+"2030": {
+"share": "/bukhari:2030"
+},
+"2060": {
+"share": "/bukhari:2060"
+},
+"2123": {
+"share": "/bukhari:2123"
+},
+"2153": {
+"share": "/bukhari:2153"
+},
+"2172": {
+"share": "/bukhari:2172"
+},
+"2178": {
+"share": "/bukhari:2178"
+},
+"2180": {
+"share": "/bukhari:2180"
+},
+"2183": {
+"share": "/bukhari:2183"
+},
+"2201": {
+"share": "/bukhari:2201"
+},
+"2214.2": {
+"share": "/bukhari:2214b"
+},
+"2232": {
+"share": "/bukhari:2232"
+},
+"2239.2": {
+"share": "/bukhari:2239b"
+},
+"2240.2": {
+"share": "/bukhari:2240b"
+},
+"2242": {
+"share": "/bukhari:2242"
+},
+"2247": {
+"share": "/bukhari:2247"
+},
+"2249": {
+"share": "/bukhari:2249"
+},
+"2254": {
+"share": "/bukhari:2254"
+},
+"2265": {
+"share": "/bukhari:2265"
+},
+"2285": {
+"share": "/bukhari:2285"
+},
+"2302": {
+"share": "/bukhari:2302"
+},
+"2307": {
+"share": "/bukhari:2307"
+},
+"2314": {
+"share": "/bukhari:2314"
+},
+"2340": {
+"share": "/bukhari:2340"
+},
+"2343": {
+"share": "/bukhari:2343"
+},
+"2346": {
+"share": "/bukhari:2346"
+},
+"2356": {
+"share": "/bukhari:2356"
+},
+"2405": {
+"share": "/bukhari:2405"
+},
+"2437.2": {
+"share": "/bukhari:2437b"
+},
+"2497": {
+"share": "/bukhari:2497"
+},
+"2501": {
+"share": "/bukhari:2501"
+},
+"2505": {
+"share": "/bukhari:2505"
+},
+"2539": {
+"share": "/bukhari:2539"
+},
+"2615": {
+"share": "/bukhari:2615"
+},
+"2711": {
+"share": "/bukhari:2711"
+},
+"2731": {
+"share": "/bukhari:2731"
+},
+"2805": {
+"share": "/bukhari:2805"
+},
+"2906": {
+"share": "/bukhari:2906"
+},
+"2940": {
+"share": "/bukhari:2940"
+},
+"2956": {
+"share": "/bukhari:2956"
+},
+"2962": {
+"share": "/bukhari:2962"
+},
+"2965": {
+"share": "/bukhari:2965"
+},
+"3024": {
+"share": "/bukhari:3024"
+},
+"3027": {
+"share": "/bukhari:3027"
+},
+"3035": {
+"share": "/bukhari:3035"
+},
+"3056": {
+"share": "/bukhari:3056"
+},
+"3078": {
+"share": "/bukhari:3078"
+},
+"3092": {
+"share": "/bukhari:3092"
+},
+"3131": {
+"share": "/bukhari:3131"
+},
+"3156": {
+"share": "/bukhari:3156"
+},
+"3159": {
+"share": "/bukhari:3159"
+},
+"3164": {
+"share": "/bukhari:3164"
+},
+"3252": {
+"share": "/bukhari:3252"
+},
+"3272": {
+"share": "/bukhari:3272"
+},
+"3297": {
+"share": "/bukhari:3297"
+},
+"3310": {
+"share": "/bukhari:3310"
+},
+"3312": {
+"share": "/bukhari:3312"
+},
+"3362": {
+"share": "/bukhari:3362"
+},
+"3395": {
+"share": "/bukhari:3395"
+},
+"3414": {
+"share": "/bukhari:3414"
+},
+"3426": {
+"share": "/bukhari:3426"
+},
+"3439": {
+"share": "/bukhari:3439"
+},
+"3450": {
+"share": "/bukhari:3450"
+},
+"3453": {
+"share": "/bukhari:3453"
+},
+"3486": {
+"share": "/bukhari:3486"
+},
+"3493": {
+"share": "/bukhari:3493"
+},
+"3495": {
+"share": "/bukhari:3495"
+},
+"3529": {
+"share": "/bukhari:3529"
+},
+"3562.2": {
+"share": "/bukhari:3562b"
+},
+"3567": {
+"share": "/bukhari:3567"
+},
+"3587": {
+"share": "/bukhari:3587"
+},
+"3595.2": {
+"share": "/bukhari:3595b"
+},
+"3601": {
+"share": "/bukhari:3601"
+},
+"3620": {
+"share": "/bukhari:3620"
+},
+"3623": {
+"share": "/bukhari:3623"
+},
+"3625": {
+"share": "/bukhari:3625"
+},
+"3642": {
+"share": "/bukhari:3642"
+},
+"3667": {
+"share": "/bukhari:3667"
+},
+"3669": {
+"share": "/bukhari:3669"
+},
+"3711": {
+"share": "/bukhari:3711"
+},
+"3715": {
+"share": "/bukhari:3715"
+},
+"3738": {
+"share": "/bukhari:3738"
+},
+"3756.2": {
+"share": "/bukhari:3756b"
+},
+"3759": {
+"share": "/bukhari:3759"
+},
+"3939": {
+"share": "/bukhari:3939"
+},
+"3963.2": {
+"share": "/bukhari:3963b"
+},
+"3978": {
+"share": "/bukhari:3978"
+},
+"3980": {
+"share": "/bukhari:3980"
+},
+"4012": {
+"share": "/bukhari:4012"
+},
+"4016": {
+"share": "/bukhari:4016"
+},
+"4033": {
+"share": "/bukhari:4033"
+},
+"4035": {
+"share": "/bukhari:4035"
+},
+"4043": {
+"share": "/bukhari:4043"
+},
+"4060": {
+"share": "/bukhari:4060"
+},
+"4079": {
+"share": "/bukhari:4079"
+},
+"4157": {
+"share": "/bukhari:4157"
+},
+"4160": {
+"share": "/bukhari:4160"
+},
+"4178": {
+"share": "/bukhari:4178"
+},
+"4180": {
+"share": "/bukhari:4180"
+},
+"4221": {
+"share": "/bukhari:4221"
+},
+"4223": {
+"share": "/bukhari:4223"
+},
+"4241": {
+"share": "/bukhari:4240"
+},
+"4244": {
+"share": "/bukhari:4244"
+},
+"4246": {
+"share": "/bukhari:4246"
+},
+"4253": {
+"share": "/bukhari:4253"
+},
+"4282": {
+"share": "/bukhari:4282"
+},
+"4305": {
+"share": "/bukhari:4305"
+},
+"4307": {
+"share": "/bukhari:4307"
+},
+"4318": {
+"share": "/bukhari:4318"
+},
+"4326": {
+"share": "/bukhari:4326"
+},
+"4341": {
+"share": "/bukhari:4341"
+},
+"4344": {
+"share": "/bukhari:4344"
+},
+"4353": {
+"share": "/bukhari:4353"
+},
+"4373": {
+"share": "/bukhari:4373"
+},
+"4376": {
+"share": "/bukhari:4376"
+},
+"4378": {
+"share": "/bukhari:4378"
+},
+"4402": {
+"share": "/bukhari:4402"
+},
+"4433": {
+"share": "/bukhari:4433"
+},
+"4443": {
+"share": "/bukhari:4443"
+},
+"4452": {
+"share": "/bukhari:4452"
+},
+"4455": {
+"share": "/bukhari:4455"
+},
+"4464": {
+"share": "/bukhari:4464"
+},
+"4513": {
+"share": "/bukhari:4513"
+},
+"4524": {
+"share": "/bukhari:4524"
+},
+"4526": {
+"share": "/bukhari:4526"
+},
+"4549": {
+"share": "/bukhari:4549"
+},
+"4828": {
+"share": "/bukhari:4828"
+},
+"4879": {
+"share": "/bukhari:4879"
+},
+"4931.2": {
+"share": "/bukhari:4931b"
+},
+"4945.2": {
+"share": "/bukhari:4945b"
+},
+"4978": {
+"share": "/bukhari:4978"
+},
+"5032.2": {
+"share": "/bukhari:5032b"
+},
+"5037.2": {
+"share": "/bukhari:5037b"
+},
+"5051.2": {
+"share": "/bukhari:5051b"
+},
+"5110": {
+"share": "/bukhari:5110"
+},
+"5117": {
+"share": "/bukhari:5117"
+},
+"5143": {
+"share": "/bukhari:5143"
+},
+"5185": {
+"share": "/bukhari:5185"
+},
+"5208": {
+"share": "/bukhari:5208"
+},
+"5271": {
+"share": "/bukhari:5271"
+},
+"5321": {
+"share": "/bukhari:5321"
+},
+"5323": {
+"share": "/bukhari:5323"
+},
+"5325": {
+"share": "/bukhari:5325"
+},
+"5327": {
+"share": "/bukhari:5327"
+},
+"5441.2": {
+"share": "/bukhari:5441b"
+},
+"5470.2": {
+"share": "/bukhari:5470b"
+},
+"5525": {
+"share": "/bukhari:5525"
+},
+"5641": {
+"share": "/bukhari:5641"
+},
+"5692": {
+"share": "/bukhari:5692"
+},
+"5698": {
+"share": "/bukhari:5698"
+},
+"5700": {
+"share": "/bukhari:5700"
+},
+"5709": {
+"share": "/bukhari:5709-5712"
+},
+"5719": {
+"share": "/bukhari:5719"
+},
+"5759": {
+"share": "/bukhari:5759"
+},
+"5773": {
+"share": "/bukhari:5773-5775"
+},
+"5780": {
+"share": "/bukhari:5780"
+},
+"5815": {
+"share": "/bukhari:5815"
+},
+"5908": {
+"share": "/bukhari:5908"
+},
+"5911": {
+"share": "/bukhari:5911"
+},
+"5944.2": {
+"share": "/bukhari:5944b"
+},
+"6026": {
+"share": "/bukhari:6026"
+},
+"6073": {
+"share": "/bukhari:6073-6075"
+},
+"6089": {
+"share": "/bukhari:6089"
+},
+"6142": {
+"share": "/bukhari:6142"
+},
+"6173": {
+"share": "/bukhari:6173-6175"
+},
+"6282": {
+"share": "/bukhari:6282"
+},
+"6285": {
+"share": "/bukhari:6285"
+},
+"6378": {
+"share": "/bukhari:6378"
+},
+"6380": {
+"share": "/bukhari:6380"
+},
+"6567": {
+"share": "/bukhari:6567"
+},
+"6599": {
+"share": "/bukhari:6599"
+},
+"6633": {
+"share": "/bukhari:6633"
+},
+"6659": {
+"share": "/bukhari:6659"
+},
+"6676": {
+"share": "/bukhari:6676"
+},
+"6725": {
+"share": "/bukhari:6725"
+},
+"6766": {
+"share": "/bukhari:6766"
+},
+"6815": {
+"share": "/bukhari:6815"
+},
+"6827": {
+"share": "/bukhari:6827"
+},
+"6831": {
+"share": "/bukhari:6831"
+},
+"6835": {
+"share": "/bukhari:6835"
+},
+"6837": {
+"share": "/bukhari:6837"
+},
+"6842": {
+"share": "/bukhari:6842"
+},
+"6859": {
+"share": "/bukhari:6859"
+},
+"6865": {
+"share": "/bukhari:6865"
+},
+"6887": {
+"share": "/bukhari:6887"
+},
+"6895.2": {
+"share": "/bukhari:6895b"
+},
+"6905": {
+"share": "/bukhari:6905"
+},
+"6907": {
+"share": "/bukhari:6907"
+},
+"6908.2": {
+"share": "/bukhari:6908b"
+},
+"6924": {
+"share": "/bukhari:6924"
+},
+"6957": {
+"share": "/bukhari:6957"
+},
+"7001": {
+"share": "/bukhari:7001"
+},
+"7015": {
+"share": "/bukhari:7015"
+},
+"7028": {
+"share": "/bukhari:7028"
+},
+"7030": {
+"share": "/bukhari:7030"
+},
+"7036": {
+"share": "/bukhari:7036"
+},
+"7055": {
+"share": "/bukhari:7055"
+},
+"7062": {
+"share": "/bukhari:7062"
+},
+"7102": {
+"share": "/bukhari:7102"
+},
+"7105": {
+"share": "/bukhari:7105"
+},
+"7176": {
+"share": "/bukhari:7176"
+},
+"7183": {
+"share": "/bukhari:7183"
+},
+"7193": {
+"share": "/bukhari:7193"
+},
+"7199": {
+"share": "/bukhari:7199"
+},
+"7222": {
+"share": "/bukhari:7222"
+},
+"7258": {
+"share": "/bukhari:7258"
+},
+"7278": {
+"share": "/bukhari:7278"
+},
+"7284": {
+"share": "/bukhari:7284"
+},
+"7317": {
+"share": "/bukhari:7317"
+},
+"7327": {
+"share": "/bukhari:7327"
+},
+"7340": {
+"share": "/bukhari:7340"
+},
+"7350": {
+"share": "/bukhari:7350"
+},
+"7387": {
+"share": "/bukhari:7387"
+},
+"7412": {
+"share": "/bukhari:7412"
+},
+"7427": {
+"share": "/bukhari:7427"
+},
+"7437": {
+"share": "/bukhari:7437"
+},
+"7495": {
+"share": "/bukhari:7495"
+},
+"272": {
+"share": "/bukhari:272"
+},
+"1185": {
+"share": "/bukhari:1185"
+},
+"1686": {
+"share": "/bukhari:1686"
+},
+"1694": {
+"share": "/bukhari:1694"
+},
+"2359": {
+"share": "/bukhari:2359"
+},
+"2383": {
+"share": "/bukhari:2383"
+},
+"2416": {
+"share": "/bukhari:2416"
+},
+"2515": {
+"share": "/bukhari:2515"
+},
+"2555": {
+"share": "/bukhari:2555"
+},
+"2583": {
+"share": "/bukhari:2583"
+},
+"2607": {
+"share": "/bukhari:2607"
+},
+"2666": {
+"share": "/bukhari:2666"
+},
+"2669": {
+"share": "/bukhari:2669"
+},
+"2676": {
+"share": "/bukhari:2676"
+},
+"2695": {
+"share": "/bukhari:2695"
+},
+"2724": {
+"share": "/bukhari:2724"
+},
+"2788": {
+"share": "/bukhari:2788"
+},
+"2799": {
+"share": "/bukhari:2799"
+},
+"2877": {
+"share": "/bukhari:2877"
+},
+"2894": {
+"share": "/bukhari:2894"
+},
+"3186": {
+"share": "/bukhari:3186"
+},
+"3722": {
+"share": "/bukhari:3722"
+},
+"3740": {
+"share": "/bukhari:3740"
+},
+"6825": {
+"share": "/bukhari:6825"
+}
+}
+}

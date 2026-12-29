@@ -1,0 +1,105 @@
+{
+"book": "abudawud",
+"diff": {
+"975": {
+"ar": true,
+"share": "/abudawud:975"
+},
+"1523": {
+"en": true,
+"share": "/abudawud:1523"
+},
+"1581": {
+"en": true,
+"ar": true,
+"share": "/abudawud:1581"
+},
+"1582": {
+"en": true,
+"ar": true,
+"share": "/abudawud:1582"
+},
+"1840": {
+"ar": true,
+"share": "/abudawud:1840"
+},
+"2146": {
+"en": true,
+"share": "/abudawud:2146"
+},
+"2165": {
+"ar": true,
+"share": "/abudawud:2165"
+},
+"2386": {
+"ar": true,
+"share": "/abudawud:2386"
+},
+"2440": {
+"ar": true,
+"share": "/abudawud:2440"
+},
+"2706": {
+"ar": true,
+"share": "/abudawud:2706"
+},
+"3014": {
+"ar": true,
+"share": "/abudawud:3014"
+},
+"3033": {
+"en": true,
+"ar": true,
+"share": "/abudawud:3033"
+},
+"3034": {
+"en": true,
+"ar": true,
+"share": "/abudawud:3034"
+},
+"3884": {
+"en": true,
+"share": "/abudawud:3884"
+},
+"3886": {
+"en": true,
+"share": "/abudawud:3886"
+},
+"3887": {
+"en": true,
+"share": "/abudawud:3887"
+},
+"3888": {
+"en": true,
+"share": "/abudawud:3888"
+},
+"3889": {
+"en": true,
+"share": "/abudawud:3889"
+},
+"3890": {
+"en": true,
+"share": "/abudawud:3890"
+},
+"4222": {
+"en": true,
+"share": "/abudawud:4222"
+},
+"4306": {
+"en": true,
+"share": "/abudawud:4306"
+},
+"4707": {
+"en": true,
+"share": "/abudawud:4707"
+},
+"5099": {
+"en": true,
+"share": "/abudawud:5099"
+}
+},
+"empty": [
+"4290",
+"907"
+]
+}
